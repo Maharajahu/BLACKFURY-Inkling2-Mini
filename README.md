@@ -1,4 +1,4 @@
-# BLACKFURY Inkling2 Mini v1.0.1
+# BLACKFURY Inkling2 Mini v1.0.1 · Powered by TensorFold
 
 I built BLACKFURY to run **Inkling 2 Mini by Thinking Machines Lab, Inc.** locally on one **32 GB RTX 5090**. This Windows x64 runtime uses the original mixed **NVFP4/MXFP8** checkpoint, an **Inco AI DFlash2** drafter, FP8 KV and a 256K context window. I developed **ByteHinge** for BLACKFURY and built the runtime on **TensorFold by Ash and its contributors**.
 
