@@ -1,0 +1,84 @@
+{
+  "target": {
+    "repository": "thinkingmachines/Inkling-2-Mini",
+    "revision": "1fb4134b9a74f9681054f4ef82e4bf1f458a2337",
+    "files": {
+      "chat_template.jinja": {
+        "size": 6868,
+        "algorithm": "git-blob-sha1",
+        "digest": "cae99e08917fe3d9ff21551a7c9a835981c69032"
+      },
+      "config.json": {
+        "size": 2699,
+        "algorithm": "git-blob-sha1",
+        "digest": "b7de677835af1c95e3a8794bf2215b75ff7d9c3b"
+      },
+      "generation_config.json": {
+        "size": 98,
+        "algorithm": "git-blob-sha1",
+        "digest": "1b5d49d129001d2be58c2f254bfae3221eab6d96"
+      },
+      "hf_quant_config.json": {
+        "size": 67924,
+        "algorithm": "git-blob-sha1",
+        "digest": "ec915fa4d2b07bfe26240f71e981d34778022baf"
+      },
+      "model-00001-of-00001.safetensors": {
+        "size": 19526019168,
+        "algorithm": "sha256",
+        "digest": "65e60f51aa1284d4fb022584908c315270334d991828bb774af60584523539d1"
+      },
+      "model.safetensors.index.json": {
+        "size": 109300,
+        "algorithm": "git-blob-sha1",
+        "digest": "3b835a38066039133931b604a0734dfae89a644e"
+      },
+      "mtp.safetensors": {
+        "size": 635801416,
+        "algorithm": "sha256",
+        "digest": "7c3b651317f01f73bcf4e1dceba66ef8b7e1a1eac6bc171e882e690a4b10a1d2"
+      },
+      "processor_config.json": {
+        "size": 461,
+        "algorithm": "git-blob-sha1",
+        "digest": "0e6df76a75a15f8af795dc08346dad6741f6421e"
+      },
+      "special_tokens_map.json": {
+        "size": 529,
+        "algorithm": "git-blob-sha1",
+        "digest": "e4fe9735b528be1c630eb832d655fc8c4c2c309f"
+      },
+      "tokenizer.json": {
+        "size": 26178678,
+        "algorithm": "sha256",
+        "digest": "7f332727f9a3f093dd452a39cc978e6757627e5dad1b0673aa4e75174f236dd6"
+      },
+      "tokenizer_config.json": {
+        "size": 13235,
+        "algorithm": "git-blob-sha1",
+        "digest": "abf8fb60451e6c33d2cfa3c4dfab9f8c1e7516aa"
+      },
+      "tiktoken/tokenizer.model": {
+        "size": 3386494,
+        "algorithm": "sha256",
+        "digest": "f170372dd655728909228220d77cf6b8104a59f38a91262a7d2c4027906ec0d8"
+      }
+    }
+  },
+  "drafter": {
+    "repository": "incoai/Inkling-2-Mini-DFlash2",
+    "revision": "4f9088ea66c21f2b99ed657d1941c306b03e84d2",
+    "files": {
+      "config.json": {
+        "size": 1311,
+        "algorithm": "git-blob-sha1",
+        "digest": "757cd692eced9a0d8a23f13462fa9e4313f4524a"
+      },
+      "model.safetensors": {
+        "size": 989975616,
+        "algorithm": "sha256",
+        "digest": "217980ab00d116693fa5946df7bbfd967caf5fac1f529afd541fbd470ddb54ee"
+      }
+    }
+  }
+}

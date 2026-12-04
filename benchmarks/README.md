@@ -5,7 +5,8 @@
 | Packaged v1.0.1 | Fresh archive extraction, pinned dependency verification and live CUDA response | [Package smoke](package-smoke.json) |
 | Packaged engine and kernel | Cold full window, warm edit, eviction, cold edit, token/output hashes, DFlash2 counts and minimum free VRAM | [256K qualification](gpu-256k.json) |
 | 256K functional retrieval | Two visible text receipts with the expected values across a cold and a warm prompt | [Retrieval](visible-cache.json) |
-| OMP application build | One live terminal session, tool use, per-request timing and separate prose/code samples | [Session](omp-session.json) |
+| Switchyard in OMP | 222 requests, 252,428-token peak, sustained delivery by file, 65/65 tests and runnable offline project | [Watch, run and inspect](switchyard.md) · [Per-request data](switchyard.json) |
+| Earlier benchmark viewer in OMP | Live terminal session, tool use, per-request timing and separate prose/code samples | [Viewer session](omp-session.json) |
 | Delivered viewer | Pytest, real browser actions, displayed value checked against raw input | [Checks](viewer-tests.json) |
 | 128K sampled checkpoint | Three workloads, repeated native runs, controls, timings and output parity | [Report](sampled-128k.md) · [Raw measurements](sampled-128k-runs.json) |
 | Earlier DFlash2 builds | Development milestones, code/notes/JSON fixtures, attention, FFN, parity and boundary tests | [Engineering history](engineering-history.md) |
