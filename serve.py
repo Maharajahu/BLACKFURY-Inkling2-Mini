@@ -17,12 +17,37 @@ def digest(path):
         return hashlib.file_digest(stream, "sha256").hexdigest()
 
 
-def configuration(profile, serial):
+def verify_target(model, profile, full=False):
+    manifest = json.loads((ROOT / "benchmarks/model-identity.json").read_bytes())["target"]
+    if (manifest["repository"], manifest["revision"]) != (profile["checkpoint"], profile["revision"]):
+        raise ValueError("Target manifest does not match the selected checkpoint revision")
+    for name, expected in manifest["files"].items():
+        path = model / name
+        if not path.is_file():
+            raise FileNotFoundError(f"Missing target file: {path}")
+        size = path.stat().st_size
+        if size != expected["size"]:
+            raise ValueError(f"Unexpected target file size: {path}")
+        if expected["algorithm"] == "git-blob-sha1":
+            header = f"blob {size}\0".encode("ascii")
+            actual = hashlib.sha1(header + path.read_bytes()).hexdigest()
+        elif expected["algorithm"] == "sha256":
+            if not full:
+                continue
+            actual = digest(path)
+        else:
+            raise ValueError(f"Unsupported digest in target manifest: {name}")
+        if actual != expected["digest"]:
+            raise ValueError(f"Target checksum mismatch: {path}")
+
+
+def configuration(profile, serial, full=False):
     binary = ROOT / profile["binary"]
     model = Path(os.environ.get("BLACKFURY_MODEL_DIR") or profile["model_path"])
     drafter = ROOT / profile["drafter"]
     template = ROOT / profile["template"]
-    for path in (binary, ROOT / profile["kernels"], template, model / "config.json"):
+    verify_target(model, profile, full)
+    for path in (binary, ROOT / profile["kernels"], template):
         if not path.is_file():
             raise FileNotFoundError(f"Missing runtime file: {path}")
     for rel, expected in profile["sha256"].items():
@@ -55,11 +80,11 @@ def configuration(profile, serial):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--check", action="store_true", help="verify runtime files and print the launch command")
+    parser.add_argument("--check", action="store_true", help="verify every pinned file, including target weight hashes, and print the launch command")
     options = parser.parse_args()
     profile = json.loads((ROOT / "profile.json").read_bytes())
     try:
-        command, env = configuration(profile, False)
+        command, env = configuration(profile, False, full=options.check)
     except (OSError, ValueError) as exc:
         parser.exit(1, f"{exc}\n")
     if options.check:

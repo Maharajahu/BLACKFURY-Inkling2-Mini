@@ -1,0 +1,35 @@
+{
+  "session": "Switchyard, one RTX 5090, packaged v1.0.1",
+  "engine_sha256": "9aa9ffc70d9d8d29db35e2904b2c587792419aea716f921e65c3498d83498a81",
+  "kernel_sha256": "11a795b6bb2d3064202a27a6006b339954859c5f9d753c3f7d7042568e687eb8",
+  "embedding": {
+    "rows": 201024,
+    "width": 2304,
+    "raw_rows": 0,
+    "rows3": 201024,
+    "rows4": 0,
+    "raw_bytes": 926318592,
+    "stored_bytes": 663049728,
+    "saved_bytes": 263268864,
+    "verified_bytes": 926318592
+  },
+  "observed_lookup_consumers": [
+    "dflash2",
+    "target"
+  ],
+  "speculative": {
+    "mtp_accepted_total": 174892,
+    "mtp_drafted_total": 326032,
+    "decode_rounds_total": 55261,
+    "generation_tokens_total": 230118
+  },
+  "board": {
+    "sample_count": 4367,
+    "median_utilization_percent": 98,
+    "median_power_w": 493.287,
+    "max_temperature_c": 75,
+    "bandwidth_samples": 5308,
+    "max_combined_read_write_GB_per_s": 1015.4732839999999,
+    "scope": "Device-wide samples from first request to agent completion, including pauses."
+  }
+}

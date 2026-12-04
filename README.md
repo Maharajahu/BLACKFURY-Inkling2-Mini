@@ -4,11 +4,11 @@ I built BLACKFURY to run **Inkling 2 Mini by Thinking Machines Lab, Inc.** local
 
 **Get the model weights:** [Thinking Machines Lab · Inkling-2-Mini files](https://huggingface.co/thinkingmachines/Inkling-2-Mini/tree/1fb4134b9a74f9681054f4ef82e4bf1f458a2337) · [Inco AI · Inkling-2-Mini-DFlash2 files](https://huggingface.co/incoai/Inkling-2-Mini-DFlash2/tree/4f9088ea66c21f2b99ed657d1941c306b03e84d2). Download the Windows runtime below, extract it and run `python fetch_models.py` to fetch both checkpoints. [Setup and required paths](#quick-start) · [Credits and licenses](CREDITS.md)
 
-[![Download for Windows](figures/buttons/windows.svg)](https://github.com/Maharajahu/BLACKFURY-Inkling2-Mini/releases/download/v1.0.1/BLACKFURY-Inkling2-Mini-v1.0.1-Windows-x64-RTX5090-r2.zip) [![Watch Switchyard being built in OMP](figures/buttons/coding.svg)](https://github.com/Maharajahu/BLACKFURY-Inkling2-Mini/releases/download/v1.0.1/switchyard-omp-256k-1080p60.mp4) [![Watch the Switchyard demo](figures/buttons/demo.svg)](https://github.com/Maharajahu/BLACKFURY-Inkling2-Mini/releases/download/v1.0.1/switchyard-result-1080p60.mp4) [![Browse benchmark evidence](figures/buttons/evidence.svg)](benchmarks/README.md)
+[![Download for Windows](figures/buttons/windows.svg)](https://github.com/Maharajahu/BLACKFURY-Inkling2-Mini/releases/download/v1.0.1-r3/BLACKFURY-Inkling2-Mini-v1.0.1-Windows-x64-RTX5090-r3.zip) [![Watch Switchyard being built in OMP](figures/buttons/coding.svg)](https://github.com/Maharajahu/BLACKFURY-Inkling2-Mini/releases/download/v1.0.1/switchyard-omp-256k-1080p60.mp4) [![Watch the Switchyard demo](figures/buttons/demo.svg)](https://github.com/Maharajahu/BLACKFURY-Inkling2-Mini/releases/download/v1.0.1/switchyard-result-1080p60.mp4) [![Browse benchmark evidence](figures/buttons/evidence.svg)](benchmarks/README.md)
 
 [![Follow @ToolBraidComp on X](figures/buttons/follow-x.svg)](https://x.com/ToolBraidComp) [![Buy me a coffee](figures/buttons/coffee.svg)](https://buymeacoffee.com/dumitrescup) [![ToolBraid on GitHub](figures/buttons/toolbraid.svg)](https://github.com/Maharajahu/ToolBraid-Companion)
 
-[Quick start](#quick-start) · [Latest coding session](#switchyard-in-omp) · [256K qualification](#native-256k-qualification) · [128K workloads](#128k-development-benchmarks) · [Earlier coding demo](#benchmark-viewer-in-omp) · [Release notes](https://github.com/Maharajahu/BLACKFURY-Inkling2-Mini/releases/tag/v1.0.1)
+[Quick start](#quick-start) · [Latest coding session](#switchyard-in-omp) · [256K qualification](#native-256k-qualification) · [128K workloads](#128k-release-benchmarks) · [Earlier coding demo](#benchmark-viewer-in-omp) · [Release notes](https://github.com/Maharajahu/BLACKFURY-Inkling2-Mini/releases/tag/v1.0.1-r3)
 
 ## Switchyard in OMP
 
@@ -32,6 +32,10 @@ In the filmed session, Inkling built **Switchyard**, an offline atlas for develo
 Both the code and prose rates use the model tokenizer and the elapsed time between streamed fragments. For the longest individual file, `app.js`, the terminal received 17,478 timed tokens in 51.453 seconds (**339.69 tok/s**). [Per-file timings, short-window peaks and test results](benchmarks/switchyard.md) · [Per-request data](benchmarks/switchyard.json)
 
 [![256K cold run: 9,128 input tok/s, 193.64 output tok/s and 2.20 GiB minimum free VRAM](figures/01-native-256k.gif)](figures/01-native-256k.png)
+
+## ByteHinge and DFlash2 on Switchyard
+
+ByteHinge stored 201,024 embedding rows in **632.33 MiB**, down from **883.41 MiB**. The engine verified all 926,318,592 original bytes and used the packed lookup in both the target and the drafter. The **251.07 MiB** saving applies to the embedding table. DFlash2 accepted **174,892 of 326,032 proposals (53.64%)** across 55,261 rounds. A separate ON/OFF timing would be needed to attribute a throughput gain to ByteHinge. [Board telemetry and counters](benchmarks/switchyard-hardware.json)
 
 ## Native 256K qualification
 
@@ -65,7 +69,21 @@ The median observed delivery rate was **216.00 tok/s for prose** (17 samples) an
 
 [Run the viewer](examples/benchmark-viewer/README.md) · [Model-authored sources](examples/benchmark-viewer) · [Independent test and browser checks](benchmarks/viewer-tests.json)
 
-## 128K development benchmarks
+## 128K release benchmarks
+
+I ran the shipped Windows executable and CUDA kernels on one RTX 5090. Each workload started in a fresh process three times, with 129,024 uncached input tokens, 2,048 generated tokens, DFlash2, temperature 1.0 and seed 42. The table shows medians and the range across the three runs. Time to first token starts at the request. Model loading is recorded separately.
+
+[![Cold 128K decode and prefill by workload](figures/09-release-128k.gif)](figures/09-release-128k.png)
+
+| Workload | Decode (tok/s) | Decode range (tok/s) | Prefill (tok/s) | TTFT (s) |
+| --- | ---: | ---: | ---: | ---: |
+| Code | **458.48** | 455.75–460.18 | 11,913 | 10.832 |
+| JSON Lines coding | **318.98** | 318.77–319.19 | 11,971 | 10.779 |
+| Prose | **204.62** | 204.05–204.72 | 11,999 | 10.755 |
+
+All nine outputs matched the archived token IDs and complete response choices for their workload. Decode covers the full native generation, including any reasoning or output after the first answer. For visible code delivery in an agent, see the [filmed Switchyard session](#switchyard-in-omp). [Run details, fixtures and commands](benchmarks/runtime-checks.md) · [Individual measurements and hashes](benchmarks/release-128k.json)
+
+### Earlier development measurements
 
 These measurements belong to the **earlier sampled DFlash2 checkpoint**. Each workload used 129,024 fresh input tokens and 2,048 generated tokens on one stream, temperature 1.0 and seed 42. Each row is a three-run median. The 256K qualification and filmed application above used the packaged v1.0.1 executable.
 
@@ -83,7 +101,7 @@ On the earlier OMP coding suite, the four-problem set passed **26/26 checks**, a
 
 ## Quick start
 
-1. Download the [Windows x64 release archive](https://github.com/Maharajahu/BLACKFURY-Inkling2-Mini/releases/download/v1.0.1/BLACKFURY-Inkling2-Mini-v1.0.1-Windows-x64-RTX5090-r2.zip) and extract it. The archive includes the executable, CUDA kernels, required DLLs, launcher and notices. Use Windows x64, an RTX 5090, a compatible NVIDIA driver and Python 3.11 or later.
+1. Download the [Windows x64 release archive](https://github.com/Maharajahu/BLACKFURY-Inkling2-Mini/releases/download/v1.0.1-r3/BLACKFURY-Inkling2-Mini-v1.0.1-Windows-x64-RTX5090-r3.zip) and extract it. The archive includes the executable, CUDA kernels, required DLLs, launcher and notices. Use Windows x64, an RTX 5090, a compatible NVIDIA driver and Python 3.11 or later.
 2. In the extracted directory, run the following commands to fetch the two pinned checkpoints and verify the runtime. To choose another base model directory, set the PowerShell environment variable `$env:BLACKFURY_MODEL_DIR` before downloading and launching.
 
 ```powershell
@@ -95,7 +113,7 @@ python fetch_models.py
 
 The target downloads to `C:/AI/Models/Inkling-2-Mini`. To use another drive, set `$env:BLACKFURY_MODEL_DIR = 'D:\Models\Inkling-2-Mini'` before fetching and starting. The drafter goes in `models/Inkling-2-Mini-DFlash2/` beside the launcher. The main target weight shard is 19.53 GB and the drafter weight file is 0.99 GB; the downloader also fetches tokenizer, configuration and supporting files. [Target model card](https://huggingface.co/thinkingmachines/Inkling-2-Mini) · [Drafter model card](https://huggingface.co/incoai/Inkling-2-Mini-DFlash2)
 
-The [profile](profile.json) pins the executable, kernel DLL, libraries, chat template and model revisions. The updated Windows download uses the retrievable revision whose 12 runtime files match the benchmark installation. The host executable and CUDA kernel DLL have the same hashes as the original release. [Model file identities](benchmarks/model-identity.json) · [Original packaged runtime test](benchmarks/package-smoke.json)
+The [profile](profile.json) pins the executable, kernel DLL, libraries, chat template and model revisions. The r3 installer checks all pinned target files and hashes the full weight shards with `--check`. Normal startup validates target file sizes and checkpoint metadata. The Windows download uses the retrievable revision whose 12 runtime files match the benchmark installation. The host executable and CUDA kernel DLL have the same hashes as the original release. [Model file identities](benchmarks/model-identity.json) · [Original packaged runtime test](benchmarks/package-smoke.json)
 
 | Setting | Value |
 | --- | --- |
@@ -113,7 +131,7 @@ With the server running, check its model ID in a second PowerShell window.
 (Invoke-RestMethod 'http://127.0.0.1:30953/v1/models').data.id
 ```
 
-The expected result is `blackfury-inkling2-mini-v1.0.1-d2`. [Windows r2 checksum](https://github.com/Maharajahu/BLACKFURY-Inkling2-Mini/releases/download/v1.0.1/Windows-r2-SHA256SUMS.txt) · [Switchyard media and example checksums](https://github.com/Maharajahu/BLACKFURY-Inkling2-Mini/releases/download/v1.0.1/Switchyard-SHA256SUMS.txt)
+The expected result is `blackfury-inkling2-mini-v1.0.1-d2`. [Windows r3 checksum](https://github.com/Maharajahu/BLACKFURY-Inkling2-Mini/releases/download/v1.0.1-r3/Windows-r3-SHA256SUMS.txt) · [Switchyard media and example checksums](https://github.com/Maharajahu/BLACKFURY-Inkling2-Mini/releases/download/v1.0.1/Switchyard-SHA256SUMS.txt)
 
 ## Credits and project links
 

@@ -1,0 +1,320 @@
+{
+  "code": {
+    "input_tokens": 130560,
+    "output_tokens": 512,
+    "golden_tokens_sha256": "aad4d08acaf31b514962e9c348c0436c956ab7fb40f802ff70da9c171aa3bf81",
+    "reference": {
+      "receipts": [
+        "ng0-c",
+        "ngb0-c",
+        "ngd0-c"
+      ],
+      "prefill": {
+        "median": 11999.72526364309,
+        "min": 11997.775779986376,
+        "max": 12026.963501509666
+      },
+      "prefill_s": {
+        "median": 10.8802491,
+        "min": 10.8556079,
+        "max": 10.882017
+      },
+      "ttft": {
+        "median": 10.8813626,
+        "min": 10.8567377,
+        "max": 10.8832499
+      },
+      "decode": {
+        "median": 298.74780820835036,
+        "min": 298.64774521829014,
+        "max": 299.11432307472666
+      },
+      "load_s": {
+        "median": 9.1,
+        "min": 9.0,
+        "max": 9.1
+      },
+      "d2": [
+        {
+          "rounds": 110,
+          "accepted": 401,
+          "proposed": 576
+        },
+        {
+          "rounds": 110,
+          "accepted": 401,
+          "proposed": 576
+        },
+        {
+          "rounds": 110,
+          "accepted": 401,
+          "proposed": 576
+        }
+      ]
+    },
+    "selected": {
+      "receipts": [
+        "ng3-c",
+        "ngb3-c",
+        "ngd3-c"
+      ],
+      "prefill": {
+        "median": 12317.585855818808,
+        "min": 12237.017532901793,
+        "max": 12321.031264277099
+      },
+      "prefill_s": {
+        "median": 10.5994796,
+        "min": 10.5965156,
+        "max": 10.6692664
+      },
+      "ttft": {
+        "median": 10.6006644,
+        "min": 10.5977093,
+        "max": 10.6704538
+      },
+      "decode": {
+        "median": 299.071695503577,
+        "min": 299.0288875949826,
+        "max": 299.2260001277713
+      },
+      "load_s": {
+        "median": 9.1,
+        "min": 8.9,
+        "max": 9.3
+      },
+      "d2": [
+        {
+          "rounds": 110,
+          "accepted": 401,
+          "proposed": 576
+        },
+        {
+          "rounds": 110,
+          "accepted": 401,
+          "proposed": 576
+        },
+        {
+          "rounds": 110,
+          "accepted": 401,
+          "proposed": 576
+        }
+      ]
+    },
+    "prefill_rate_gain_pct": 2.648898913867437,
+    "decode_rate_gain_pct": 0.10841495278879343,
+    "prefill_saved_s": 0.2807694999999999
+  },
+  "notes": {
+    "input_tokens": 129024,
+    "output_tokens": 512,
+    "golden_tokens_sha256": "e87987af3d2e7f883a514111328f4fd026dbe55ea7352a805296a26114309785",
+    "reference": {
+      "receipts": [
+        "ng0-n",
+        "ngb0-n",
+        "ngd0-n"
+      ],
+      "prefill": {
+        "median": 12021.155982325145,
+        "min": 12011.72014099695,
+        "max": 12034.27238103336
+      },
+      "prefill_s": {
+        "median": 10.7330776,
+        "min": 10.7213794,
+        "max": 10.741509
+      },
+      "ttft": {
+        "median": 10.7342629,
+        "min": 10.7225235,
+        "max": 10.7426351
+      },
+      "decode": {
+        "median": 170.44524199772098,
+        "min": 170.25971870628868,
+        "max": 170.61121350380745
+      },
+      "load_s": {
+        "median": 9.1,
+        "min": 9.0,
+        "max": 9.4
+      },
+      "d2": [
+        {
+          "rounds": 211,
+          "accepted": 301,
+          "proposed": 734
+        },
+        {
+          "rounds": 211,
+          "accepted": 301,
+          "proposed": 734
+        },
+        {
+          "rounds": 211,
+          "accepted": 301,
+          "proposed": 734
+        }
+      ]
+    },
+    "selected": {
+      "receipts": [
+        "ng3-n",
+        "ngb3-n",
+        "ngd3-n"
+      ],
+      "prefill": {
+        "median": 12409.62985507027,
+        "min": 12301.172916036687,
+        "max": 12420.901397360072
+      },
+      "prefill_s": {
+        "median": 10.3970869,
+        "min": 10.3876519,
+        "max": 10.4887559
+      },
+      "ttft": {
+        "median": 10.398231,
+        "min": 10.3887726,
+        "max": 10.4899283
+      },
+      "decode": {
+        "median": 170.19684113996712,
+        "min": 170.07253277340973,
+        "max": 170.54403480353193
+      },
+      "load_s": {
+        "median": 9.1,
+        "min": 9.0,
+        "max": 9.1
+      },
+      "d2": [
+        {
+          "rounds": 211,
+          "accepted": 301,
+          "proposed": 734
+        },
+        {
+          "rounds": 211,
+          "accepted": 301,
+          "proposed": 734
+        },
+        {
+          "rounds": 211,
+          "accepted": 301,
+          "proposed": 734
+        }
+      ]
+    },
+    "prefill_rate_gain_pct": 3.23158499329268,
+    "decode_rate_gain_pct": -0.14573645755227016,
+    "prefill_saved_s": 0.3359907
+  },
+  "json": {
+    "input_tokens": 129024,
+    "output_tokens": 2048,
+    "golden_tokens_sha256": "201a3e9b51af87b80d575fe33d693c50c63633e96944414a75a06d31768dc345",
+    "reference": {
+      "receipts": [
+        "ng0-j",
+        "ngb0-j",
+        "ngd0-j"
+      ],
+      "prefill": {
+        "median": 12059.921501149905,
+        "min": 12007.49284528424,
+        "max": 12083.4403588088
+      },
+      "prefill_s": {
+        "median": 10.6985771,
+        "min": 10.6777537,
+        "max": 10.7452906
+      },
+      "ttft": {
+        "median": 10.6997258,
+        "min": 10.6789217,
+        "max": 10.7465532
+      },
+      "decode": {
+        "median": 294.5272124583486,
+        "min": 294.43837835538744,
+        "max": 294.71508473173867
+      },
+      "load_s": {
+        "median": 9.2,
+        "min": 9.2,
+        "max": 9.4
+      },
+      "d2": [
+        {
+          "rounds": 471,
+          "accepted": 1576,
+          "proposed": 2497
+        },
+        {
+          "rounds": 471,
+          "accepted": 1576,
+          "proposed": 2493
+        },
+        {
+          "rounds": 471,
+          "accepted": 1576,
+          "proposed": 2500
+        }
+      ]
+    },
+    "selected": {
+      "receipts": [
+        "ng3-j",
+        "ngb3-j",
+        "ngd3-j"
+      ],
+      "prefill": {
+        "median": 12345.405193547696,
+        "min": 12207.373783977908,
+        "max": 12368.075751856624
+      },
+      "prefill_s": {
+        "median": 10.4511758,
+        "min": 10.4320189,
+        "max": 10.5693495
+      },
+      "ttft": {
+        "median": 10.4523037,
+        "min": 10.4331415,
+        "max": 10.5705079
+      },
+      "decode": {
+        "median": 294.90737322458597,
+        "min": 294.3077051036795,
+        "max": 295.10402669228176
+      },
+      "load_s": {
+        "median": 9.1,
+        "min": 9.0,
+        "max": 9.4
+      },
+      "d2": [
+        {
+          "rounds": 471,
+          "accepted": 1576,
+          "proposed": 2495
+        },
+        {
+          "rounds": 471,
+          "accepted": 1576,
+          "proposed": 2501
+        },
+        {
+          "rounds": 471,
+          "accepted": 1576,
+          "proposed": 2493
+        }
+      ]
+    },
+    "prefill_rate_gain_pct": 2.367210204233672,
+    "decode_rate_gain_pct": 0.12907492080758143,
+    "prefill_saved_s": 0.24740129999999994
+  }
+}

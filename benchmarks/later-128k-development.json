@@ -1,0 +1,166 @@
+{
+  "scope": "isolated sampled D2 decode candidate on RTX 5090",
+  "conditions": {
+    "fresh_input": 129024,
+    "output": 2048,
+    "physical_streams": 1,
+    "temperature": 1,
+    "seed": 42
+  },
+  "cases": {
+    "prose": {
+      "decode_tps": {
+        "control": 201.50950010825517,
+        "candidate": 205.07559697360017,
+        "paired_pct": 1.7490604372247143,
+        "wins": 6,
+        "pairs": 6
+      },
+      "prefill_tps": {
+        "control": 13639.13680660625,
+        "candidate": 13663.722323830982,
+        "paired_pct": -0.15661673916320118,
+        "wins": 2,
+        "pairs": 6
+      },
+      "load_seconds": {
+        "control": 9.31709960004082,
+        "candidate": 9.294404999993276,
+        "paired_pct": -0.14524249526547406,
+        "wins": 1,
+        "pairs": 6
+      },
+      "ttft": {
+        "control": 9.461152,
+        "candidate": 9.4439892,
+        "paired_pct": 0.1568056459992362,
+        "wins": 4,
+        "pairs": 6
+      },
+      "accepted": [
+        [
+          1257,
+          1257,
+          1257,
+          1257,
+          1257,
+          1257
+        ],
+        [
+          1257,
+          1257,
+          1257,
+          1257,
+          1257,
+          1257
+        ]
+      ],
+      "all_speculative_counters_identical": true
+    },
+    "json": {
+      "decode_tps": {
+        "control": 315.9136734473358,
+        "candidate": 319.5621029536111,
+        "paired_pct": 1.2812098537671401,
+        "wins": 4,
+        "pairs": 4
+      },
+      "prefill_tps": {
+        "control": 13671.292774528396,
+        "candidate": 13611.768617056081,
+        "paired_pct": -0.2987545040613715,
+        "wins": 0,
+        "pairs": 4
+      },
+      "load_seconds": {
+        "control": 9.2972833000822,
+        "candidate": 9.301996700000018,
+        "paired_pct": -0.019030136522418806,
+        "wins": 2,
+        "pairs": 4
+      },
+      "ttft": {
+        "control": 9.43873775,
+        "candidate": 9.48005465,
+        "paired_pct": 0.29927332732563316,
+        "wins": 4,
+        "pairs": 4
+      },
+      "accepted": [
+        [
+          1592,
+          1592,
+          1592,
+          1592
+        ],
+        [
+          1592,
+          1592,
+          1592,
+          1592
+        ]
+      ],
+      "all_speculative_counters_identical": true
+    },
+    "code": {
+      "decode_tps": {
+        "control": 456.29524668150157,
+        "candidate": 459.7457960298596,
+        "paired_pct": 0.8520448352076548,
+        "wins": 4,
+        "pairs": 4
+      },
+      "prefill_tps": {
+        "control": 13642.8586679795,
+        "candidate": 13575.865399892153,
+        "paired_pct": -0.48978026591384727,
+        "wins": 1,
+        "pairs": 4
+      },
+      "load_seconds": {
+        "control": 9.297508299991023,
+        "candidate": 9.29719789995579,
+        "paired_pct": 0.13909616849714368,
+        "wins": 3,
+        "pairs": 4
+      },
+      "ttft": {
+        "control": 9.458291599999999,
+        "candidate": 9.5048601,
+        "paired_pct": 0.4936389699751409,
+        "wins": 3,
+        "pairs": 4
+      },
+      "accepted": [
+        [
+          1774,
+          1774,
+          1774,
+          1774
+        ],
+        [
+          1774,
+          1774,
+          1774,
+          1774
+        ]
+      ],
+      "all_speculative_counters_identical": true
+    }
+  },
+  "token_sha256": {
+    "prose": "1805f44b28db7ab47a2d5a3f244028238e6a7e5e17a5bc294eeef4afdd81d835",
+    "code": "1bd8bee9b032470ff2b3b0240a38559db61ffad2c22b21000b2d36d4c8045d2a",
+    "json": "6dcc5585e872197fde89e11f9f3e1ef8f900f4b23b90d10a9b2e7a41536c71c5"
+  },
+  "sha256": {
+    "engine/source/model.cu": "2e6ef3e8c37cba9a4d13e16a9821eae85ee1c130d5cd49f72c3fe8e475ce3803",
+    "engine/source/day_prose_front.cuh": "d0fb7aa9ee8473682e6ddc424065de76a738de20443a341dc3b84b0235f9c3fa",
+    "engine/bin/tensorfold-native.exe": "53a6141d0a818325eab772fac9744067e2e38d047f8b7b93e496736f23aeca5f",
+    "engine/bin/blackfury-inkling-kernels.dll": "6cd1b6d1ec59c595e4f940b584385d11c28895afdab0e1990490d352960e7e57",
+    "native.json": "755573be85a0f76aebb16883b43ad80886df81a721dd519e20e630a4dbd2db43",
+    "summary.json": "5e36abb0349f466030b383861b5c548632f423a6f03cd2570265a105c3be08a9",
+    "stage.py": "77cfd1bad626c283e2d901b74f6acc19428a032a932f6474e844ec7597c6d67b",
+    "measure.py": "e2eed29594893f5f3f91a177ba3157e13e35c1f8af05b10eeacc4d5f83c26115"
+  }
+}

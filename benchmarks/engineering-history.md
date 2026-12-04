@@ -91,3 +91,11 @@ RTX 5090, global D2 verification attention plus merge only. Against the precedin
 ## 2026-12-04 | Sampled single-stream D2 checkpoint
 
 On the RTX 5090 with 129,024 uncached input and 2,048 generated tokens, the first controls and final three-run medians were 388.02 to 406.40 tok/s on code, 286.97 to 300.90 on JSON Lines, and 187.07 to 197.34 on prose. The finalist reached 13,038 to 13,050 prefill tok/s across the three inputs. All 36 runs in the last projection comparison reproduced the saved token IDs and response choices. Two replays of a separate OMP mixed stream, with 121,910 input and 9,162 output tokens, averaged 294.29 tok/s versus 280.32 on the earlier checkpoint. Both reproduced the original visible text, reasoning and token IDs. The installed Beta remains intact. [Results, launch instructions and evidence](studies/runs/overnight-500-20k-20261203/RESULTS.md).
+
+## Archived comparisons
+
+- [local-wide](studies/speed-latency-06/local-wide-comparison.json)
+- [score](studies/speed-latency-06/score-comparison.json)
+- [mx-experts](studies/speed-latency-06/mx-experts-comparison.json)
+- [grouped-prefill](studies/speed-latency-06/grouped-prefill-comparison.json)
+- [group-schedule](studies/speed-latency-06/group-schedule-comparison.json)

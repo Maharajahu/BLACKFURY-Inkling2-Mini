@@ -1,0 +1,32 @@
+{
+  "context": 262144,
+  "sha256_exe": "9aa9ffc70d9d8d29db35e2904b2c587792419aea716f921e65c3498d83498a81",
+  "sha256_kernels": "11a795b6bb2d3064202a27a6006b339954859c5f9d753c3f7d7042568e687eb8",
+  "warm_cold_choices_ids_and_d2_match": true,
+  "rows": [
+    {
+      "phase": "cold",
+      "prompt": 250996,
+      "generated": 144,
+      "cached": 0,
+      "visible": "FJORD-6842",
+      "ttft_s": 26.9697981
+    },
+    {
+      "phase": "warm-edit",
+      "prompt": 250996,
+      "generated": 72,
+      "cached": 245760,
+      "visible": "ORBIT-5197",
+      "ttft_s": 1.1528048
+    },
+    {
+      "phase": "cold-edit",
+      "prompt": 250996,
+      "generated": 72,
+      "cached": 0,
+      "visible": "ORBIT-5197",
+      "ttft_s": 27.0331826
+    }
+  ]
+}

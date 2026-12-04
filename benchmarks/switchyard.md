@@ -48,4 +48,6 @@ The 222 requests included 216 tool calls. Prompt reuse accounted for 28,999,680 
 
 The largest sequence was 246,820 input plus 5,608 output tokens. On that request, prefill took **26.827 s** (**9,200.38 tok/s**), total time to first token was **93.093 s**, and native decode ran at **397.46 tok/s** for **14.107 s**. Minimum sampled free VRAM across the workload was **1.74 GiB**. The separate [cold qualification](gpu-256k.json) used the full 262,144-token window.
 
+During the agent session the board reported **98% median GPU utilization**, **493.29 W median board power** and **75 °C maximum temperature**. The largest simultaneous read-plus-write sample was **1,015.47 GB/s** (decimal). These are device-wide observations over the session, including pauses. [4,367 board samples and 5,308 bandwidth samples summarized](switchyard-hardware.json)
+
 [Back to the release overview](../README.md) · [All benchmark evidence](README.md)

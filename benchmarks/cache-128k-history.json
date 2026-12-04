@@ -1,0 +1,167 @@
+{
+  "scope": "Earlier 128K cache qualification, same-build OFF/ON",
+  "exe_sha256": "76df4ea385420045460ac99a293a3483bf2fd15064504dd308e1d53597f94410",
+  "kernel_sha256": "d28929afe790212cd1b2c20f8894cf449f04e120755b77acaace8b0bec14598b",
+  "pairs": {
+    "small-A": {
+      "input": 2253,
+      "cached": 0,
+      "off_ttft_s": 0.3529606,
+      "on_ttft_s": 0.366769,
+      "matches": {
+        "ids": true,
+        "finish": true,
+        "answer": true,
+        "speculative": true
+      },
+      "output_ids_sha256": "274575e82ed007909b68e57299d2c20583739f96cf4755e5fb1cedf48de2f235",
+      "d2": {
+        "rounds": 25,
+        "drafted": 77,
+        "accepted": 23,
+        "acceptance_rate": 0.2987012987012987,
+        "tokens_per_round": 1.92
+      }
+    },
+    "small-B": {
+      "input": 2255,
+      "cached": 0,
+      "off_ttft_s": 0.1992108,
+      "on_ttft_s": 0.201525,
+      "matches": {
+        "ids": true,
+        "finish": true,
+        "answer": true,
+        "speculative": true
+      },
+      "output_ids_sha256": "46b6c69914a0e1824d7e2a15c8fbbf5ca3d90bc9fd1e4ee60dc30c1ded7d98b3",
+      "d2": {
+        "rounds": 25,
+        "drafted": 79,
+        "accepted": 22,
+        "acceptance_rate": 0.27848101265822783,
+        "tokens_per_round": 1.92
+      }
+    },
+    "small-repeat": {
+      "input": 2255,
+      "cached": 2255,
+      "off_ttft_s": 0.1990234,
+      "on_ttft_s": 0.0025152,
+      "matches": {
+        "ids": true,
+        "finish": true,
+        "answer": true,
+        "speculative": true
+      },
+      "output_ids_sha256": "46b6c69914a0e1824d7e2a15c8fbbf5ca3d90bc9fd1e4ee60dc30c1ded7d98b3",
+      "d2": {
+        "rounds": 25,
+        "drafted": 79,
+        "accepted": 22,
+        "acceptance_rate": 0.27848101265822783,
+        "tokens_per_round": 1.92
+      }
+    },
+    "small-seed-change": {
+      "input": 2255,
+      "cached": 0,
+      "off_ttft_s": 0.1989522,
+      "on_ttft_s": 0.2012827,
+      "matches": {
+        "ids": true,
+        "finish": true,
+        "answer": true,
+        "speculative": true
+      },
+      "output_ids_sha256": "89829b4df9212817c50468c1251321ca0f9639433351a6309ced4a2097bb8011",
+      "d2": {
+        "rounds": 15,
+        "drafted": 60,
+        "accepted": 33,
+        "acceptance_rate": 0.55,
+        "tokens_per_round": 3.2
+      }
+    },
+    "small-early-edit": {
+      "input": 2258,
+      "cached": 0,
+      "off_ttft_s": 0.2004199,
+      "on_ttft_s": 0.2022612,
+      "matches": {
+        "ids": true,
+        "finish": true,
+        "answer": true,
+        "speculative": true
+      },
+      "output_ids_sha256": "0d538c1e71ca64169552f1f1559dbe09eb66f399bd7b4c3541afa5a5e3224f8d",
+      "d2": {
+        "rounds": 17,
+        "drafted": 61,
+        "accepted": 30,
+        "acceptance_rate": 0.4918032786885246,
+        "tokens_per_round": 2.823529411764706
+      }
+    },
+    "long-A": {
+      "input": 130209,
+      "cached": 0,
+      "off_ttft_s": 9.5457627,
+      "on_ttft_s": 9.5695931,
+      "matches": {
+        "ids": true,
+        "finish": true,
+        "answer": true,
+        "speculative": true
+      },
+      "output_ids_sha256": "faf3484ec30995e1181af9fff9eed34d5249a755d496118495586ace8700c2b0",
+      "d2": {
+        "rounds": 38,
+        "drafted": 135,
+        "accepted": 58,
+        "acceptance_rate": 0.42962962962962964,
+        "tokens_per_round": 2.526315789473684
+      }
+    },
+    "long-B": {
+      "input": 130785,
+      "cached": 114688,
+      "off_ttft_s": 9.5784106,
+      "on_ttft_s": 1.7307857,
+      "matches": {
+        "ids": true,
+        "finish": true,
+        "answer": true,
+        "speculative": true
+      },
+      "output_ids_sha256": "323c3f5ac5ef03e1670879ea3a9e51d3e8a6a427c0fc977c058dc987f3a410ad",
+      "d2": {
+        "rounds": 34,
+        "drafted": 131,
+        "accepted": 61,
+        "acceptance_rate": 0.46564885496183206,
+        "tokens_per_round": 2.823529411764706
+      }
+    },
+    "long-B-repeat": {
+      "input": 130785,
+      "cached": 114688,
+      "off_ttft_s": 9.5915189,
+      "on_ttft_s": 1.730141,
+      "matches": {
+        "ids": true,
+        "finish": true,
+        "answer": true,
+        "speculative": true
+      },
+      "output_ids_sha256": "323c3f5ac5ef03e1670879ea3a9e51d3e8a6a427c0fc977c058dc987f3a410ad",
+      "d2": {
+        "rounds": 34,
+        "drafted": 131,
+        "accepted": 61,
+        "acceptance_rate": 0.46564885496183206,
+        "tokens_per_round": 2.823529411764706
+      }
+    }
+  }
+}
