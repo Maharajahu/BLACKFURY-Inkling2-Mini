@@ -8,6 +8,11 @@
   <a href="#watch-the-recordings"><img src="figures/buttons/videos.png" width="144" height="44" alt="Watch videos"></a>
 </p>
 
+<p align="center">
+  <a href="https://x.com/ToolBraidComp"><img src="figures/buttons/x.png" width="161" height="36" alt="@ToolBraidComp on X"></a>
+  <a href="https://buymeacoffee.com/dumitrescup"><img src="figures/buttons/coffee.png" width="158" height="36" alt="Buy Me a Coffee"></a>
+</p>
+
 <p align="center"><a href="#native-256k-qualification">Native 256K</a> · <a href="benchmarks/README.md">Measurement data</a> · <a href="https://github.com/Maharajahu/BLACKFURY-Inkling2-Mini/releases/latest">Release notes</a></p>
 
 <p align="center"><img src="figures/blackfury-exact-logo.png" width="470" alt="BLACKFURY Exact"></p>
@@ -195,4 +200,4 @@ The Windows package includes the TensorFold executable, the BLACKFURY CUDA kerne
 
 I built this Inkling runtime on [TensorFold](https://github.com/ashhart/TensorFold) and use my [ByteHinge](https://github.com/Maharajahu/ByteHinge) technology for embedding lookup. [Target checkpoint](https://huggingface.co/thinkingmachines/Inkling-2-Mini) · [Inkling DFlash2 drafter](https://huggingface.co/incoai/Inkling-2-Mini-DFlash2) · [Runtime and third-party notices](NOTICE.md)
 
-Follow [@ToolBraidComp on X](https://x.com/ToolBraidComp) for release updates. [ToolBraid Companion](https://github.com/Maharajahu/ToolBraid-Companion) · [Support my work](https://buymeacoffee.com/dumitrescup)
+[ToolBraid Companion](https://github.com/Maharajahu/ToolBraid-Companion)
