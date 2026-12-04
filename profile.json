@@ -4,7 +4,7 @@
   "status": "stable",
   "binary": "bin/tensorfold-native.exe",
   "kernels": "bin/blackfury-inkling-kernels.dll",
-  "model_path": "C:/AI/Models/Inkling-2-Mini",
+  "model_path": "models/Inkling-2-Mini",
   "checkpoint": "thinkingmachines/Inkling-2-Mini",
   "revision": "1fb4134b9a74f9681054f4ef82e4bf1f458a2337",
   "template": "inkling2-mini.jinja",
@@ -113,7 +113,7 @@
     "models/Inkling-2-Mini-DFlash2/config.json": "d094e435eb939e01fca6297f637c5af35e3da4b552f8e1ab0a181cd278a1cefa",
     "lib/tfgrammar.dll": "878f41668547b802867c5eeb1128ee6dd1b99c2794bbf63c20ca6f8fa4e8ebe0",
     "bin/tensorfold-native.exe": "9aa9ffc70d9d8d29db35e2904b2c587792419aea716f921e65c3498d83498a81",
-    "bin/blackfury-inkling-kernels.dll": "11a795b6bb2d3064202a27a6006b339954859c5f9d753c3f7d7042568e687eb8",
+    "bin/blackfury-inkling-kernels.dll": "bfcaf418a42d4601464cc9e268fa05a5421f628e7e0352fde24bb15c80de9561",
     "bin/cublas64_13.dll": "1119dbca0a808e0c8850bb4221e330daf0b5ddb348d62d37b6ac533854723df9",
     "bin/cublasLt64_13.dll": "0f5bc315fef706b5626248ebd74e8a48a9e82fa2f0cad38330f5f70984913107"
   },

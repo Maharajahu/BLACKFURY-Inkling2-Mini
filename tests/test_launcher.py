@@ -39,6 +39,17 @@ def test_complete_model(target):
     launcher.verify_target(*target, full=True)
 
 
+def test_model_directory_uses_runtime_root_by_default(tmp_path, monkeypatch):
+    monkeypatch.setattr(launcher, "ROOT", tmp_path / "runtime")
+    monkeypatch.delenv("BLACKFURY_MODEL_DIR", raising=False)
+    profile = {"model_path": "models/Inkling-2-Mini"}
+    assert launcher.model_directory(profile) == tmp_path / "runtime" / profile["model_path"]
+
+    monkeypatch.chdir(tmp_path)
+    monkeypatch.setenv("BLACKFURY_MODEL_DIR", "existing-model")
+    assert launcher.model_directory(profile) == tmp_path / "existing-model"
+
+
 @pytest.mark.parametrize("change", ["missing", "truncated", "same-size", "metadata", "revision"])
 def test_rejects_invalid_model(target, change):
     model, profile = target

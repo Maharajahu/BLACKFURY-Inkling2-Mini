@@ -1,0 +1,48 @@
+{
+  "runtime": "Windows x64 packaging r4",
+  "sha256_exe": "9aa9ffc70d9d8d29db35e2904b2c587792419aea716f921e65c3498d83498a81",
+  "sha256_kernels": "bfcaf418a42d4601464cc9e268fa05a5421f628e7e0352fde24bb15c80de9561",
+  "matches_r3_code_128k": {
+    "input": 129024,
+    "output": 2048,
+    "prompt_ids_sha256": "ffdfe049aaebb27b140bf55b5f9d3ac9821679a1abc0eb8cb09b326ec10a9c2c",
+    "output_ids_sha256": "3d56f31490557197f59e724d844bbe675021d075d647e196a32f52280bbf12b9",
+    "choices_sha256": "2a41052ae326c116537e9c579e800bd43f39c18fdd96cf2a98570c51fe8ae815",
+    "d2": {
+      "rounds": 273,
+      "drafted": 2524,
+      "accepted": 1774,
+      "acceptance_rate": 0.7028526148969889,
+      "tokens_per_round": 7.501831501831502
+    }
+  },
+  "cache_retrieval_256k": {
+    "matched_warm_cold_output_choice_ids_and_d2": true,
+    "runs": [
+      {
+        "phase": "cold",
+        "prompt": 250996,
+        "generated": 144,
+        "cached": 0,
+        "visible": "FJORD-6842",
+        "ttft_s": 26.8596173
+      },
+      {
+        "phase": "warm-edit",
+        "prompt": 250996,
+        "generated": 72,
+        "cached": 245760,
+        "visible": "ORBIT-5197",
+        "ttft_s": 1.1519617
+      },
+      {
+        "phase": "cold-edit",
+        "prompt": 250996,
+        "generated": 72,
+        "cached": 0,
+        "visible": "ORBIT-5197",
+        "ttft_s": 26.9634763
+      }
+    ]
+  }
+}

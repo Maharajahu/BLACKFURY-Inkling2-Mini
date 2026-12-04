@@ -3,7 +3,6 @@ import argparse
 import hashlib
 import importlib.util
 import json
-import os
 from pathlib import Path
 from socket import socket
 import subprocess
@@ -103,7 +102,7 @@ def main():
     profile = json.loads((root / "profile.json").read_bytes())
     cmd, env = launcher.configuration(profile, False)
     if args.fixtures == "-":
-        model = Path(os.environ.get("BLACKFURY_MODEL_DIR") or profile["model_path"])
+        model = launcher.model_directory(profile)
         requests = example_requests(model)
     else:
         requests = {k: json.loads((Path(args.fixtures) / (k + ".json")).read_bytes()) for k in ("code","json","prose")}

@@ -1,7 +1,7 @@
 <h1 align="center">BLACKFURY Inkling2 Mini v1.0.1</h1>
 <p align="center"><strong>Inkling 2 Mini on one RTX 5090</strong><br>Windows x64 · TensorFold CUDA · DFlash2 · ByteHinge</p>
 
-<p align="center"><a href="https://github.com/Maharajahu/BLACKFURY-Inkling2-Mini/releases/download/v1.0.1-r3/BLACKFURY-Inkling2-Mini-v1.0.1-Windows-x64-RTX5090-r3.zip"><strong>Download Windows runtime</strong></a> · <a href="#quick-start">Quickstart</a> · <a href="#128k-release-benchmarks">Benchmarks</a> · <a href="#native-256k-qualification">Native 256K</a> · <a href="#watch-the-recordings">Videos</a> · <a href="benchmarks/README.md">Measurement data</a> · <a href="https://github.com/Maharajahu/BLACKFURY-Inkling2-Mini/releases/tag/v1.0.1-r3">Release notes</a></p>
+<p align="center"><a href="https://github.com/Maharajahu/BLACKFURY-Inkling2-Mini/releases/download/v1.0.1-r4/BLACKFURY-Inkling2-Mini-v1.0.1-Windows-x64-RTX5090-r4.zip"><strong>Download Windows runtime</strong></a> · <a href="#quick-start">Quickstart</a> · <a href="#128k-release-benchmarks">Benchmarks</a> · <a href="#native-256k-qualification">Native 256K</a> · <a href="#watch-the-recordings">Videos</a> · <a href="benchmarks/README.md">Measurement data</a> · <a href="https://github.com/Maharajahu/BLACKFURY-Inkling2-Mini/releases/tag/v1.0.1-r4">Release notes</a></p>
 
 <p align="center"><img src="figures/blackfury-exact-logo.png" width="470" alt="BLACKFURY Exact"></p>
 
@@ -131,7 +131,7 @@ On the earlier OMP coding suite, the four-problem set passed **26/26 checks**, a
 
 ## Quick start
 
-1. Download the [Windows x64 release archive](https://github.com/Maharajahu/BLACKFURY-Inkling2-Mini/releases/download/v1.0.1-r3/BLACKFURY-Inkling2-Mini-v1.0.1-Windows-x64-RTX5090-r3.zip) and extract it. The archive includes the executable, CUDA kernels, required DLLs, launcher and notices. Use Windows x64, an RTX 5090, a compatible NVIDIA driver and Python 3.11 or later.
+1. Download the [Windows x64 release archive](https://github.com/Maharajahu/BLACKFURY-Inkling2-Mini/releases/download/v1.0.1-r4/BLACKFURY-Inkling2-Mini-v1.0.1-Windows-x64-RTX5090-r4.zip) and extract it. The archive includes the executable, CUDA kernels, required DLLs, launcher and notices. Use Windows x64, an RTX 5090, a compatible NVIDIA driver and Python 3.11 or later.
 2. In the extracted directory, run the following commands to fetch the two pinned checkpoints and verify the runtime. To choose another base model directory, set the PowerShell environment variable `$env:BLACKFURY_MODEL_DIR` before downloading and launching.
 
 ```powershell
@@ -141,9 +141,9 @@ python fetch_models.py
 & ".\Start Inkling2 Mini.cmd"
 ```
 
-The target downloads to `C:/AI/Models/Inkling-2-Mini`. To use another drive, set `$env:BLACKFURY_MODEL_DIR = 'D:\Models\Inkling-2-Mini'` before fetching and starting. The drafter goes in `models/Inkling-2-Mini-DFlash2/` beside the launcher. The main target weight shard is 19.53 GB and the drafter weight file is 0.99 GB; the downloader also fetches tokenizer, configuration and supporting files. [Target model card](https://huggingface.co/thinkingmachines/Inkling-2-Mini) · [Drafter model card](https://huggingface.co/incoai/Inkling-2-Mini-DFlash2)
+By default, both checkpoints download into separate folders under `models/` beside the launcher. To use an existing target checkpoint, set `$env:BLACKFURY_MODEL_DIR` to its folder before launching. The DFlash2 checkpoint stays in `models/Inkling-2-Mini-DFlash2/` beside the launcher. The main target weight shard is 19.53 GB and the drafter weight file is 0.99 GB; the downloader also fetches tokenizer, configuration and supporting files. [Target model card](https://huggingface.co/thinkingmachines/Inkling-2-Mini) · [Drafter model card](https://huggingface.co/incoai/Inkling-2-Mini-DFlash2)
 
-The [profile](profile.json) pins the executable, kernel DLL, libraries, chat template and model revisions. The r3 installer checks all pinned target files and hashes the full weight shards with `--check`. Normal startup validates target file sizes and checkpoint metadata. The Windows download uses the retrievable revision whose 12 runtime files match the benchmark installation. The host executable and CUDA kernel DLL have the same hashes as the original release. [Model file identities](benchmarks/model-identity.json) · [Original packaged runtime test](benchmarks/package-smoke.json)
+The [profile](profile.json) pins the executable, kernel DLL, libraries, chat template and model revisions. Use `--check` to verify the complete pinned checkpoints. The r4 package keeps the original host executable and rebuilds the CUDA kernel DLL from the same source. The throughput figures above identify the originally measured binaries. [Validation of the rebuilt Windows package](benchmarks/portable-validation.json) · [Model file identities](benchmarks/model-identity.json)
 
 | Setting | Value |
 | --- | --- |
@@ -161,7 +161,7 @@ With the server running, check its model ID in a second PowerShell window.
 (Invoke-RestMethod 'http://127.0.0.1:30953/v1/models').data.id
 ```
 
-The expected result is `blackfury-inkling2-mini-v1.0.1-d2`. [Windows r3 checksum](https://github.com/Maharajahu/BLACKFURY-Inkling2-Mini/releases/download/v1.0.1-r3/Windows-r3-SHA256SUMS.txt) · [Switchyard media and example checksums](https://github.com/Maharajahu/BLACKFURY-Inkling2-Mini/releases/download/v1.0.1-r3/Media-SHA256SUMS.txt)
+The expected result is `blackfury-inkling2-mini-v1.0.1-d2`. [Windows r4 checksum](https://github.com/Maharajahu/BLACKFURY-Inkling2-Mini/releases/download/v1.0.1-r4/Windows-r4-SHA256SUMS.txt) · [Switchyard media and example checksums](https://github.com/Maharajahu/BLACKFURY-Inkling2-Mini/releases/download/v1.0.1-r3/Media-SHA256SUMS.txt)
 
 ### Send a first coding request
 
@@ -182,7 +182,7 @@ $reply.choices[0].message.content
 
 ## Windows package contents
 
-The runtime download is **437.8 MB**. NVIDIA cuBLASLt and cuBLAS account for **377.4 MB** and **51.0 MB** compressed. The TensorFold executable and BLACKFURY CUDA kernels together account for **8.15 MB**. The archive also includes the launcher, tokenizer template, checkpoint manifest, regression tools and license notices. The target and DFlash2 weights download separately during setup.
+The Windows package includes the TensorFold executable, the BLACKFURY CUDA kernels, NVIDIA cuBLAS and cuBLASLt, the launcher, verification tools and license notices. The model and drafter download separately.
 
 ## Credits and project links
 

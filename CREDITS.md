@@ -16,9 +16,9 @@ The Windows runtime downloads the target and drafter from their publishers. [Set
 
 | Selection | Revision | Destination |
 | --- | --- | --- |
-| `thinkingmachines/Inkling-2-Mini` | `1fb4134b9a74f9681054f4ef82e4bf1f458a2337` | `C:/AI/Models/Inkling-2-Mini` or `BLACKFURY_MODEL_DIR` |
+| `thinkingmachines/Inkling-2-Mini` | `1fb4134b9a74f9681054f4ef82e4bf1f458a2337` | `models/Inkling-2-Mini/` beside the launcher or `BLACKFURY_MODEL_DIR` |
 | `incoai/Inkling-2-Mini-DFlash2` | `4f9088ea66c21f2b99ed657d1941c306b03e84d2` | `models/Inkling-2-Mini-DFlash2/` in the extracted runtime |
 
-The first Windows archive recorded the target revision from the installed download metadata. Hugging Face subsequently returned HTTP 404 for that revision. The **r2** package pins the publisher's retrievable initial upload. I hashed the 12 target runtime files and the two drafter files on the benchmark machine and matched each one to its upstream object. The Windows executable and kernel DLL are identical across both archives.
+The first Windows archive recorded the target revision from the installed download metadata. Hugging Face subsequently returned HTTP 404 for that revision. The **r2** package pins the publisher's retrievable initial upload. I hashed the 12 target runtime files and the two drafter files on the benchmark machine and matched each one to its upstream object. The r3 package retained the r2 runtime binaries. The r4 package rebuilds the kernel DLL from the same source without machine-specific build paths.
 
 [Project updates on X](https://x.com/ToolBraidComp) · [ToolBraid Companion](https://github.com/Maharajahu/ToolBraid-Companion) · [Support my work](https://buymeacoffee.com/dumitrescup)

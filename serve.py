@@ -12,6 +12,11 @@ import subprocess
 ROOT = Path(__file__).resolve().parent
 
 
+def model_directory(profile):
+    override = os.environ.get("BLACKFURY_MODEL_DIR")
+    return Path(override).resolve() if override else (ROOT / profile["model_path"]).resolve()
+
+
 def digest(path):
     with path.open("rb") as stream:
         return hashlib.file_digest(stream, "sha256").hexdigest()
@@ -43,7 +48,7 @@ def verify_target(model, profile, full=False):
 
 def configuration(profile, serial, full=False):
     binary = ROOT / profile["binary"]
-    model = Path(os.environ.get("BLACKFURY_MODEL_DIR") or profile["model_path"])
+    model = model_directory(profile)
     drafter = ROOT / profile["drafter"]
     template = ROOT / profile["template"]
     verify_target(model, profile, full)
