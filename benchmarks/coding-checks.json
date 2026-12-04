@@ -1,0 +1,57 @@
+{
+  "scope": "Earlier DFlash2 OMP build, 128K configuration",
+  "registered_suite": "not_passed",
+  "cases": {
+    "four-problems": {
+      "status": "passed",
+      "passed_cases": 4,
+      "total_cases": 4,
+      "checks_passed": 26,
+      "checks_executed": 26,
+      "checks_expected": 26
+    },
+    "async-10": {
+      "supplied_tests_unchanged": true,
+      "status": "passed"
+    }
+  },
+  "async_23": "failed",
+  "codeatlas": {
+    "checks": {
+      "sample CLI computes exact transitive impact": true,
+      "unseen package resolves relative and downstream imports": true,
+      "unrelated module isolated": true,
+      "cycle terminates and deduplicates paths": true,
+      "unseen cycle has exact members": true,
+      "missing file returns an error": true,
+      "explain reports the shortest transitive path": true,
+      "unreachable dependency is reported on stderr": true
+    },
+    "model_tests": {
+      "exit": 0,
+      "output": "....................                                                     [100%]\n20 passed in 1.17s\n"
+    },
+    "sample": {
+      "affected": [
+        "report.py",
+        "shop/checkout.py",
+        "shop/pricing.py"
+      ]
+    },
+    "unseen": {
+      "affected": [
+        "lib/a.py",
+        "lib/tax.py",
+        "root_client.py"
+      ]
+    },
+    "cycles": {
+      "cycles": [
+        [
+          "c1.py",
+          "c2.py"
+        ]
+      ]
+    }
+  }
+}

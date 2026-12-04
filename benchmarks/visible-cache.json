@@ -1,0 +1,22 @@
+[
+  {
+    "field": "Build receipt",
+    "expected": "FJORD-6842",
+    "visible": "FJORD-6842",
+    "input": 253291,
+    "cached": 0,
+    "output": 79,
+    "ttft": 27.5313298,
+    "finish": "stop"
+  },
+  {
+    "field": "Audit tag",
+    "expected": "ORBIT-5197",
+    "visible": "ORBIT-5197",
+    "input": 253291,
+    "cached": 245760,
+    "output": 249,
+    "ttft": 1.5323731,
+    "finish": "stop"
+  }
+]

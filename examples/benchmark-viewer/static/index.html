@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BLACKFURY Inkling 2 Mini — Benchmark Viewer</title>
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="data:,">
+</head>
+<body>
+<div class="app">
+  <header class="top">
+    <div>
+      <h1>BLACKFURY Inkling 2 Mini <span class="sub">— offline benchmark viewer</span></h1>
+      <div style="color:var(--muted); font-size:12px; margin-top:2px;" id="run-meta">–</div>
+    </div>
+    <nav class="pills" id="pills" aria-label="Run selector"></nav>
+  </header>
+  <section id="kpis" class="kpis" aria-label="Key metrics"></section>
+  <main id="main"></main>
+  <footer class="footer" id="footer"></footer>
+</div>
+<script src="charts.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

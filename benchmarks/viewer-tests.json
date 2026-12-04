@@ -1,0 +1,26 @@
+{
+  "pytest": {
+    "exit_code": 0,
+    "output": "............                                                             [100%]\n12 passed in 0.11s\n"
+  },
+  "browser": {
+    "frames": 1800,
+    "fps": 60,
+    "seconds": 30,
+    "screenshots": 1295,
+    "page_errors": [],
+    "source_check": {
+      "run": "coding-suite",
+      "request": 4,
+      "display_decode_tps": 451.0,
+      "raw_decode_tps": 451.11653717247754
+    },
+    "interactions": [
+      "Code Atlas overview",
+      "Coding Suite",
+      "request detail",
+      "GPU memory scroll",
+      "comparison"
+    ]
+  }
+}

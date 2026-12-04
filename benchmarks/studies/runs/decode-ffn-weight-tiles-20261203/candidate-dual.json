@@ -1,0 +1,30 @@
+{
+  "name": "Inkling 2 Mini Beta D2 - dual",
+  "status": "experimental; explicit opt-in",
+  "base": "sampled Beta plus previously measured width-aware attention",
+  "executable": "dual-engine/bin/tensorfold-native.exe",
+  "dll": "dual-engine/bin/blackfury-inkling-kernels.dll",
+  "switches": {
+    "BF_COMPACT_ATTN_KEYS": "1",
+    "BF_D2_COUPLED": "1",
+    "BF_D2_DUAL": "1",
+    "BF_D2_SUFFIX_ASSIST": "1"
+  },
+  "sampling": {
+    "temperature": 1,
+    "seed": 42
+  },
+  "evidence": "summary.json",
+  "patch": "d2-dual.patch",
+  "active_profile_modified": false,
+  "sha256": {
+    "dual-engine/bin/tensorfold-native.exe": "01c17d32423c8b744b48645f53b2254a39dfb4f9dd8673a2b394ae4ac5b0c09f",
+    "dual-engine/bin/blackfury-inkling-kernels.dll": "037f4e2447562a90a8290d18d87fc7bb9ed58b53e157fb4783b8bc3382862198",
+    "d2-dual.patch": "18ac079684cdc561222b7a31671a8d897ef34505c197cd7263a27ef00f10def7"
+  },
+  "source_base_sha256": {
+    "model.cu": "9ab694b34d3d074b9ccfacb17977a8e139cb564745111f007e36e1e2a80aac2f",
+    "inkling_dflash2.cuh": "e03b61c1eb234670a9e3ff3f8e273a4c9c47811c195325c45aa39d0f605a4a52",
+    "inkling_dflash2_kernels.cuh": "3473edc4d94bbdddce3f8e7161eb5361ab7ca891eb09167eaf2978182ec6a637"
+  }
+}

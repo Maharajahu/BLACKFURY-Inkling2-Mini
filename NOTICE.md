@@ -1,0 +1,1 @@
+BLACKFURY Inkling2 Mini is an independently modified TensorFold runtime with an Inkling DFlash2 profile. TensorFold and third-party notices accompany this distribution in licenses/. ByteHinge is a BLACKFURY technology. The NVIDIA libraries retain their own terms. Target and drafter weights are supplied separately by their respective publishers.

@@ -1,0 +1,24 @@
+{
+  "name": "Inkling 2 Mini Beta D2 - suffix-assisted candidate",
+  "status": "experimental; explicit opt-in",
+  "base": "sampled Beta plus previously measured width-aware attention",
+  "executable": "suffix-engine/bin/tensorfold-native.exe",
+  "dll": "suffix-engine/bin/blackfury-inkling-kernels.dll",
+  "switches": {
+    "BF_COMPACT_ATTN_KEYS": "1",
+    "BF_D2_SUFFIX_ASSIST": "1"
+  },
+  "sampling": {
+    "temperature": 1,
+    "seed": 42
+  },
+  "evidence": "summary.json",
+  "patch_base_sha256": "9ab694b34d3d074b9ccfacb17977a8e139cb564745111f007e36e1e2a80aac2f",
+  "patch": "d2-suffix.patch",
+  "active_profile_modified": false,
+  "sha256": {
+    "suffix-engine/bin/tensorfold-native.exe": "01c17d32423c8b744b48645f53b2254a39dfb4f9dd8673a2b394ae4ac5b0c09f",
+    "suffix-engine/bin/blackfury-inkling-kernels.dll": "737188b8fd8d1e42aed742a40d7972c7824c3983b80081a9fb583e4f2a11af69",
+    "d2-suffix.patch": "81badc294853dd5f479969a4f3ff80f941bd85343af33b02886f5ca8ae632bb6"
+  }
+}

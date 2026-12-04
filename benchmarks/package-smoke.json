@@ -1,0 +1,11 @@
+{
+  "archive_extracted": true,
+  "weights": "existing pinned target and drafter",
+  "profile_check": "passed",
+  "model": "blackfury-inkling2-mini-v1.0.1-d2",
+  "gpu": "NVIDIA GeForce RTX 5090",
+  "backend": "cuda",
+  "runtime_version": "1.2.6",
+  "generated_reply": "READY",
+  "finish": "stop"
+}

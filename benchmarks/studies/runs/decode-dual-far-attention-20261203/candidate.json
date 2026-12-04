@@ -1,0 +1,43 @@
+{
+  "name": "Inkling 2 Mini Beta D2 / recent-first attention",
+  "status": "experimental; explicit opt-in",
+  "base": "measured dual-engine",
+  "executable": "engine/bin/tensorfold-native.exe",
+  "dll": "engine/bin/blackfury-inkling-kernels.dll",
+  "switches": {
+    "BF_COMPACT_ATTN_KEYS": "1",
+    "BF_D2_COUPLED": "1",
+    "BF_D2_DUAL": "1",
+    "BF_D2_SUFFIX_ASSIST": "1"
+  },
+  "sampling": {
+    "temperature": 1,
+    "seed": 42
+  },
+  "evidence": "summary.json",
+  "patch": "candidate.patch",
+  "active_profile_modified": false,
+  "sha256": {
+    "engine/bin/tensorfold-native.exe": "01c17d32423c8b744b48645f53b2254a39dfb4f9dd8673a2b394ae4ac5b0c09f",
+    "engine/bin/blackfury-inkling-kernels.dll": "192442ab6eb524a1b3081414dec3ad946f9b033e4eba1cb9ff8a0c6103a7770b",
+    "candidate.patch": "372c8009f3907fa01ebca25a5ba8f1aba9aa529a30f4e682c8fbc99a9091834d"
+  },
+  "source_base_sha256": {
+    "attention.cuh": "21d8de2b9adc6d9138164e938608ff38562f54911bb107ef15e57bc04eb15d31",
+    "model.cu": "746337cee22b73271c9dc86115dd2cae5bdd69e425852c8e42e2a10dff997b38"
+  },
+  "control_switches": {
+    "BF_COMPACT_ATTN_KEYS": "1",
+    "BF_D2_COUPLED": "1",
+    "BF_D2_DUAL": "1",
+    "BF_D2_SUFFIX_ASSIST": "1"
+  },
+  "candidate_switches": {
+    "BF_COMPACT_ATTN_KEYS": "1",
+    "BF_D2_COUPLED": "1",
+    "BF_D2_DUAL": "1",
+    "BF_D2_SUFFIX_ASSIST": "1",
+    "BF_ATTN_RECENT_FIRST": "1"
+  },
+  "usage": "Use candidate_switches for the measured recent-first route. To reproduce control, use control_switches and remove BF_ATTN_RECENT_FIRST from the environment."
+}
