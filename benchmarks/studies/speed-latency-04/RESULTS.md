@@ -27,7 +27,7 @@ The selected module passed 1,408 tensor comparisons encompassing 315,787,051,008
 
 The threshold check replayed fresh prompts of 8,191, 8,192, 8,193, 9,000 and 12,288 tokens with both configurations. The 8,191-row case took the original path. All five output comparisons passed, including the scratch-fit fallback at the native threshold. Boundary results
 
-Start the selected private runtime with Start Inkling D2 tuned.cmd. The pinned kernel DLL has SHA-256 `81455dab1dff24edbbd1776d86a89286553a7d9b4e2e8ff75908944a9e2daba8`. CUDA source · Model integration
+The measured kernel DLL has SHA-256 `81455dab1dff24edbbd1776d86a89286553a7d9b4e2e8ff75908944a9e2daba8`.
 
 ## Changes to the expert projections
 
@@ -49,7 +49,7 @@ Raw prompts, responses, timings and diagnostics are indexed by the run directori
 
 ## Additional experiments
 
-Two instrumented requests exercised 240 common pairs of inner dimension and padded expert size. Four alternative cuBLASLt plans consistently beat the default by at least 5% in the warm matrix microtests. Applying those four plans together gave 10,238 vs 10,275 tok/s on coding, 10,244 vs 10,316 on notes, and 10,309 vs 10,294 on JSON Lines. The private launcher retains the default matrix plans. Microtest selections · Selection criteria
+Two instrumented requests exercised 240 common pairs of inner dimension and padded expert size. Four alternative cuBLASLt plans consistently beat the default by at least 5% in the warm matrix microtests. Applying those four plans together gave 10,238 vs 10,275 tok/s on coding, 10,244 vs 10,316 on notes, and 10,309 vs 10,294 on JSON Lines. The selected profile retained the default matrix plans.
 
 An independent D2 test shared the global verification attention's value columns among warps within a block. On coding, 24 comparisons covered 204,472,320 bytes of attention partials. On notes, 28 comparisons covered 221,894,400 bytes. Each matched the original GPU results, including softmax normalization. The coding screen moved from 284.20 to 285.47 decode tok/s. The 2,048-token JSON Lines screen moved from 273.20 to 272.08. This remains an experiment. Coding diagnostics · Notes diagnostics
 

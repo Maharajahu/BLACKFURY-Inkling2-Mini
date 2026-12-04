@@ -31,8 +31,6 @@ The final profile also passed three chat replay checks against archived serial o
 
 ## Launch and reproduce
 
-Run `Start Inkling D2 tuned.cmd` from this directory. Pass `--check` to verify the configured runtime, CUDA libraries, grammar, template and drafter and print the launch settings. The candidate shares the original checkpoint and uses its own host and CUDA module. Its settings and runtime hashes are in profile-tuned.json.
-
 For a fresh cold comparison, give each receipt a new name and run:
 
 ```powershell

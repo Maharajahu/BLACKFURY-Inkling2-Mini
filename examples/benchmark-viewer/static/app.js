@@ -217,8 +217,7 @@ function renderDetail(run) {
     `<span><i style="background:${COLORS.green}"></i>Decode ${req.decode_s.toFixed(2)}s</span>` +
     `<span><i style="background:${COLORS.dim}"></i>Overhead ${req.overhead_s.toFixed(2)}s</span>`));
 
-  detailEl.appendChild(dom("div", "hint-row",
-    `${req.effort ? "effort " + req.effort + " · " : ""}native_hash ${req.native_hash || "—"}`));
+  if (req.effort) detailEl.appendChild(dom("div", "hint-row", `effort ${req.effort}`));
 }
 
 /* ------------------------------------------------------------ select --- */

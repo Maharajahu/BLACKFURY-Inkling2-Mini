@@ -15,7 +15,7 @@ python -m pip install tokenizers
 python benchmarks/run_workloads.py . - output-128k
 ```
 
-This command generates three shareable example prompts with the same token counts. Their content differs from the recorded inputs. For an exact replay from the archived requests, replace `-` with a directory containing `code.json`, `json.json` and `prose.json`. The original code request contains local agent workspace data. The runner records the input hashes so two runs can verify they used the same prompts. Use a new output directory for each run.
+This command generates three shareable example prompts with the same token counts. Their content differs from the recorded inputs. For an exact replay from the archived requests, replace `-` with a directory containing `code.json`, `json.json` and `prose.json`. The runner records the input hashes so two runs can verify they used the same prompts. Use a new output directory for each run.
 
 ## 256K retrieval and cache
 

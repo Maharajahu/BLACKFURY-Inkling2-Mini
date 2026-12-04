@@ -39,6 +39,4 @@ python3 -m pytest tests/ -q
 
 `data/<run>/` holds four files per run: `requests.jsonl` (per agent step),
 `live-history.jsonl` (~250 ms GPU/packing state), `native-live-history.jsonl`
-(~250 ms engine counters) and `vram-bandwidth.jsonl` (CUPTI samples). The
-bundle carries slimmed rows (no wormhole/native_load payloads) plus request
-derived metrics: `fresh`, `cache_hit_pct`, `overhead_s`, `t_s`.
+(~250 ms engine counters) and `vram-bandwidth.jsonl` (CUPTI samples). The checked-in datasets use elapsed milliseconds relative to the first sample. The viewer also accepts older recordings with UTC timestamps and serves only relative time. The demo retains request and hardware counters for the charts.

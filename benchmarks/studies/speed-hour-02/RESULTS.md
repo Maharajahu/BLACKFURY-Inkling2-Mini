@@ -1,7 +1,5 @@
 # BLACKFURY Inkling 2 Mini Beta D2, second tuning session
 
-Private RTX 5090 candidate, 3 December 2026. Start it with Start Inkling D2 tuned.cmd. The selected runtime is pinned in profile-tuned.json.
-
 ## Fresh-server comparisons
 
 Each request used one stream, a 131,072-token context, the same NVFP4/MXFP8 target, its BF16 DFlash2 drafter, FP8 target KV, ByteHinge, temperature zero and zero cached input tokens. Requests used the raw completions API. Decode includes every generated token. Rates are medians of the named runs. Times are from server telemetry and exclude model loading.

@@ -1,676 +1,676 @@
-{"utc_ms": 1796389175878, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 1e-06, "vram_write_gbps": 0.0, "window_ns": 240004660, "scope": "whole device"}
-{"utc_ms": 1796389176144, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 0.0, "vram_write_gbps": 0.0, "window_ns": 260004896, "scope": "whole device"}
-{"utc_ms": 1796389176409, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 5e-06, "vram_write_gbps": 0.0, "window_ns": 270005239, "scope": "whole device"}
-{"utc_ms": 1796389176673, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 3e-06, "vram_write_gbps": 0.0, "window_ns": 260004960, "scope": "whole device"}
-{"utc_ms": 1796389176937, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 0.0, "vram_write_gbps": 0.0, "window_ns": 270005143, "scope": "whole device"}
-{"utc_ms": 1796389177203, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 1.7e-05, "vram_write_gbps": 0.0, "window_ns": 260004992, "scope": "whole device"}
-{"utc_ms": 1796389177469, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 0.0, "vram_write_gbps": 0.0, "window_ns": 270005206, "scope": "whole device"}
-{"utc_ms": 1796389177735, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 1e-06, "vram_write_gbps": 0.0, "window_ns": 260004992, "scope": "whole device"}
-{"utc_ms": 1796389178000, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 14.176424, "vram_write_gbps": 17.007632, "window_ns": 270005143, "scope": "whole device"}
-{"utc_ms": 1796389178264, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 402.213296, "vram_write_gbps": 340.338893, "window_ns": 260004992, "scope": "whole device"}
-{"utc_ms": 1796389178515, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 439.362996, "vram_write_gbps": 388.153145, "window_ns": 250004778, "scope": "whole device"}
-{"utc_ms": 1796389178780, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 391.7894, "vram_write_gbps": 328.998141, "window_ns": 270005175, "scope": "whole device"}
-{"utc_ms": 1796389179031, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 281.737493, "vram_write_gbps": 180.683458, "window_ns": 250004778, "scope": "whole device"}
-{"utc_ms": 1796389179297, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 347.724004, "vram_write_gbps": 232.380646, "window_ns": 270005174, "scope": "whole device"}
-{"utc_ms": 1796389179564, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 528.402632, "vram_write_gbps": 45.34711, "window_ns": 260004961, "scope": "whole device"}
-{"utc_ms": 1796389179816, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 779.235543, "vram_write_gbps": 23.161628, "window_ns": 250004896, "scope": "whole device"}
-{"utc_ms": 1796389180068, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 652.13004, "vram_write_gbps": 18.455133, "window_ns": 260005115, "scope": "whole device"}
-{"utc_ms": 1796389180333, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 879.563497, "vram_write_gbps": 18.69584, "window_ns": 260005116, "scope": "whole device"}
-{"utc_ms": 1796389180586, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 894.008093, "vram_write_gbps": 17.382357, "window_ns": 250004896, "scope": "whole device"}
-{"utc_ms": 1796389180852, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 899.849877, "vram_write_gbps": 17.709939, "window_ns": 270005303, "scope": "whole device"}
-{"utc_ms": 1796389181118, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 873.615089, "vram_write_gbps": 16.749314, "window_ns": 270005270, "scope": "whole device"}
-{"utc_ms": 1796389181383, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 877.819776, "vram_write_gbps": 18.985686, "window_ns": 260005116, "scope": "whole device"}
-{"utc_ms": 1796389181648, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 862.064025, "vram_write_gbps": 19.669632, "window_ns": 270005302, "scope": "whole device"}
-{"utc_ms": 1796389181914, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 875.836702, "vram_write_gbps": 16.612759, "window_ns": 260005084, "scope": "whole device"}
-{"utc_ms": 1796389182179, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 886.516533, "vram_write_gbps": 17.786615, "window_ns": 270005302, "scope": "whole device"}
-{"utc_ms": 1796389182444, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 860.896806, "vram_write_gbps": 19.270297, "window_ns": 260005115, "scope": "whole device"}
-{"utc_ms": 1796389182695, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 800.885564, "vram_write_gbps": 63.772728, "window_ns": 250004897, "scope": "whole device"}
-{"utc_ms": 1796389182946, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 427.642711, "vram_write_gbps": 368.493744, "window_ns": 250004897, "scope": "whole device"}
-{"utc_ms": 1796389183198, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 444.215883, "vram_write_gbps": 391.718158, "window_ns": 260005115, "scope": "whole device"}
-{"utc_ms": 1796389183465, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 381.960211, "vram_write_gbps": 303.302234, "window_ns": 260005084, "scope": "whole device"}
-{"utc_ms": 1796389183731, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 284.952709, "vram_write_gbps": 186.706928, "window_ns": 270005614, "scope": "whole device"}
-{"utc_ms": 1796389183996, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 345.689214, "vram_write_gbps": 228.520704, "window_ns": 260005384, "scope": "whole device"}
-{"utc_ms": 1796389184262, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 699.4351, "vram_write_gbps": 48.570107, "window_ns": 270005614, "scope": "whole device"}
-{"utc_ms": 1796389184528, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 541.666068, "vram_write_gbps": 73.993629, "window_ns": 270005614, "scope": "whole device"}
-{"utc_ms": 1796389184780, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 303.029123, "vram_write_gbps": 190.964052, "window_ns": 250005186, "scope": "whole device"}
-{"utc_ms": 1796389185032, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 376.076214, "vram_write_gbps": 243.112381, "window_ns": 250005217, "scope": "whole device"}
-{"utc_ms": 1796389185297, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 624.241203, "vram_write_gbps": 90.718744, "window_ns": 270005582, "scope": "whole device"}
-{"utc_ms": 1796389185550, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 424.639334, "vram_write_gbps": 135.795862, "window_ns": 250005218, "scope": "whole device"}
-{"utc_ms": 1796389185814, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 517.085939, "vram_write_gbps": 342.326255, "window_ns": 260005384, "scope": "whole device"}
-{"utc_ms": 1796389186081, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 559.294416, "vram_write_gbps": 240.538878, "window_ns": 270005614, "scope": "whole device"}
-{"utc_ms": 1796389186347, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 484.509037, "vram_write_gbps": 217.32429, "window_ns": 260005384, "scope": "whole device"}
-{"utc_ms": 1796389186611, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 555.671453, "vram_write_gbps": 363.833905, "window_ns": 270005614, "scope": "whole device"}
-{"utc_ms": 1796389186876, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 572.364811, "vram_write_gbps": 207.527487, "window_ns": 260005416, "scope": "whole device"}
-{"utc_ms": 1796389187127, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 911.731627, "vram_write_gbps": 17.595408, "window_ns": 260005384, "scope": "whole device"}
-{"utc_ms": 1796389187379, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 891.490151, "vram_write_gbps": 16.946922, "window_ns": 250005217, "scope": "whole device"}
-{"utc_ms": 1796389187631, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 888.458197, "vram_write_gbps": 17.489266, "window_ns": 250005450, "scope": "whole device"}
-{"utc_ms": 1796389187896, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 906.366074, "vram_write_gbps": 17.921383, "window_ns": 260005659, "scope": "whole device"}
-{"utc_ms": 1796389188147, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 910.351184, "vram_write_gbps": 17.286501, "window_ns": 260005691, "scope": "whole device"}
-{"utc_ms": 1796389188400, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 903.890816, "vram_write_gbps": 17.821236, "window_ns": 250005449, "scope": "whole device"}
-{"utc_ms": 1796389188652, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 891.524343, "vram_write_gbps": 17.593169, "window_ns": 250005450, "scope": "whole device"}
-{"utc_ms": 1796389188917, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 927.789823, "vram_write_gbps": 18.604988, "window_ns": 270005900, "scope": "whole device"}
-{"utc_ms": 1796389189182, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 928.42797, "vram_write_gbps": 18.147694, "window_ns": 260005690, "scope": "whole device"}
-{"utc_ms": 1796389189447, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 926.945484, "vram_write_gbps": 18.414545, "window_ns": 260005659, "scope": "whole device"}
-{"utc_ms": 1796389189713, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 916.558999, "vram_write_gbps": 17.81432, "window_ns": 270005900, "scope": "whole device"}
-{"utc_ms": 1796389189964, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 913.146445, "vram_write_gbps": 18.773211, "window_ns": 250005450, "scope": "whole device"}
-{"utc_ms": 1796389190230, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 912.844257, "vram_write_gbps": 17.540738, "window_ns": 270005900, "scope": "whole device"}
-{"utc_ms": 1796389190496, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 908.351552, "vram_write_gbps": 17.898363, "window_ns": 260005690, "scope": "whole device"}
-{"utc_ms": 1796389190760, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 908.631114, "vram_write_gbps": 17.169926, "window_ns": 270005868, "scope": "whole device"}
-{"utc_ms": 1796389191012, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 912.032556, "vram_write_gbps": 18.251667, "window_ns": 250005482, "scope": "whole device"}
-{"utc_ms": 1796389191278, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 901.03099, "vram_write_gbps": 17.199578, "window_ns": 270005867, "scope": "whole device"}
-{"utc_ms": 1796389191542, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 903.798045, "vram_write_gbps": 17.558978, "window_ns": 260005691, "scope": "whole device"}
-{"utc_ms": 1796389191807, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 903.680461, "vram_write_gbps": 17.306074, "window_ns": 260005776, "scope": "whole device"}
-{"utc_ms": 1796389192058, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 903.833522, "vram_write_gbps": 16.909363, "window_ns": 260005808, "scope": "whole device"}
-{"utc_ms": 1796389192324, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 909.477492, "vram_write_gbps": 17.237369, "window_ns": 260005775, "scope": "whole device"}
-{"utc_ms": 1796389192591, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 934.790648, "vram_write_gbps": 18.705125, "window_ns": 270006021, "scope": "whole device"}
-{"utc_ms": 1796389192842, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 928.518242, "vram_write_gbps": 18.769509, "window_ns": 250005594, "scope": "whole device"}
-{"utc_ms": 1796389193109, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 898.124696, "vram_write_gbps": 21.905329, "window_ns": 270005989, "scope": "whole device"}
-{"utc_ms": 1796389193359, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 924.12324, "vram_write_gbps": 18.602521, "window_ns": 250005595, "scope": "whole device"}
-{"utc_ms": 1796389193611, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 909.604165, "vram_write_gbps": 17.435126, "window_ns": 250005562, "scope": "whole device"}
-{"utc_ms": 1796389193876, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 922.900397, "vram_write_gbps": 17.789821, "window_ns": 260005775, "scope": "whole device"}
-{"utc_ms": 1796389194129, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 917.060305, "vram_write_gbps": 17.877185, "window_ns": 260005808, "scope": "whole device"}
-{"utc_ms": 1796389194380, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 902.702369, "vram_write_gbps": 17.292687, "window_ns": 250005562, "scope": "whole device"}
-{"utc_ms": 1796389194632, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 924.178084, "vram_write_gbps": 18.007594, "window_ns": 250005562, "scope": "whole device"}
-{"utc_ms": 1796389194898, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 906.427808, "vram_write_gbps": 18.500206, "window_ns": 270006021, "scope": "whole device"}
-{"utc_ms": 1796389195150, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 910.458666, "vram_write_gbps": 17.698081, "window_ns": 250005562, "scope": "whole device"}
-{"utc_ms": 1796389195416, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 901.598145, "vram_write_gbps": 17.509945, "window_ns": 260005808, "scope": "whole device"}
-{"utc_ms": 1796389195681, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 899.309575, "vram_write_gbps": 16.618682, "window_ns": 270006082, "scope": "whole device"}
-{"utc_ms": 1796389195947, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 899.878066, "vram_write_gbps": 17.417759, "window_ns": 270006050, "scope": "whole device"}
-{"utc_ms": 1796389196213, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 899.454661, "vram_write_gbps": 18.39931, "window_ns": 260005867, "scope": "whole device"}
-{"utc_ms": 1796389196479, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 909.64846, "vram_write_gbps": 18.406279, "window_ns": 270006082, "scope": "whole device"}
-{"utc_ms": 1796389196732, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 905.993332, "vram_write_gbps": 17.555864, "window_ns": 250005619, "scope": "whole device"}
-{"utc_ms": 1796389196999, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 921.021624, "vram_write_gbps": 17.799993, "window_ns": 270006082, "scope": "whole device"}
-{"utc_ms": 1796389197265, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 922.609878, "vram_write_gbps": 19.376193, "window_ns": 260005834, "scope": "whole device"}
-{"utc_ms": 1796389197531, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 915.867682, "vram_write_gbps": 17.190773, "window_ns": 270006083, "scope": "whole device"}
-{"utc_ms": 1796389197798, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 928.227795, "vram_write_gbps": 18.721174, "window_ns": 270006082, "scope": "whole device"}
-{"utc_ms": 1796389198049, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 929.750914, "vram_write_gbps": 18.195416, "window_ns": 250005619, "scope": "whole device"}
-{"utc_ms": 1796389198314, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 915.134421, "vram_write_gbps": 17.413852, "window_ns": 260005866, "scope": "whole device"}
-{"utc_ms": 1796389198567, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 914.936515, "vram_write_gbps": 17.438749, "window_ns": 250005619, "scope": "whole device"}
-{"utc_ms": 1796389198834, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 917.77373, "vram_write_gbps": 17.694884, "window_ns": 270006082, "scope": "whole device"}
-{"utc_ms": 1796389199100, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 914.864499, "vram_write_gbps": 18.641347, "window_ns": 270006082, "scope": "whole device"}
-{"utc_ms": 1796389199352, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 894.281592, "vram_write_gbps": 18.270554, "window_ns": 250005619, "scope": "whole device"}
-{"utc_ms": 1796389199618, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 897.392922, "vram_write_gbps": 18.57623, "window_ns": 270006082, "scope": "whole device"}
-{"utc_ms": 1796389199883, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 902.846026, "vram_write_gbps": 18.735339, "window_ns": 260005859, "scope": "whole device"}
-{"utc_ms": 1796389200149, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 911.140504, "vram_write_gbps": 18.150167, "window_ns": 270006107, "scope": "whole device"}
-{"utc_ms": 1796389200415, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 899.375861, "vram_write_gbps": 17.064244, "window_ns": 260005890, "scope": "whole device"}
-{"utc_ms": 1796389200679, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 905.283236, "vram_write_gbps": 18.182566, "window_ns": 270006075, "scope": "whole device"}
-{"utc_ms": 1796389200945, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 912.601916, "vram_write_gbps": 17.524603, "window_ns": 260005891, "scope": "whole device"}
-{"utc_ms": 1796389201210, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 907.552924, "vram_write_gbps": 17.669988, "window_ns": 270006107, "scope": "whole device"}
-{"utc_ms": 1796389201475, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 923.606391, "vram_write_gbps": 17.495293, "window_ns": 260005858, "scope": "whole device"}
-{"utc_ms": 1796389201727, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 899.898799, "vram_write_gbps": 16.352165, "window_ns": 250005642, "scope": "whole device"}
-{"utc_ms": 1796389201992, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 931.314639, "vram_write_gbps": 17.942618, "window_ns": 270006107, "scope": "whole device"}
-{"utc_ms": 1796389202244, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 925.202062, "vram_write_gbps": 20.530229, "window_ns": 250005642, "scope": "whole device"}
-{"utc_ms": 1796389202509, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 942.599065, "vram_write_gbps": 18.770764, "window_ns": 270006107, "scope": "whole device"}
-{"utc_ms": 1796389202762, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 920.831264, "vram_write_gbps": 19.467553, "window_ns": 250005674, "scope": "whole device"}
-{"utc_ms": 1796389203013, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 940.045435, "vram_write_gbps": 19.741269, "window_ns": 250005641, "scope": "whole device"}
-{"utc_ms": 1796389203277, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 907.920318, "vram_write_gbps": 21.092391, "window_ns": 270006107, "scope": "whole device"}
-{"utc_ms": 1796389203530, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 907.040059, "vram_write_gbps": 19.590323, "window_ns": 250005642, "scope": "whole device"}
-{"utc_ms": 1796389203795, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 913.348476, "vram_write_gbps": 18.434051, "window_ns": 250005620, "scope": "whole device"}
-{"utc_ms": 1796389204062, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 898.581813, "vram_write_gbps": 19.887461, "window_ns": 270006084, "scope": "whole device"}
-{"utc_ms": 1796389204327, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 900.546543, "vram_write_gbps": 20.383216, "window_ns": 270006085, "scope": "whole device"}
-{"utc_ms": 1796389204593, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 909.882838, "vram_write_gbps": 18.572545, "window_ns": 260005836, "scope": "whole device"}
-{"utc_ms": 1796389204859, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 926.344729, "vram_write_gbps": 18.609026, "window_ns": 270006084, "scope": "whole device"}
-{"utc_ms": 1796389205123, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 922.047038, "vram_write_gbps": 20.412938, "window_ns": 260005869, "scope": "whole device"}
-{"utc_ms": 1796389205389, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 891.87136, "vram_write_gbps": 20.850249, "window_ns": 270006084, "scope": "whole device"}
-{"utc_ms": 1796389205654, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 911.121333, "vram_write_gbps": 18.428137, "window_ns": 260005836, "scope": "whole device"}
-{"utc_ms": 1796389205920, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 908.486138, "vram_write_gbps": 20.126271, "window_ns": 270006085, "scope": "whole device"}
-{"utc_ms": 1796389206184, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 894.235285, "vram_write_gbps": 21.38534, "window_ns": 260005868, "scope": "whole device"}
-{"utc_ms": 1796389206436, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 905.765315, "vram_write_gbps": 17.925047, "window_ns": 250005621, "scope": "whole device"}
-{"utc_ms": 1796389206701, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 898.849888, "vram_write_gbps": 16.848836, "window_ns": 270006084, "scope": "whole device"}
-{"utc_ms": 1796389206954, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 916.62848, "vram_write_gbps": 18.317912, "window_ns": 250005620, "scope": "whole device"}
-{"utc_ms": 1796389207220, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 929.04469, "vram_write_gbps": 19.644195, "window_ns": 270006085, "scope": "whole device"}
-{"utc_ms": 1796389207485, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 904.379969, "vram_write_gbps": 19.244306, "window_ns": 260005836, "scope": "whole device"}
-{"utc_ms": 1796389207736, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 912.135872, "vram_write_gbps": 18.4974, "window_ns": 250005622, "scope": "whole device"}
-{"utc_ms": 1796389207989, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 913.732424, "vram_write_gbps": 17.887245, "window_ns": 260005869, "scope": "whole device"}
-{"utc_ms": 1796389208241, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 911.990079, "vram_write_gbps": 17.749616, "window_ns": 250005623, "scope": "whole device"}
-{"utc_ms": 1796389208496, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 917.032835, "vram_write_gbps": 17.619049, "window_ns": 250005622, "scope": "whole device"}
-{"utc_ms": 1796389208748, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 921.317877, "vram_write_gbps": 17.531749, "window_ns": 260005869, "scope": "whole device"}
-{"utc_ms": 1796389209011, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 922.998593, "vram_write_gbps": 18.378818, "window_ns": 260005838, "scope": "whole device"}
-{"utc_ms": 1796389209263, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 918.048016, "vram_write_gbps": 16.694635, "window_ns": 250005654, "scope": "whole device"}
-{"utc_ms": 1796389209529, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 928.824197, "vram_write_gbps": 18.217066, "window_ns": 270006054, "scope": "whole device"}
-{"utc_ms": 1796389209782, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 922.024798, "vram_write_gbps": 17.87442, "window_ns": 250005654, "scope": "whole device"}
-{"utc_ms": 1796389210034, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 911.455299, "vram_write_gbps": 17.291629, "window_ns": 250005622, "scope": "whole device"}
-{"utc_ms": 1796389210287, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 891.07915, "vram_write_gbps": 17.989986, "window_ns": 250005622, "scope": "whole device"}
-{"utc_ms": 1796389210553, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 756.834782, "vram_write_gbps": 14.835406, "window_ns": 270006086, "scope": "whole device"}
-{"utc_ms": 1796389210816, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 843.446013, "vram_write_gbps": 15.969653, "window_ns": 260005838, "scope": "whole device"}
-{"utc_ms": 1796389211080, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 804.953772, "vram_write_gbps": 17.107968, "window_ns": 270006086, "scope": "whole device"}
-{"utc_ms": 1796389211344, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 915.778674, "vram_write_gbps": 17.927397, "window_ns": 260005870, "scope": "whole device"}
-{"utc_ms": 1796389211610, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 909.792779, "vram_write_gbps": 19.973077, "window_ns": 270006086, "scope": "whole device"}
-{"utc_ms": 1796389211862, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 911.08059, "vram_write_gbps": 17.903016, "window_ns": 240005384, "scope": "whole device"}
-{"utc_ms": 1796389212128, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 914.096356, "vram_write_gbps": 18.558831, "window_ns": 270006061, "scope": "whole device"}
-{"utc_ms": 1796389212382, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 921.507021, "vram_write_gbps": 18.204739, "window_ns": 250005600, "scope": "whole device"}
-{"utc_ms": 1796389212649, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 914.976289, "vram_write_gbps": 17.916221, "window_ns": 270006061, "scope": "whole device"}
-{"utc_ms": 1796389212917, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 911.98429, "vram_write_gbps": 17.296478, "window_ns": 260005814, "scope": "whole device"}
-{"utc_ms": 1796389213183, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 906.25261, "vram_write_gbps": 18.839036, "window_ns": 270006062, "scope": "whole device"}
-{"utc_ms": 1796389213447, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 905.57781, "vram_write_gbps": 18.729704, "window_ns": 270006061, "scope": "whole device"}
-{"utc_ms": 1796389213700, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 904.815494, "vram_write_gbps": 17.130515, "window_ns": 250005600, "scope": "whole device"}
-{"utc_ms": 1796389213967, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 896.57498, "vram_write_gbps": 17.353827, "window_ns": 260005846, "scope": "whole device"}
-{"utc_ms": 1796389214221, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 906.631134, "vram_write_gbps": 18.150754, "window_ns": 260005814, "scope": "whole device"}
-{"utc_ms": 1796389214485, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 904.890768, "vram_write_gbps": 17.79632, "window_ns": 260005847, "scope": "whole device"}
-{"utc_ms": 1796389214752, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 920.156466, "vram_write_gbps": 18.744057, "window_ns": 270006029, "scope": "whole device"}
-{"utc_ms": 1796389215017, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 905.083704, "vram_write_gbps": 17.431504, "window_ns": 260005847, "scope": "whole device"}
-{"utc_ms": 1796389215268, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 894.618854, "vram_write_gbps": 17.92812, "window_ns": 260005846, "scope": "whole device"}
-{"utc_ms": 1796389215536, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 879.20233, "vram_write_gbps": 16.819032, "window_ns": 260005814, "scope": "whole device"}
-{"utc_ms": 1796389215802, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 893.514187, "vram_write_gbps": 17.315612, "window_ns": 260005825, "scope": "whole device"}
-{"utc_ms": 1796389216068, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 911.568685, "vram_write_gbps": 18.26138, "window_ns": 270006039, "scope": "whole device"}
-{"utc_ms": 1796389216320, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 902.215448, "vram_write_gbps": 17.253404, "window_ns": 250005579, "scope": "whole device"}
-{"utc_ms": 1796389216571, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 901.784211, "vram_write_gbps": 19.749135, "window_ns": 250005579, "scope": "whole device"}
-{"utc_ms": 1796389216836, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 922.317368, "vram_write_gbps": 17.808665, "window_ns": 260005824, "scope": "whole device"}
-{"utc_ms": 1796389217100, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 908.429319, "vram_write_gbps": 17.231576, "window_ns": 270006008, "scope": "whole device"}
-{"utc_ms": 1796389217365, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 891.270921, "vram_write_gbps": 17.53772, "window_ns": 260005824, "scope": "whole device"}
-{"utc_ms": 1796389217618, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 905.595003, "vram_write_gbps": 18.413579, "window_ns": 250005579, "scope": "whole device"}
-{"utc_ms": 1796389217870, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 899.302861, "vram_write_gbps": 16.986278, "window_ns": 260005825, "scope": "whole device"}
-{"utc_ms": 1796389218132, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 932.561204, "vram_write_gbps": 20.290038, "window_ns": 260005793, "scope": "whole device"}
-{"utc_ms": 1796389218398, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 932.01173, "vram_write_gbps": 20.329275, "window_ns": 270006039, "scope": "whole device"}
-{"utc_ms": 1796389218663, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 930.644845, "vram_write_gbps": 18.753076, "window_ns": 260005825, "scope": "whole device"}
-{"utc_ms": 1796389218915, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 918.197215, "vram_write_gbps": 19.111434, "window_ns": 250005579, "scope": "whole device"}
-{"utc_ms": 1796389219167, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 917.57084, "vram_write_gbps": 18.696028, "window_ns": 250005579, "scope": "whole device"}
-{"utc_ms": 1796389219432, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 919.505939, "vram_write_gbps": 18.624935, "window_ns": 270006039, "scope": "whole device"}
-{"utc_ms": 1796389219684, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 915.898123, "vram_write_gbps": 18.67628, "window_ns": 250005579, "scope": "whole device"}
-{"utc_ms": 1796389219949, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 913.874917, "vram_write_gbps": 17.609592, "window_ns": 260005777, "scope": "whole device"}
-{"utc_ms": 1796389220214, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 911.949449, "vram_write_gbps": 18.288958, "window_ns": 260005744, "scope": "whole device"}
-{"utc_ms": 1796389220479, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 936.176045, "vram_write_gbps": 19.559717, "window_ns": 270005989, "scope": "whole device"}
-{"utc_ms": 1796389220744, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 912.335986, "vram_write_gbps": 20.257771, "window_ns": 260005777, "scope": "whole device"}
-{"utc_ms": 1796389221011, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 935.568785, "vram_write_gbps": 18.797946, "window_ns": 270005988, "scope": "whole device"}
-{"utc_ms": 1796389221274, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 899.637754, "vram_write_gbps": 18.478446, "window_ns": 260005745, "scope": "whole device"}
-{"utc_ms": 1796389221539, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 916.435584, "vram_write_gbps": 19.249978, "window_ns": 270005989, "scope": "whole device"}
-{"utc_ms": 1796389221804, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 932.057234, "vram_write_gbps": 18.551372, "window_ns": 260005744, "scope": "whole device"}
-{"utc_ms": 1796389222070, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 924.11552, "vram_write_gbps": 20.908063, "window_ns": 270005989, "scope": "whole device"}
-{"utc_ms": 1796389222336, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 956.773676, "vram_write_gbps": 21.087029, "window_ns": 260005777, "scope": "whole device"}
-{"utc_ms": 1796389222587, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 916.400556, "vram_write_gbps": 20.121106, "window_ns": 260005744, "scope": "whole device"}
-{"utc_ms": 1796389222839, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 906.549382, "vram_write_gbps": 19.733573, "window_ns": 250005564, "scope": "whole device"}
-{"utc_ms": 1796389223102, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 922.622187, "vram_write_gbps": 19.216736, "window_ns": 260005745, "scope": "whole device"}
-{"utc_ms": 1796389223369, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 933.332324, "vram_write_gbps": 20.520072, "window_ns": 270005989, "scope": "whole device"}
-{"utc_ms": 1796389223633, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 935.013309, "vram_write_gbps": 19.736869, "window_ns": 260005744, "scope": "whole device"}
-{"utc_ms": 1796389223887, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 927.269419, "vram_write_gbps": 19.143557, "window_ns": 240005291, "scope": "whole device"}
-{"utc_ms": 1796389224153, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 940.219196, "vram_write_gbps": 19.487144, "window_ns": 270005925, "scope": "whole device"}
-{"utc_ms": 1796389224418, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 911.336941, "vram_write_gbps": 21.765743, "window_ns": 270005957, "scope": "whole device"}
-{"utc_ms": 1796389224683, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 956.801326, "vram_write_gbps": 21.405728, "window_ns": 260005745, "scope": "whole device"}
-{"utc_ms": 1796389224938, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 927.190205, "vram_write_gbps": 17.954802, "window_ns": 260005714, "scope": "whole device"}
-{"utc_ms": 1796389225204, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 925.810385, "vram_write_gbps": 18.79478, "window_ns": 260005746, "scope": "whole device"}
-{"utc_ms": 1796389225455, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 918.822942, "vram_write_gbps": 22.098218, "window_ns": 250005502, "scope": "whole device"}
-{"utc_ms": 1796389225722, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 925.57166, "vram_write_gbps": 17.861414, "window_ns": 270005957, "scope": "whole device"}
-{"utc_ms": 1796389225988, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 918.046659, "vram_write_gbps": 19.114131, "window_ns": 270005957, "scope": "whole device"}
-{"utc_ms": 1796389226255, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 935.965972, "vram_write_gbps": 18.496386, "window_ns": 260005713, "scope": "whole device"}
-{"utc_ms": 1796389226521, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 941.941936, "vram_write_gbps": 21.231295, "window_ns": 270005957, "scope": "whole device"}
-{"utc_ms": 1796389226786, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 940.654709, "vram_write_gbps": 19.941847, "window_ns": 260005746, "scope": "whole device"}
-{"utc_ms": 1796389227052, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 913.100732, "vram_write_gbps": 19.609973, "window_ns": 270005924, "scope": "whole device"}
-{"utc_ms": 1796389227316, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 930.940836, "vram_write_gbps": 19.010588, "window_ns": 260005746, "scope": "whole device"}
-{"utc_ms": 1796389227581, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 918.210024, "vram_write_gbps": 19.756631, "window_ns": 270005957, "scope": "whole device"}
-{"utc_ms": 1796389227834, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 911.510019, "vram_write_gbps": 18.383078, "window_ns": 240005259, "scope": "whole device"}
-{"utc_ms": 1796389228101, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 936.960371, "vram_write_gbps": 19.259295, "window_ns": 270005921, "scope": "whole device"}
-{"utc_ms": 1796389228365, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 925.251342, "vram_write_gbps": 20.134716, "window_ns": 260005678, "scope": "whole device"}
-{"utc_ms": 1796389228632, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 900.519212, "vram_write_gbps": 19.278388, "window_ns": 270005921, "scope": "whole device"}
-{"utc_ms": 1796389228897, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 906.003844, "vram_write_gbps": 19.173245, "window_ns": 260005710, "scope": "whole device"}
-{"utc_ms": 1796389229149, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 905.937266, "vram_write_gbps": 17.363338, "window_ns": 260005678, "scope": "whole device"}
-{"utc_ms": 1796389229416, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 902.712533, "vram_write_gbps": 17.864453, "window_ns": 260005711, "scope": "whole device"}
-{"utc_ms": 1796389229680, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 887.118835, "vram_write_gbps": 19.00192, "window_ns": 270005888, "scope": "whole device"}
-{"utc_ms": 1796389229942, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 911.517463, "vram_write_gbps": 19.005971, "window_ns": 260005711, "scope": "whole device"}
-{"utc_ms": 1796389230195, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 884.370648, "vram_write_gbps": 21.042556, "window_ns": 250005469, "scope": "whole device"}
-{"utc_ms": 1796389230459, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 891.126502, "vram_write_gbps": 20.923225, "window_ns": 270005920, "scope": "whole device"}
-{"utc_ms": 1796389230712, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 911.605867, "vram_write_gbps": 19.070743, "window_ns": 250005469, "scope": "whole device"}
-{"utc_ms": 1796389230978, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 921.419456, "vram_write_gbps": 17.774969, "window_ns": 270005920, "scope": "whole device"}
-{"utc_ms": 1796389231245, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 908.637654, "vram_write_gbps": 18.850213, "window_ns": 260005711, "scope": "whole device"}
-{"utc_ms": 1796389231512, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 900.425153, "vram_write_gbps": 19.479735, "window_ns": 270005888, "scope": "whole device"}
-{"utc_ms": 1796389231763, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 911.532681, "vram_write_gbps": 19.29597, "window_ns": 240005225, "scope": "whole device"}
-{"utc_ms": 1796389232017, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 900.296232, "vram_write_gbps": 19.371812, "window_ns": 260005642, "scope": "whole device"}
-{"utc_ms": 1796389232269, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 892.969489, "vram_write_gbps": 20.187113, "window_ns": 250005434, "scope": "whole device"}
-{"utc_ms": 1796389232534, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 919.092272, "vram_write_gbps": 20.84004, "window_ns": 260005674, "scope": "whole device"}
-{"utc_ms": 1796389232786, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 899.969195, "vram_write_gbps": 19.247031, "window_ns": 250005433, "scope": "whole device"}
-{"utc_ms": 1796389233050, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 903.595423, "vram_write_gbps": 19.891297, "window_ns": 270005882, "scope": "whole device"}
-{"utc_ms": 1796389233316, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 929.871424, "vram_write_gbps": 22.003277, "window_ns": 260005674, "scope": "whole device"}
-{"utc_ms": 1796389233582, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 918.725539, "vram_write_gbps": 20.816397, "window_ns": 270005850, "scope": "whole device"}
-{"utc_ms": 1796389233847, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 925.480904, "vram_write_gbps": 18.635102, "window_ns": 260005674, "scope": "whole device"}
-{"utc_ms": 1796389234109, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 931.630321, "vram_write_gbps": 20.674746, "window_ns": 270005882, "scope": "whole device"}
-{"utc_ms": 1796389234376, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 932.385965, "vram_write_gbps": 19.964729, "window_ns": 260005642, "scope": "whole device"}
-{"utc_ms": 1796389234642, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 924.1742, "vram_write_gbps": 20.622701, "window_ns": 270005882, "scope": "whole device"}
-{"utc_ms": 1796389234908, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 926.496871, "vram_write_gbps": 22.328957, "window_ns": 270005882, "scope": "whole device"}
-{"utc_ms": 1796389235175, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 929.974144, "vram_write_gbps": 18.459753, "window_ns": 260005642, "scope": "whole device"}
-{"utc_ms": 1796389235439, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 932.80262, "vram_write_gbps": 21.084929, "window_ns": 270005882, "scope": "whole device"}
-{"utc_ms": 1796389235704, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 884.062781, "vram_write_gbps": 23.695805, "window_ns": 260005674, "scope": "whole device"}
-{"utc_ms": 1796389235970, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 929.021136, "vram_write_gbps": 19.129465, "window_ns": 260005606, "scope": "whole device"}
-{"utc_ms": 1796389236234, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 926.789788, "vram_write_gbps": 21.54604, "window_ns": 260005638, "scope": "whole device"}
-{"utc_ms": 1796389236498, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 915.696833, "vram_write_gbps": 20.204938, "window_ns": 270005846, "scope": "whole device"}
-{"utc_ms": 1796389236764, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 932.810989, "vram_write_gbps": 18.95068, "window_ns": 260005606, "scope": "whole device"}
-{"utc_ms": 1796389237016, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 902.065525, "vram_write_gbps": 21.692186, "window_ns": 250005431, "scope": "whole device"}
-{"utc_ms": 1796389237280, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 926.364722, "vram_write_gbps": 19.402128, "window_ns": 270005814, "scope": "whole device"}
-{"utc_ms": 1796389237531, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 932.990542, "vram_write_gbps": 18.048678, "window_ns": 250005431, "scope": "whole device"}
-{"utc_ms": 1796389237783, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 917.147829, "vram_write_gbps": 17.923366, "window_ns": 250005399, "scope": "whole device"}
-{"utc_ms": 1796389238048, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 928.411325, "vram_write_gbps": 18.332633, "window_ns": 270005846, "scope": "whole device"}
-{"utc_ms": 1796389238314, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 922.555696, "vram_write_gbps": 18.21851, "window_ns": 260005606, "scope": "whole device"}
-{"utc_ms": 1796389238579, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 922.081362, "vram_write_gbps": 19.283206, "window_ns": 270005845, "scope": "whole device"}
-{"utc_ms": 1796389238842, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 921.677904, "vram_write_gbps": 18.492937, "window_ns": 260005639, "scope": "whole device"}
-{"utc_ms": 1796389239096, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 897.431031, "vram_write_gbps": 20.164507, "window_ns": 250005399, "scope": "whole device"}
-{"utc_ms": 1796389239360, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 918.189961, "vram_write_gbps": 19.093569, "window_ns": 270005845, "scope": "whole device"}
-{"utc_ms": 1796389239628, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 914.16718, "vram_write_gbps": 18.806423, "window_ns": 260005606, "scope": "whole device"}
-{"utc_ms": 1796389239893, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 900.76357, "vram_write_gbps": 18.005428, "window_ns": 260005596, "scope": "whole device"}
-{"utc_ms": 1796389240159, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 905.301362, "vram_write_gbps": 18.794774, "window_ns": 270005801, "scope": "whole device"}
-{"utc_ms": 1796389240422, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 897.886433, "vram_write_gbps": 17.639625, "window_ns": 260005564, "scope": "whole device"}
-{"utc_ms": 1796389240688, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 915.908883, "vram_write_gbps": 18.860124, "window_ns": 270005801, "scope": "whole device"}
-{"utc_ms": 1796389240953, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 908.529314, "vram_write_gbps": 19.883829, "window_ns": 260005596, "scope": "whole device"}
-{"utc_ms": 1796389241218, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 927.076801, "vram_write_gbps": 20.219193, "window_ns": 270005770, "scope": "whole device"}
-{"utc_ms": 1796389241484, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 942.613636, "vram_write_gbps": 22.008985, "window_ns": 260005596, "scope": "whole device"}
-{"utc_ms": 1796389241750, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 919.081282, "vram_write_gbps": 22.641968, "window_ns": 270005801, "scope": "whole device"}
-{"utc_ms": 1796389242017, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 917.068574, "vram_write_gbps": 22.43152, "window_ns": 260005564, "scope": "whole device"}
-{"utc_ms": 1796389242284, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 920.907909, "vram_write_gbps": 21.962203, "window_ns": 270005801, "scope": "whole device"}
-{"utc_ms": 1796389242548, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 904.10881, "vram_write_gbps": 20.930962, "window_ns": 270005801, "scope": "whole device"}
-{"utc_ms": 1796389242813, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 893.138979, "vram_write_gbps": 17.783867, "window_ns": 260005565, "scope": "whole device"}
-{"utc_ms": 1796389243078, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 914.985589, "vram_write_gbps": 19.488894, "window_ns": 270005801, "scope": "whole device"}
-{"utc_ms": 1796389243330, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 914.688004, "vram_write_gbps": 19.742177, "window_ns": 250005358, "scope": "whole device"}
-{"utc_ms": 1796389243593, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 897.338968, "vram_write_gbps": 18.52805, "window_ns": 260005596, "scope": "whole device"}
-{"utc_ms": 1796389243857, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 921.811313, "vram_write_gbps": 19.341925, "window_ns": 250005315, "scope": "whole device"}
-{"utc_ms": 1796389244108, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 910.056457, "vram_write_gbps": 18.278649, "window_ns": 260005551, "scope": "whole device"}
-{"utc_ms": 1796389244360, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 901.639637, "vram_write_gbps": 18.624758, "window_ns": 250005315, "scope": "whole device"}
-{"utc_ms": 1796389244624, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 921.346894, "vram_write_gbps": 19.309162, "window_ns": 260005550, "scope": "whole device"}
-{"utc_ms": 1796389244878, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 929.051295, "vram_write_gbps": 18.607957, "window_ns": 250005315, "scope": "whole device"}
-{"utc_ms": 1796389245143, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 934.110086, "vram_write_gbps": 20.593673, "window_ns": 270005754, "scope": "whole device"}
-{"utc_ms": 1796389245406, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 938.593175, "vram_write_gbps": 18.966166, "window_ns": 260005519, "scope": "whole device"}
-{"utc_ms": 1796389245671, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 929.7101, "vram_write_gbps": 19.314278, "window_ns": 270005754, "scope": "whole device"}
-{"utc_ms": 1796389245924, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 925.728293, "vram_write_gbps": 18.797636, "window_ns": 250005315, "scope": "whole device"}
-{"utc_ms": 1796389246190, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 934.637026, "vram_write_gbps": 18.94521, "window_ns": 270005754, "scope": "whole device"}
-{"utc_ms": 1796389246456, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 911.918579, "vram_write_gbps": 19.037503, "window_ns": 260005551, "scope": "whole device"}
-{"utc_ms": 1796389246720, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 909.710876, "vram_write_gbps": 19.28061, "window_ns": 270005754, "scope": "whole device"}
-{"utc_ms": 1796389246986, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 903.467487, "vram_write_gbps": 19.102664, "window_ns": 260005518, "scope": "whole device"}
-{"utc_ms": 1796389247241, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 900.341784, "vram_write_gbps": 17.952501, "window_ns": 260005551, "scope": "whole device"}
-{"utc_ms": 1796389247507, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 897.904909, "vram_write_gbps": 19.452424, "window_ns": 260005519, "scope": "whole device"}
-{"utc_ms": 1796389247759, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 884.58359, "vram_write_gbps": 18.085914, "window_ns": 250005315, "scope": "whole device"}
-{"utc_ms": 1796389248024, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 896.744557, "vram_write_gbps": 19.548385, "window_ns": 260005486, "scope": "whole device"}
-{"utc_ms": 1796389248291, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 905.252389, "vram_write_gbps": 17.429767, "window_ns": 270005719, "scope": "whole device"}
-{"utc_ms": 1796389248558, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 925.531606, "vram_write_gbps": 19.15344, "window_ns": 260005485, "scope": "whole device"}
-{"utc_ms": 1796389248820, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 935.344164, "vram_write_gbps": 18.494527, "window_ns": 270005720, "scope": "whole device"}
-{"utc_ms": 1796389249087, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 923.510223, "vram_write_gbps": 18.794167, "window_ns": 260005517, "scope": "whole device"}
-{"utc_ms": 1796389249354, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 921.795485, "vram_write_gbps": 18.721903, "window_ns": 270005720, "scope": "whole device"}
-{"utc_ms": 1796389249618, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 912.383767, "vram_write_gbps": 17.79338, "window_ns": 270005687, "scope": "whole device"}
-{"utc_ms": 1796389249873, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 923.598527, "vram_write_gbps": 18.811586, "window_ns": 250005315, "scope": "whole device"}
-{"utc_ms": 1796389250139, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 914.818703, "vram_write_gbps": 18.804953, "window_ns": 270005688, "scope": "whole device"}
-{"utc_ms": 1796389250406, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 891.725938, "vram_write_gbps": 21.934793, "window_ns": 260005517, "scope": "whole device"}
-{"utc_ms": 1796389250671, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 881.578099, "vram_write_gbps": 21.094646, "window_ns": 270005720, "scope": "whole device"}
-{"utc_ms": 1796389250924, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 879.876339, "vram_write_gbps": 17.975668, "window_ns": 250005283, "scope": "whole device"}
-{"utc_ms": 1796389251190, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 859.437479, "vram_write_gbps": 21.085699, "window_ns": 270005719, "scope": "whole device"}
-{"utc_ms": 1796389251458, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 888.923688, "vram_write_gbps": 18.87461, "window_ns": 260005485, "scope": "whole device"}
-{"utc_ms": 1796389251723, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 863.94757, "vram_write_gbps": 22.638065, "window_ns": 270005720, "scope": "whole device"}
-{"utc_ms": 1796389251990, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 853.639825, "vram_write_gbps": 23.292753, "window_ns": 260005483, "scope": "whole device"}
-{"utc_ms": 1796389252255, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 913.920428, "vram_write_gbps": 21.407411, "window_ns": 260005484, "scope": "whole device"}
-{"utc_ms": 1796389252520, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 908.076451, "vram_write_gbps": 19.357706, "window_ns": 270005653, "scope": "whole device"}
-{"utc_ms": 1796389252786, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 894.739576, "vram_write_gbps": 17.892635, "window_ns": 260005484, "scope": "whole device"}
-{"utc_ms": 1796389253053, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 887.829984, "vram_write_gbps": 17.393796, "window_ns": 270005685, "scope": "whole device"}
-{"utc_ms": 1796389253320, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 901.916203, "vram_write_gbps": 17.770417, "window_ns": 270005685, "scope": "whole device"}
-{"utc_ms": 1796389253583, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 881.518566, "vram_write_gbps": 20.711454, "window_ns": 260005452, "scope": "whole device"}
-{"utc_ms": 1796389253849, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 857.234517, "vram_write_gbps": 22.554209, "window_ns": 270005685, "scope": "whole device"}
-{"utc_ms": 1796389254102, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 839.738911, "vram_write_gbps": 21.400635, "window_ns": 250005251, "scope": "whole device"}
-{"utc_ms": 1796389254365, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 866.419913, "vram_write_gbps": 17.283037, "window_ns": 260005484, "scope": "whole device"}
-{"utc_ms": 1796389254617, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 869.506323, "vram_write_gbps": 18.515822, "window_ns": 250005251, "scope": "whole device"}
-{"utc_ms": 1796389254870, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 856.346373, "vram_write_gbps": 19.920494, "window_ns": 260005452, "scope": "whole device"}
-{"utc_ms": 1796389255136, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 849.494913, "vram_write_gbps": 21.035045, "window_ns": 260005483, "scope": "whole device"}
-{"utc_ms": 1796389255403, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 863.789792, "vram_write_gbps": 18.837314, "window_ns": 270005685, "scope": "whole device"}
-{"utc_ms": 1796389255655, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 867.34847, "vram_write_gbps": 20.979485, "window_ns": 250005251, "scope": "whole device"}
-{"utc_ms": 1796389255920, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 872.173577, "vram_write_gbps": 19.663981, "window_ns": 260005447, "scope": "whole device"}
-{"utc_ms": 1796389256172, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 837.442469, "vram_write_gbps": 21.806215, "window_ns": 250005215, "scope": "whole device"}
-{"utc_ms": 1796389256438, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 900.460268, "vram_write_gbps": 18.421306, "window_ns": 270005647, "scope": "whole device"}
-{"utc_ms": 1796389256702, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 857.905234, "vram_write_gbps": 18.542571, "window_ns": 260005415, "scope": "whole device"}
-{"utc_ms": 1796389256966, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 878.063221, "vram_write_gbps": 20.811875, "window_ns": 260005447, "scope": "whole device"}
-{"utc_ms": 1796389257231, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 878.687801, "vram_write_gbps": 17.837131, "window_ns": 270005646, "scope": "whole device"}
-{"utc_ms": 1796389257484, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 875.559269, "vram_write_gbps": 17.711871, "window_ns": 250005216, "scope": "whole device"}
-{"utc_ms": 1796389257751, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 867.416261, "vram_write_gbps": 19.401685, "window_ns": 270005646, "scope": "whole device"}
-{"utc_ms": 1796389258003, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 872.256055, "vram_write_gbps": 18.399105, "window_ns": 250005215, "scope": "whole device"}
-{"utc_ms": 1796389258268, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 877.143367, "vram_write_gbps": 19.101727, "window_ns": 270005647, "scope": "whole device"}
-{"utc_ms": 1796389258520, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 875.787482, "vram_write_gbps": 21.380769, "window_ns": 250005215, "scope": "whole device"}
-{"utc_ms": 1796389258771, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 887.327435, "vram_write_gbps": 17.801222, "window_ns": 250005216, "scope": "whole device"}
-{"utc_ms": 1796389259024, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 889.456796, "vram_write_gbps": 18.250348, "window_ns": 250005215, "scope": "whole device"}
-{"utc_ms": 1796389259285, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 912.418113, "vram_write_gbps": 19.194475, "window_ns": 260005447, "scope": "whole device"}
-{"utc_ms": 1796389259548, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 901.809718, "vram_write_gbps": 17.667325, "window_ns": 270005646, "scope": "whole device"}
-{"utc_ms": 1796389259813, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 896.279019, "vram_write_gbps": 18.868873, "window_ns": 250005188, "scope": "whole device"}
-{"utc_ms": 1796389260080, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 879.247933, "vram_write_gbps": 19.642217, "window_ns": 270005617, "scope": "whole device"}
-{"utc_ms": 1796389260346, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 871.653444, "vram_write_gbps": 17.486894, "window_ns": 260005419, "scope": "whole device"}
-{"utc_ms": 1796389260612, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 864.985276, "vram_write_gbps": 17.225098, "window_ns": 270005585, "scope": "whole device"}
-{"utc_ms": 1796389260876, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 869.475319, "vram_write_gbps": 17.608802, "window_ns": 260005419, "scope": "whole device"}
-{"utc_ms": 1796389261128, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 871.281417, "vram_write_gbps": 18.109323, "window_ns": 250005188, "scope": "whole device"}
-{"utc_ms": 1796389261392, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 876.849663, "vram_write_gbps": 18.412057, "window_ns": 270005618, "scope": "whole device"}
-{"utc_ms": 1796389261658, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 891.110828, "vram_write_gbps": 18.413801, "window_ns": 270005617, "scope": "whole device"}
-{"utc_ms": 1796389261925, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 880.381785, "vram_write_gbps": 17.363349, "window_ns": 260005387, "scope": "whole device"}
-{"utc_ms": 1796389262190, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 876.176029, "vram_write_gbps": 18.833554, "window_ns": 270005617, "scope": "whole device"}
-{"utc_ms": 1796389262453, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 892.636453, "vram_write_gbps": 19.548424, "window_ns": 260005419, "scope": "whole device"}
-{"utc_ms": 1796389262722, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 864.595302, "vram_write_gbps": 18.830732, "window_ns": 270005585, "scope": "whole device"}
-{"utc_ms": 1796389262988, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 883.173428, "vram_write_gbps": 18.22349, "window_ns": 270005617, "scope": "whole device"}
-{"utc_ms": 1796389263256, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 895.799521, "vram_write_gbps": 19.081208, "window_ns": 260005419, "scope": "whole device"}
-{"utc_ms": 1796389263519, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 887.237804, "vram_write_gbps": 18.444381, "window_ns": 270005617, "scope": "whole device"}
-{"utc_ms": 1796389263773, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 880.268727, "vram_write_gbps": 18.848761, "window_ns": 250005189, "scope": "whole device"}
-{"utc_ms": 1796389264038, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 860.710956, "vram_write_gbps": 19.600457, "window_ns": 260005383, "scope": "whole device"}
-{"utc_ms": 1796389264302, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 888.106467, "vram_write_gbps": 21.065291, "window_ns": 260005351, "scope": "whole device"}
-{"utc_ms": 1796389264567, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 879.786799, "vram_write_gbps": 18.998638, "window_ns": 260005383, "scope": "whole device"}
-{"utc_ms": 1796389264819, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 803.786231, "vram_write_gbps": 21.871641, "window_ns": 260005352, "scope": "whole device"}
-{"utc_ms": 1796389265083, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 858.229454, "vram_write_gbps": 22.151461, "window_ns": 260005383, "scope": "whole device"}
-{"utc_ms": 1796389265347, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 874.99117, "vram_write_gbps": 18.386158, "window_ns": 260005351, "scope": "whole device"}
-{"utc_ms": 1796389265611, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 871.52963, "vram_write_gbps": 19.398577, "window_ns": 270005581, "scope": "whole device"}
-{"utc_ms": 1796389265866, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 888.49834, "vram_write_gbps": 19.505049, "window_ns": 250005154, "scope": "whole device"}
-{"utc_ms": 1796389266131, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 903.961093, "vram_write_gbps": 19.154994, "window_ns": 270005581, "scope": "whole device"}
-{"utc_ms": 1796389266397, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 884.417728, "vram_write_gbps": 21.260613, "window_ns": 260005383, "scope": "whole device"}
-{"utc_ms": 1796389266663, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 863.994554, "vram_write_gbps": 23.574696, "window_ns": 270005581, "scope": "whole device"}
-{"utc_ms": 1796389266926, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 890.735459, "vram_write_gbps": 20.764323, "window_ns": 260005351, "scope": "whole device"}
-{"utc_ms": 1796389267193, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 866.047998, "vram_write_gbps": 20.939129, "window_ns": 270005580, "scope": "whole device"}
-{"utc_ms": 1796389267456, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 873.438729, "vram_write_gbps": 18.348718, "window_ns": 260005352, "scope": "whole device"}
-{"utc_ms": 1796389267722, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 619.494191, "vram_write_gbps": 15.872356, "window_ns": 270005580, "scope": "whole device"}
-{"utc_ms": 1796389267988, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 762.864645, "vram_write_gbps": 17.338442, "window_ns": 250005164, "scope": "whole device"}
-{"utc_ms": 1796389268253, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 793.020457, "vram_write_gbps": 16.779019, "window_ns": 270005555, "scope": "whole device"}
-{"utc_ms": 1796389268517, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 874.70526, "vram_write_gbps": 19.577103, "window_ns": 260005328, "scope": "whole device"}
-{"utc_ms": 1796389268781, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 855.155519, "vram_write_gbps": 18.456977, "window_ns": 270005556, "scope": "whole device"}
-{"utc_ms": 1796389269043, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 867.173644, "vram_write_gbps": 18.384178, "window_ns": 260005328, "scope": "whole device"}
-{"utc_ms": 1796389269295, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 870.728072, "vram_write_gbps": 18.486745, "window_ns": 250005163, "scope": "whole device"}
-{"utc_ms": 1796389269560, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 874.812083, "vram_write_gbps": 17.932601, "window_ns": 270005524, "scope": "whole device"}
-{"utc_ms": 1796389269826, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 875.105793, "vram_write_gbps": 17.912557, "window_ns": 260005360, "scope": "whole device"}
-{"utc_ms": 1796389270092, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 874.328171, "vram_write_gbps": 18.808278, "window_ns": 270005556, "scope": "whole device"}
-{"utc_ms": 1796389270353, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 899.35321, "vram_write_gbps": 19.724622, "window_ns": 260005327, "scope": "whole device"}
-{"utc_ms": 1796389270620, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 896.903698, "vram_write_gbps": 18.578933, "window_ns": 270005557, "scope": "whole device"}
-{"utc_ms": 1796389270887, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 894.833639, "vram_write_gbps": 18.407462, "window_ns": 260005359, "scope": "whole device"}
-{"utc_ms": 1796389271139, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 888.091617, "vram_write_gbps": 18.593475, "window_ns": 260005328, "scope": "whole device"}
-{"utc_ms": 1796389271402, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 894.136088, "vram_write_gbps": 18.648894, "window_ns": 260005360, "scope": "whole device"}
-{"utc_ms": 1796389271667, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 880.043178, "vram_write_gbps": 17.979591, "window_ns": 260005327, "scope": "whole device"}
-{"utc_ms": 1796389271932, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 866.97801, "vram_write_gbps": 18.055763, "window_ns": 260005343, "scope": "whole device"}
-{"utc_ms": 1796389272196, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 868.474385, "vram_write_gbps": 17.63441, "window_ns": 260005342, "scope": "whole device"}
-{"utc_ms": 1796389272462, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 880.735785, "vram_write_gbps": 17.932364, "window_ns": 270005506, "scope": "whole device"}
-{"utc_ms": 1796389272714, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 864.471424, "vram_write_gbps": 18.065468, "window_ns": 250005147, "scope": "whole device"}
-{"utc_ms": 1796389272965, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 874.762495, "vram_write_gbps": 19.951519, "window_ns": 250005115, "scope": "whole device"}
-{"utc_ms": 1796389273232, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 895.011776, "vram_write_gbps": 19.379722, "window_ns": 270005538, "scope": "whole device"}
-{"utc_ms": 1796389273497, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 883.250226, "vram_write_gbps": 19.109933, "window_ns": 270005506, "scope": "whole device"}
-{"utc_ms": 1796389273764, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 888.305572, "vram_write_gbps": 19.293269, "window_ns": 260005342, "scope": "whole device"}
-{"utc_ms": 1796389274029, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 883.28002, "vram_write_gbps": 18.393377, "window_ns": 270005538, "scope": "whole device"}
-{"utc_ms": 1796389274296, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 877.864326, "vram_write_gbps": 21.051123, "window_ns": 260005311, "scope": "whole device"}
-{"utc_ms": 1796389274563, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 877.005226, "vram_write_gbps": 17.983215, "window_ns": 270005538, "scope": "whole device"}
-{"utc_ms": 1796389274828, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 891.586168, "vram_write_gbps": 18.548417, "window_ns": 260005342, "scope": "whole device"}
-{"utc_ms": 1796389275079, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 879.247063, "vram_write_gbps": 20.439405, "window_ns": 260005311, "scope": "whole device"}
-{"utc_ms": 1796389275345, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 888.203686, "vram_write_gbps": 18.904958, "window_ns": 260005342, "scope": "whole device"}
-{"utc_ms": 1796389275611, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 888.944765, "vram_write_gbps": 18.26612, "window_ns": 270005506, "scope": "whole device"}
-{"utc_ms": 1796389275873, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 885.844076, "vram_write_gbps": 18.368836, "window_ns": 250005093, "scope": "whole device"}
-{"utc_ms": 1796389276140, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 885.028464, "vram_write_gbps": 19.014472, "window_ns": 270005514, "scope": "whole device"}
-{"utc_ms": 1796389276392, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 885.068469, "vram_write_gbps": 19.812161, "window_ns": 250005092, "scope": "whole device"}
-{"utc_ms": 1796389276656, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 890.853009, "vram_write_gbps": 19.580058, "window_ns": 260005319, "scope": "whole device"}
-{"utc_ms": 1796389276920, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 869.384307, "vram_write_gbps": 18.655158, "window_ns": 270005482, "scope": "whole device"}
-{"utc_ms": 1796389277186, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 880.301797, "vram_write_gbps": 18.935704, "window_ns": 260005320, "scope": "whole device"}
-{"utc_ms": 1796389277451, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 872.456734, "vram_write_gbps": 18.483554, "window_ns": 270005514, "scope": "whole device"}
-{"utc_ms": 1796389277719, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 873.65717, "vram_write_gbps": 17.650497, "window_ns": 260005287, "scope": "whole device"}
-{"utc_ms": 1796389277985, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 868.349854, "vram_write_gbps": 18.223551, "window_ns": 270005514, "scope": "whole device"}
-{"utc_ms": 1796389278237, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 885.56418, "vram_write_gbps": 18.286924, "window_ns": 250005092, "scope": "whole device"}
-{"utc_ms": 1796389278501, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 871.033734, "vram_write_gbps": 19.780035, "window_ns": 270005514, "scope": "whole device"}
-{"utc_ms": 1796389278766, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 897.205878, "vram_write_gbps": 18.645924, "window_ns": 260005320, "scope": "whole device"}
-{"utc_ms": 1796389279032, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 874.784389, "vram_write_gbps": 19.419261, "window_ns": 270005482, "scope": "whole device"}
-{"utc_ms": 1796389279284, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 896.604244, "vram_write_gbps": 18.680516, "window_ns": 250005124, "scope": "whole device"}
-{"utc_ms": 1796389279548, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 868.733663, "vram_write_gbps": 21.404048, "window_ns": 270005482, "scope": "whole device"}
-{"utc_ms": 1796389279814, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 903.213913, "vram_write_gbps": 19.997437, "window_ns": 250005070, "scope": "whole device"}
-{"utc_ms": 1796389280066, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 870.557747, "vram_write_gbps": 18.253429, "window_ns": 250005071, "scope": "whole device"}
-{"utc_ms": 1796389280317, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 865.3321, "vram_write_gbps": 18.656902, "window_ns": 250005071, "scope": "whole device"}
-{"utc_ms": 1796389280583, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 863.545986, "vram_write_gbps": 17.988538, "window_ns": 270005491, "scope": "whole device"}
-{"utc_ms": 1796389280850, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 876.399053, "vram_write_gbps": 18.051638, "window_ns": 270005491, "scope": "whole device"}
-{"utc_ms": 1796389281113, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 864.49695, "vram_write_gbps": 17.887576, "window_ns": 260005297, "scope": "whole device"}
-{"utc_ms": 1796389281377, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 869.890314, "vram_write_gbps": 18.68489, "window_ns": 260005264, "scope": "whole device"}
-{"utc_ms": 1796389281643, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 863.678467, "vram_write_gbps": 19.302483, "window_ns": 270005491, "scope": "whole device"}
-{"utc_ms": 1796389281909, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 875.264941, "vram_write_gbps": 20.010513, "window_ns": 270005491, "scope": "whole device"}
-{"utc_ms": 1796389282172, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 861.031077, "vram_write_gbps": 19.369754, "window_ns": 260005264, "scope": "whole device"}
-{"utc_ms": 1796389282438, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 863.683435, "vram_write_gbps": 18.264954, "window_ns": 270005491, "scope": "whole device"}
-{"utc_ms": 1796389282703, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 868.137961, "vram_write_gbps": 18.246253, "window_ns": 260005297, "scope": "whole device"}
-{"utc_ms": 1796389282969, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 882.828571, "vram_write_gbps": 17.958813, "window_ns": 270005459, "scope": "whole device"}
-{"utc_ms": 1796389283234, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 886.589944, "vram_write_gbps": 17.833195, "window_ns": 260005297, "scope": "whole device"}
-{"utc_ms": 1796389283498, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 882.99681, "vram_write_gbps": 18.387887, "window_ns": 270005490, "scope": "whole device"}
-{"utc_ms": 1796389283766, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 904.671481, "vram_write_gbps": 18.764134, "window_ns": 260005265, "scope": "whole device"}
-{"utc_ms": 1796389284031, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 903.518089, "vram_write_gbps": 21.145888, "window_ns": 260005250, "scope": "whole device"}
-{"utc_ms": 1796389284283, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 886.096556, "vram_write_gbps": 22.279711, "window_ns": 250005057, "scope": "whole device"}
-{"utc_ms": 1796389284547, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 866.691253, "vram_write_gbps": 17.712299, "window_ns": 260005283, "scope": "whole device"}
-{"utc_ms": 1796389284813, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 881.636216, "vram_write_gbps": 18.056229, "window_ns": 270005475, "scope": "whole device"}
-{"utc_ms": 1796389285079, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 882.290007, "vram_write_gbps": 18.666256, "window_ns": 270005444, "scope": "whole device"}
-{"utc_ms": 1796389285345, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 881.092864, "vram_write_gbps": 18.190639, "window_ns": 260005282, "scope": "whole device"}
-{"utc_ms": 1796389285598, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 865.027533, "vram_write_gbps": 17.841772, "window_ns": 250005057, "scope": "whole device"}
-{"utc_ms": 1796389285862, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 871.420457, "vram_write_gbps": 18.644886, "window_ns": 270005476, "scope": "whole device"}
-{"utc_ms": 1796389286130, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 864.48841, "vram_write_gbps": 18.619212, "window_ns": 270005475, "scope": "whole device"}
-{"utc_ms": 1796389286392, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 861.499981, "vram_write_gbps": 18.237834, "window_ns": 260005250, "scope": "whole device"}
-{"utc_ms": 1796389286660, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 871.462159, "vram_write_gbps": 18.159965, "window_ns": 270005476, "scope": "whole device"}
-{"utc_ms": 1796389286922, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 864.86924, "vram_write_gbps": 17.688026, "window_ns": 260005282, "scope": "whole device"}
-{"utc_ms": 1796389287188, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 865.568465, "vram_write_gbps": 17.809226, "window_ns": 270005476, "scope": "whole device"}
-{"utc_ms": 1796389287454, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 880.503261, "vram_write_gbps": 18.420347, "window_ns": 260005250, "scope": "whole device"}
-{"utc_ms": 1796389287716, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 894.437005, "vram_write_gbps": 18.445828, "window_ns": 260005283, "scope": "whole device"}
-{"utc_ms": 1796389287979, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 893.522875, "vram_write_gbps": 18.60483, "window_ns": 260005236, "scope": "whole device"}
-{"utc_ms": 1796389288233, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 891.903504, "vram_write_gbps": 18.619512, "window_ns": 250005075, "scope": "whole device"}
-{"utc_ms": 1796389288500, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 898.918178, "vram_write_gbps": 18.337405, "window_ns": 270005429, "scope": "whole device"}
-{"utc_ms": 1796389288764, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 892.361442, "vram_write_gbps": 19.522982, "window_ns": 260005269, "scope": "whole device"}
-{"utc_ms": 1796389289027, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 913.47257, "vram_write_gbps": 18.932481, "window_ns": 260005236, "scope": "whole device"}
-{"utc_ms": 1796389289295, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 881.224026, "vram_write_gbps": 18.684908, "window_ns": 270005461, "scope": "whole device"}
-{"utc_ms": 1796389289561, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 876.121308, "vram_write_gbps": 18.46123, "window_ns": 270005461, "scope": "whole device"}
-{"utc_ms": 1796389289829, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 864.422848, "vram_write_gbps": 19.773926, "window_ns": 270005461, "scope": "whole device"}
-{"utc_ms": 1796389290094, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 851.753953, "vram_write_gbps": 19.952413, "window_ns": 260005237, "scope": "whole device"}
-{"utc_ms": 1796389290362, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 863.939208, "vram_write_gbps": 18.629795, "window_ns": 270005461, "scope": "whole device"}
-{"utc_ms": 1796389290629, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 878.00064, "vram_write_gbps": 18.720496, "window_ns": 270005461, "scope": "whole device"}
-{"utc_ms": 1796389290891, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 884.588906, "vram_write_gbps": 18.48487, "window_ns": 260005268, "scope": "whole device"}
-{"utc_ms": 1796389291156, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 876.107686, "vram_write_gbps": 19.057927, "window_ns": 260005236, "scope": "whole device"}
-{"utc_ms": 1796389291423, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 883.336593, "vram_write_gbps": 19.142103, "window_ns": 270005461, "scope": "whole device"}
-{"utc_ms": 1796389291690, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 872.857934, "vram_write_gbps": 18.222105, "window_ns": 270005461, "scope": "whole device"}
-{"utc_ms": 1796389291955, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 874.617104, "vram_write_gbps": 18.279586, "window_ns": 250005022, "scope": "whole device"}
-{"utc_ms": 1796389292218, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 872.415696, "vram_write_gbps": 18.127732, "window_ns": 270005439, "scope": "whole device"}
-{"utc_ms": 1796389292471, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 879.241506, "vram_write_gbps": 18.33002, "window_ns": 250005023, "scope": "whole device"}
-{"utc_ms": 1796389292737, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 885.136079, "vram_write_gbps": 18.178642, "window_ns": 260005247, "scope": "whole device"}
-{"utc_ms": 1796389293003, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 889.115884, "vram_write_gbps": 18.097989, "window_ns": 270005438, "scope": "whole device"}
-{"utc_ms": 1796389293267, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 903.50727, "vram_write_gbps": 18.567065, "window_ns": 260005215, "scope": "whole device"}
-{"utc_ms": 1796389293532, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 898.604795, "vram_write_gbps": 19.454933, "window_ns": 270005439, "scope": "whole device"}
-{"utc_ms": 1796389293799, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 912.959252, "vram_write_gbps": 19.420962, "window_ns": 270005439, "scope": "whole device"}
-{"utc_ms": 1796389294065, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 859.617171, "vram_write_gbps": 19.177543, "window_ns": 260005214, "scope": "whole device"}
-{"utc_ms": 1796389294327, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 880.705911, "vram_write_gbps": 18.106346, "window_ns": 260005247, "scope": "whole device"}
-{"utc_ms": 1796389294594, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 860.242189, "vram_write_gbps": 17.922512, "window_ns": 270005439, "scope": "whole device"}
-{"utc_ms": 1796389294859, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 864.142707, "vram_write_gbps": 17.557348, "window_ns": 270005407, "scope": "whole device"}
-{"utc_ms": 1796389295123, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 871.693367, "vram_write_gbps": 18.518074, "window_ns": 260005246, "scope": "whole device"}
-{"utc_ms": 1796389295388, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 863.065467, "vram_write_gbps": 17.674496, "window_ns": 270005439, "scope": "whole device"}
-{"utc_ms": 1796389295655, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 881.960832, "vram_write_gbps": 19.195359, "window_ns": 260005215, "scope": "whole device"}
-{"utc_ms": 1796389295921, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 867.196736, "vram_write_gbps": 18.272639, "window_ns": 270005439, "scope": "whole device"}
-{"utc_ms": 1796389296175, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 862.019621, "vram_write_gbps": 18.66603, "window_ns": 250005024, "scope": "whole device"}
-{"utc_ms": 1796389296441, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 896.866145, "vram_write_gbps": 19.229942, "window_ns": 270005439, "scope": "whole device"}
-{"utc_ms": 1796389296705, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 272.862462, "vram_write_gbps": 116.667342, "window_ns": 260005247, "scope": "whole device"}
-{"utc_ms": 1796389296971, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 358.900519, "vram_write_gbps": 304.904509, "window_ns": 270005440, "scope": "whole device"}
-{"utc_ms": 1796389297235, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 390.432682, "vram_write_gbps": 333.636106, "window_ns": 260005215, "scope": "whole device"}
-{"utc_ms": 1796389297501, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 350.804693, "vram_write_gbps": 292.733834, "window_ns": 270005439, "scope": "whole device"}
-{"utc_ms": 1796389297765, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 295.206813, "vram_write_gbps": 259.007728, "window_ns": 260005215, "scope": "whole device"}
-{"utc_ms": 1796389298028, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 318.678839, "vram_write_gbps": 267.831912, "window_ns": 270005440, "scope": "whole device"}
-{"utc_ms": 1796389298294, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 372.122722, "vram_write_gbps": 318.292113, "window_ns": 260005247, "scope": "whole device"}
-{"utc_ms": 1796389298561, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 305.628311, "vram_write_gbps": 250.739702, "window_ns": 270005439, "scope": "whole device"}
-{"utc_ms": 1796389298827, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 230.940609, "vram_write_gbps": 150.081063, "window_ns": 260005216, "scope": "whole device"}
-{"utc_ms": 1796389299092, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 289.257871, "vram_write_gbps": 189.796247, "window_ns": 270005439, "scope": "whole device"}
-{"utc_ms": 1796389299345, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 297.288691, "vram_write_gbps": 170.17476, "window_ns": 250005023, "scope": "whole device"}
-{"utc_ms": 1796389299613, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 859.300439, "vram_write_gbps": 20.124677, "window_ns": 270005439, "scope": "whole device"}
-{"utc_ms": 1796389299878, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 805.998004, "vram_write_gbps": 19.595145, "window_ns": 260005233, "scope": "whole device"}
-{"utc_ms": 1796389300146, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 23.092898, "vram_write_gbps": 16.999053, "window_ns": 260005200, "scope": "whole device"}
-{"utc_ms": 1796389300411, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 227.965264, "vram_write_gbps": 145.727309, "window_ns": 270005424, "scope": "whole device"}
-{"utc_ms": 1796389300675, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 321.005476, "vram_write_gbps": 210.526425, "window_ns": 260005232, "scope": "whole device"}
-{"utc_ms": 1796389300940, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 321.354557, "vram_write_gbps": 157.43197, "window_ns": 270005392, "scope": "whole device"}
-{"utc_ms": 1796389301207, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 857.015356, "vram_write_gbps": 17.553542, "window_ns": 260005233, "scope": "whole device"}
-{"utc_ms": 1796389301470, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 865.289198, "vram_write_gbps": 18.934692, "window_ns": 270005424, "scope": "whole device"}
-{"utc_ms": 1796389301736, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 886.032228, "vram_write_gbps": 18.865421, "window_ns": 260005200, "scope": "whole device"}
-{"utc_ms": 1796389302000, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 875.766109, "vram_write_gbps": 18.559666, "window_ns": 270005424, "scope": "whole device"}
-{"utc_ms": 1796389302252, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 887.626694, "vram_write_gbps": 18.447594, "window_ns": 250005009, "scope": "whole device"}
-{"utc_ms": 1796389302504, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 893.050852, "vram_write_gbps": 19.154271, "window_ns": 250005041, "scope": "whole device"}
-{"utc_ms": 1796389302771, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 875.628724, "vram_write_gbps": 20.054412, "window_ns": 270005392, "scope": "whole device"}
-{"utc_ms": 1796389303023, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 893.25135, "vram_write_gbps": 19.165921, "window_ns": 250005041, "scope": "whole device"}
-{"utc_ms": 1796389303276, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 924.251818, "vram_write_gbps": 20.904314, "window_ns": 250005009, "scope": "whole device"}
-{"utc_ms": 1796389303541, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 920.281363, "vram_write_gbps": 21.751981, "window_ns": 270005424, "scope": "whole device"}
-{"utc_ms": 1796389303807, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 900.202529, "vram_write_gbps": 22.101101, "window_ns": 260005201, "scope": "whole device"}
-{"utc_ms": 1796389304072, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 891.50981, "vram_write_gbps": 21.609027, "window_ns": 260005218, "scope": "whole device"}
-{"utc_ms": 1796389304338, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 886.749697, "vram_write_gbps": 20.992445, "window_ns": 270005408, "scope": "whole device"}
-{"utc_ms": 1796389304605, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 861.21397, "vram_write_gbps": 22.678872, "window_ns": 260005185, "scope": "whole device"}
-{"utc_ms": 1796389304866, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 853.713507, "vram_write_gbps": 22.568083, "window_ns": 260005217, "scope": "whole device"}
-{"utc_ms": 1796389305117, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 882.755329, "vram_write_gbps": 22.86451, "window_ns": 260005185, "scope": "whole device"}
-{"utc_ms": 1796389305383, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 715.316199, "vram_write_gbps": 17.036102, "window_ns": 260005217, "scope": "whole device"}
-{"utc_ms": 1796389305648, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 267.787554, "vram_write_gbps": 194.12614, "window_ns": 270005408, "scope": "whole device"}
-{"utc_ms": 1796389305912, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 464.698883, "vram_write_gbps": 308.536417, "window_ns": 260005185, "scope": "whole device"}
-{"utc_ms": 1796389306177, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 432.082015, "vram_write_gbps": 195.394582, "window_ns": 260005218, "scope": "whole device"}
-{"utc_ms": 1796389306440, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 889.601169, "vram_write_gbps": 19.691176, "window_ns": 270005407, "scope": "whole device"}
-{"utc_ms": 1796389306693, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 242.592592, "vram_write_gbps": 5.294032, "window_ns": 250004995, "scope": "whole device"}
-{"utc_ms": 1796389306959, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 60.475407, "vram_write_gbps": 47.525211, "window_ns": 270005408, "scope": "whole device"}
-{"utc_ms": 1796389307223, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 381.545807, "vram_write_gbps": 259.554214, "window_ns": 260005185, "scope": "whole device"}
-{"utc_ms": 1796389307489, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 429.382693, "vram_write_gbps": 286.702561, "window_ns": 270005408, "scope": "whole device"}
-{"utc_ms": 1796389307753, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 548.819427, "vram_write_gbps": 143.669898, "window_ns": 260005185, "scope": "whole device"}
-{"utc_ms": 1796389308019, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 849.908857, "vram_write_gbps": 22.734046, "window_ns": 260005171, "scope": "whole device"}
-{"utc_ms": 1796389308271, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 867.788248, "vram_write_gbps": 22.622742, "window_ns": 250004980, "scope": "whole device"}
-{"utc_ms": 1796389308523, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 869.187705, "vram_write_gbps": 23.834219, "window_ns": 250005012, "scope": "whole device"}
-{"utc_ms": 1796389308789, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 921.949787, "vram_write_gbps": 21.603416, "window_ns": 270005392, "scope": "whole device"}
-{"utc_ms": 1796389309042, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 896.08909, "vram_write_gbps": 23.595325, "window_ns": 250004980, "scope": "whole device"}
-{"utc_ms": 1796389309295, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 889.234164, "vram_write_gbps": 22.852396, "window_ns": 250004980, "scope": "whole device"}
-{"utc_ms": 1796389309561, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 899.540135, "vram_write_gbps": 22.610722, "window_ns": 270005393, "scope": "whole device"}
-{"utc_ms": 1796389309813, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 889.51041, "vram_write_gbps": 22.027486, "window_ns": 250004980, "scope": "whole device"}
-{"utc_ms": 1796389310081, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 890.181965, "vram_write_gbps": 22.723684, "window_ns": 270005392, "scope": "whole device"}
-{"utc_ms": 1796389310346, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 872.928278, "vram_write_gbps": 23.000704, "window_ns": 260005171, "scope": "whole device"}
-{"utc_ms": 1796389310613, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 885.001155, "vram_write_gbps": 23.140049, "window_ns": 270005392, "scope": "whole device"}
-{"utc_ms": 1796389310865, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 909.323046, "vram_write_gbps": 22.680346, "window_ns": 250004980, "scope": "whole device"}
-{"utc_ms": 1796389311133, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 919.679257, "vram_write_gbps": 22.942592, "window_ns": 270005393, "scope": "whole device"}
-{"utc_ms": 1796389311398, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 896.71094, "vram_write_gbps": 22.512292, "window_ns": 270005392, "scope": "whole device"}
-{"utc_ms": 1796389311651, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 733.878934, "vram_write_gbps": 18.134903, "window_ns": 250004980, "scope": "whole device"}
-{"utc_ms": 1796389311915, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 209.930356, "vram_write_gbps": 155.54062, "window_ns": 260005223, "scope": "whole device"}
-{"utc_ms": 1796389312183, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 352.939969, "vram_write_gbps": 230.251591, "window_ns": 270005415, "scope": "whole device"}
-{"utc_ms": 1796389312443, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 460.246988, "vram_write_gbps": 301.067053, "window_ns": 260005192, "scope": "whole device"}
-{"utc_ms": 1796389312709, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 479.624893, "vram_write_gbps": 197.832579, "window_ns": 270005415, "scope": "whole device"}
-{"utc_ms": 1796389312972, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 885.935077, "vram_write_gbps": 18.930518, "window_ns": 260005192, "scope": "whole device"}
-{"utc_ms": 1796389313236, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 402.142918, "vram_write_gbps": 8.798916, "window_ns": 260005224, "scope": "whole device"}
-{"utc_ms": 1796389313503, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 140.974272, "vram_write_gbps": 104.804139, "window_ns": 270005415, "scope": "whole device"}
-{"utc_ms": 1796389313767, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 422.628491, "vram_write_gbps": 280.547756, "window_ns": 260005191, "scope": "whole device"}
-{"utc_ms": 1796389314033, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 420.961915, "vram_write_gbps": 277.307276, "window_ns": 270005415, "scope": "whole device"}
-{"utc_ms": 1796389314298, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 395.277703, "vram_write_gbps": 223.305091, "window_ns": 270005415, "scope": "whole device"}
-{"utc_ms": 1796389314553, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 869.336889, "vram_write_gbps": 17.31262, "window_ns": 250005001, "scope": "whole device"}
-{"utc_ms": 1796389314819, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 895.848332, "vram_write_gbps": 18.231282, "window_ns": 260005224, "scope": "whole device"}
-{"utc_ms": 1796389315082, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 890.652417, "vram_write_gbps": 18.932977, "window_ns": 270005415, "scope": "whole device"}
-{"utc_ms": 1796389315336, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 890.372693, "vram_write_gbps": 19.427677, "window_ns": 250005000, "scope": "whole device"}
-{"utc_ms": 1796389315607, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 899.938582, "vram_write_gbps": 18.550295, "window_ns": 270005415, "scope": "whole device"}
-{"utc_ms": 1796389315866, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 885.387314, "vram_write_gbps": 19.430038, "window_ns": 260005192, "scope": "whole device"}
-{"utc_ms": 1796389316131, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 908.031863, "vram_write_gbps": 19.293891, "window_ns": 260005196, "scope": "whole device"}
-{"utc_ms": 1796389316397, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 901.550488, "vram_write_gbps": 19.653021, "window_ns": 260005163, "scope": "whole device"}
-{"utc_ms": 1796389316663, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 895.749859, "vram_write_gbps": 19.905124, "window_ns": 270005386, "scope": "whole device"}
-{"utc_ms": 1796389316931, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 876.778457, "vram_write_gbps": 19.390526, "window_ns": 270005386, "scope": "whole device"}
-{"utc_ms": 1796389317196, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 880.297567, "vram_write_gbps": 18.369139, "window_ns": 260005196, "scope": "whole device"}
-{"utc_ms": 1796389317459, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 874.568632, "vram_write_gbps": 20.375929, "window_ns": 270005353, "scope": "whole device"}
-{"utc_ms": 1796389317724, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 884.403512, "vram_write_gbps": 18.815445, "window_ns": 260005196, "scope": "whole device"}
-{"utc_ms": 1796389317990, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 872.835645, "vram_write_gbps": 18.510692, "window_ns": 270005386, "scope": "whole device"}
-{"utc_ms": 1796389318243, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 892.483793, "vram_write_gbps": 20.03931, "window_ns": 250004973, "scope": "whole device"}
-{"utc_ms": 1796389318508, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 896.791713, "vram_write_gbps": 18.619317, "window_ns": 260005196, "scope": "whole device"}
-{"utc_ms": 1796389318769, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 885.226331, "vram_write_gbps": 18.247305, "window_ns": 270005354, "scope": "whole device"}
-{"utc_ms": 1796389319022, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 873.386191, "vram_write_gbps": 18.378023, "window_ns": 250005005, "scope": "whole device"}
-{"utc_ms": 1796389319287, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 874.45015, "vram_write_gbps": 18.380982, "window_ns": 260005164, "scope": "whole device"}
-{"utc_ms": 1796389319540, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 883.744812, "vram_write_gbps": 18.584325, "window_ns": 260005196, "scope": "whole device"}
-{"utc_ms": 1796389319805, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 892.963199, "vram_write_gbps": 18.426368, "window_ns": 260005164, "scope": "whole device"}
-{"utc_ms": 1796389320071, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 896.986753, "vram_write_gbps": 18.384892, "window_ns": 270005390, "scope": "whole device"}
-{"utc_ms": 1796389320336, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 890.147006, "vram_write_gbps": 18.708034, "window_ns": 260005169, "scope": "whole device"}
-{"utc_ms": 1796389320601, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 888.835452, "vram_write_gbps": 18.203006, "window_ns": 270005390, "scope": "whole device"}
-{"utc_ms": 1796389320867, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 895.950976, "vram_write_gbps": 18.517949, "window_ns": 260005201, "scope": "whole device"}
-{"utc_ms": 1796389321133, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 896.266778, "vram_write_gbps": 19.548049, "window_ns": 270005390, "scope": "whole device"}
-{"utc_ms": 1796389321384, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 891.57429, "vram_write_gbps": 19.455797, "window_ns": 250004978, "scope": "whole device"}
-{"utc_ms": 1796389321648, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 902.367815, "vram_write_gbps": 19.051793, "window_ns": 270005391, "scope": "whole device"}
-{"utc_ms": 1796389321913, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 896.497394, "vram_write_gbps": 18.618189, "window_ns": 260005168, "scope": "whole device"}
-{"utc_ms": 1796389322180, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 885.576002, "vram_write_gbps": 18.292608, "window_ns": 270005391, "scope": "whole device"}
-{"utc_ms": 1796389322445, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 883.402715, "vram_write_gbps": 18.627327, "window_ns": 260005200, "scope": "whole device"}
-{"utc_ms": 1796389322696, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 885.053646, "vram_write_gbps": 18.425685, "window_ns": 250004978, "scope": "whole device"}
-{"utc_ms": 1796389322962, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 880.459618, "vram_write_gbps": 17.87861, "window_ns": 270005391, "scope": "whole device"}
-{"utc_ms": 1796389323227, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 880.287914, "vram_write_gbps": 18.067061, "window_ns": 260005168, "scope": "whole device"}
-{"utc_ms": 1796389323492, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 896.795441, "vram_write_gbps": 18.901861, "window_ns": 270005391, "scope": "whole device"}
-{"utc_ms": 1796389323757, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 900.602185, "vram_write_gbps": 21.47641, "window_ns": 260005168, "scope": "whole device"}
-{"utc_ms": 1796389324023, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 908.861593, "vram_write_gbps": 20.875104, "window_ns": 260005148, "scope": "whole device"}
-{"utc_ms": 1796389324291, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 912.925267, "vram_write_gbps": 21.298578, "window_ns": 270005369, "scope": "whole device"}
-{"utc_ms": 1796389324555, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 904.005219, "vram_write_gbps": 22.223247, "window_ns": 260005179, "scope": "whole device"}
-{"utc_ms": 1796389324809, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 888.705018, "vram_write_gbps": 22.811187, "window_ns": 250004959, "scope": "whole device"}
-{"utc_ms": 1796389325073, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 896.090227, "vram_write_gbps": 22.712768, "window_ns": 270005369, "scope": "whole device"}
-{"utc_ms": 1796389325338, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 887.815648, "vram_write_gbps": 22.452713, "window_ns": 260005147, "scope": "whole device"}
-{"utc_ms": 1796389325602, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 876.790044, "vram_write_gbps": 22.35961, "window_ns": 270005369, "scope": "whole device"}
-{"utc_ms": 1796389325867, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 864.705636, "vram_write_gbps": 23.145818, "window_ns": 260005148, "scope": "whole device"}
-{"utc_ms": 1796389326134, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 866.249461, "vram_write_gbps": 21.231131, "window_ns": 270005369, "scope": "whole device"}
-{"utc_ms": 1796389326400, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 866.606379, "vram_write_gbps": 17.748766, "window_ns": 270005369, "scope": "whole device"}
-{"utc_ms": 1796389326664, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 883.936322, "vram_write_gbps": 18.25726, "window_ns": 260005180, "scope": "whole device"}
-{"utc_ms": 1796389326930, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 852.830468, "vram_write_gbps": 17.931496, "window_ns": 270005337, "scope": "whole device"}
-{"utc_ms": 1796389327192, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 873.630111, "vram_write_gbps": 17.807493, "window_ns": 260005180, "scope": "whole device"}
-{"utc_ms": 1796389327456, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 888.214273, "vram_write_gbps": 18.135826, "window_ns": 260005147, "scope": "whole device"}
-{"utc_ms": 1796389327709, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 892.958167, "vram_write_gbps": 19.162749, "window_ns": 260005180, "scope": "whole device"}
-{"utc_ms": 1796389327973, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 875.833731, "vram_write_gbps": 19.165676, "window_ns": 260005184, "scope": "whole device"}
-{"utc_ms": 1796389328225, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 891.241069, "vram_write_gbps": 18.547049, "window_ns": 250004962, "scope": "whole device"}
-{"utc_ms": 1796389328492, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 889.989563, "vram_write_gbps": 18.421259, "window_ns": 270005374, "scope": "whole device"}
-{"utc_ms": 1796389328755, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 899.714156, "vram_write_gbps": 18.796307, "window_ns": 260005152, "scope": "whole device"}
-{"utc_ms": 1796389329018, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 887.652654, "vram_write_gbps": 19.122996, "window_ns": 270005373, "scope": "whole device"}
-{"utc_ms": 1796389329272, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 888.055727, "vram_write_gbps": 19.195805, "window_ns": 250004962, "scope": "whole device"}
-{"utc_ms": 1796389329537, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 872.824883, "vram_write_gbps": 19.760513, "window_ns": 260005184, "scope": "whole device"}
-{"utc_ms": 1796389329804, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 876.220425, "vram_write_gbps": 18.671323, "window_ns": 270005342, "scope": "whole device"}
-{"utc_ms": 1796389330071, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 882.4894, "vram_write_gbps": 19.607943, "window_ns": 270005373, "scope": "whole device"}
-{"utc_ms": 1796389330334, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 871.144615, "vram_write_gbps": 18.347941, "window_ns": 260005184, "scope": "whole device"}
-{"utc_ms": 1796389330600, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 857.157048, "vram_write_gbps": 18.051014, "window_ns": 270005374, "scope": "whole device"}
-{"utc_ms": 1796389330867, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 885.023467, "vram_write_gbps": 18.24559, "window_ns": 260005152, "scope": "whole device"}
-{"utc_ms": 1796389331133, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 877.639897, "vram_write_gbps": 19.00094, "window_ns": 270005373, "scope": "whole device"}
-{"utc_ms": 1796389331397, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 867.372041, "vram_write_gbps": 19.113541, "window_ns": 260005152, "scope": "whole device"}
-{"utc_ms": 1796389331661, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 875.772436, "vram_write_gbps": 18.055369, "window_ns": 270005374, "scope": "whole device"}
-{"utc_ms": 1796389331928, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 879.969655, "vram_write_gbps": 17.682936, "window_ns": 250004945, "scope": "whole device"}
-{"utc_ms": 1796389332193, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 892.522811, "vram_write_gbps": 18.356732, "window_ns": 270005356, "scope": "whole device"}
-{"utc_ms": 1796389332456, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 902.054188, "vram_write_gbps": 18.853559, "window_ns": 260005134, "scope": "whole device"}
-{"utc_ms": 1796389332722, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 899.121924, "vram_write_gbps": 18.141476, "window_ns": 270005356, "scope": "whole device"}
-{"utc_ms": 1796389332988, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 897.439626, "vram_write_gbps": 18.647354, "window_ns": 260005134, "scope": "whole device"}
-{"utc_ms": 1796389333254, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 899.079485, "vram_write_gbps": 20.445012, "window_ns": 270005356, "scope": "whole device"}
-{"utc_ms": 1796389333516, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 907.170321, "vram_write_gbps": 18.426958, "window_ns": 260005167, "scope": "whole device"}
-{"utc_ms": 1796389333783, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 909.634691, "vram_write_gbps": 19.470093, "window_ns": 270005355, "scope": "whole device"}
-{"utc_ms": 1796389334049, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 919.419739, "vram_write_gbps": 19.773141, "window_ns": 270005323, "scope": "whole device"}
-{"utc_ms": 1796389334315, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 887.990606, "vram_write_gbps": 22.032754, "window_ns": 260005167, "scope": "whole device"}
-{"utc_ms": 1796389334568, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 899.19192, "vram_write_gbps": 20.607538, "window_ns": 250004946, "scope": "whole device"}
-{"utc_ms": 1796389334832, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 881.035235, "vram_write_gbps": 21.129169, "window_ns": 270005355, "scope": "whole device"}
-{"utc_ms": 1796389335098, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 899.24667, "vram_write_gbps": 19.10722, "window_ns": 270005356, "scope": "whole device"}
-{"utc_ms": 1796389335350, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 608.327967, "vram_write_gbps": 16.354367, "window_ns": 250004945, "scope": "whole device"}
-{"utc_ms": 1796389335614, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 737.644547, "vram_write_gbps": 19.071908, "window_ns": 260005167, "scope": "whole device"}
-{"utc_ms": 1796389335878, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 824.79548, "vram_write_gbps": 19.508375, "window_ns": 270005323, "scope": "whole device"}
-{"utc_ms": 1796389336141, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 876.711847, "vram_write_gbps": 21.580482, "window_ns": 260005176, "scope": "whole device"}
-{"utc_ms": 1796389336406, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 334.19189, "vram_write_gbps": 7.108819, "window_ns": 260005144, "scope": "whole device"}
-{"utc_ms": 1796389336673, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 214.716596, "vram_write_gbps": 200.029115, "window_ns": 270005366, "scope": "whole device"}
-{"utc_ms": 1796389336939, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 282.018551, "vram_write_gbps": 236.145171, "window_ns": 270005365, "scope": "whole device"}
-{"utc_ms": 1796389337205, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 276.408271, "vram_write_gbps": 235.164021, "window_ns": 260005176, "scope": "whole device"}
-{"utc_ms": 1796389337472, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 341.917192, "vram_write_gbps": 297.694332, "window_ns": 270005334, "scope": "whole device"}
-{"utc_ms": 1796389337738, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 281.186082, "vram_write_gbps": 154.87707, "window_ns": 260005176, "scope": "whole device"}
-{"utc_ms": 1796389338004, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 881.860305, "vram_write_gbps": 20.835999, "window_ns": 270005365, "scope": "whole device"}
-{"utc_ms": 1796389338269, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 902.285825, "vram_write_gbps": 18.515195, "window_ns": 270005366, "scope": "whole device"}
-{"utc_ms": 1796389338534, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 887.706688, "vram_write_gbps": 18.684272, "window_ns": 260005144, "scope": "whole device"}
-{"utc_ms": 1796389338797, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 880.928089, "vram_write_gbps": 18.985968, "window_ns": 260005176, "scope": "whole device"}
-{"utc_ms": 1796389339063, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 896.037185, "vram_write_gbps": 19.991044, "window_ns": 270005333, "scope": "whole device"}
-{"utc_ms": 1796389339330, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 907.47286, "vram_write_gbps": 18.929803, "window_ns": 270005366, "scope": "whole device"}
-{"utc_ms": 1796389339595, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 904.904196, "vram_write_gbps": 22.016479, "window_ns": 260005176, "scope": "whole device"}
-{"utc_ms": 1796389339859, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 909.90316, "vram_write_gbps": 21.36381, "window_ns": 270005365, "scope": "whole device"}
-{"utc_ms": 1796389340125, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 935.84787, "vram_write_gbps": 20.600071, "window_ns": 260005152, "scope": "whole device"}
-{"utc_ms": 1796389340390, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 916.861343, "vram_write_gbps": 20.97722, "window_ns": 270005373, "scope": "whole device"}
-{"utc_ms": 1796389340654, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 890.005345, "vram_write_gbps": 21.098467, "window_ns": 260005152, "scope": "whole device"}
-{"utc_ms": 1796389340920, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 912.921524, "vram_write_gbps": 21.237474, "window_ns": 270005374, "scope": "whole device"}
-{"utc_ms": 1796389341186, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 922.443043, "vram_write_gbps": 20.385954, "window_ns": 260005183, "scope": "whole device"}
-{"utc_ms": 1796389341451, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 898.089959, "vram_write_gbps": 23.063165, "window_ns": 270005374, "scope": "whole device"}
-{"utc_ms": 1796389341717, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 893.017815, "vram_write_gbps": 22.483036, "window_ns": 260005152, "scope": "whole device"}
-{"utc_ms": 1796389341969, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 891.680394, "vram_write_gbps": 22.840295, "window_ns": 260005184, "scope": "whole device"}
-{"utc_ms": 1796389342237, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 877.390996, "vram_write_gbps": 23.138747, "window_ns": 260005151, "scope": "whole device"}
-{"utc_ms": 1796389342489, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 859.582254, "vram_write_gbps": 21.721637, "window_ns": 260005184, "scope": "whole device"}
-{"utc_ms": 1796389342742, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 850.913379, "vram_write_gbps": 23.559391, "window_ns": 250004963, "scope": "whole device"}
-{"utc_ms": 1796389343007, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 898.556574, "vram_write_gbps": 19.278559, "window_ns": 260005152, "scope": "whole device"}
-{"utc_ms": 1796389343274, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 625.029467, "vram_write_gbps": 13.269778, "window_ns": 270005373, "scope": "whole device"}
-{"utc_ms": 1796389343540, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 168.584525, "vram_write_gbps": 114.8148, "window_ns": 270005373, "scope": "whole device"}
-{"utc_ms": 1796389343806, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 627.055309, "vram_write_gbps": 80.423074, "window_ns": 260005184, "scope": "whole device"}
-{"utc_ms": 1796389344071, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 764.44578, "vram_write_gbps": 17.94228, "window_ns": 260005123, "scope": "whole device"}
-{"utc_ms": 1796389344335, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 0.000348, "vram_write_gbps": 0.0, "window_ns": 260005155, "scope": "whole device"}
-{"utc_ms": 1796389344587, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 135.004335, "vram_write_gbps": 88.179135, "window_ns": 250004935, "scope": "whole device"}
-{"utc_ms": 1796389344852, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 399.809366, "vram_write_gbps": 134.75585, "window_ns": 270005343, "scope": "whole device"}
-{"utc_ms": 1796389345113, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 881.798267, "vram_write_gbps": 18.60836, "window_ns": 260005123, "scope": "whole device"}
-{"utc_ms": 1796389345383, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 872.223919, "vram_write_gbps": 21.012296, "window_ns": 270005343, "scope": "whole device"}
-{"utc_ms": 1796389345648, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 892.152804, "vram_write_gbps": 20.573602, "window_ns": 260005155, "scope": "whole device"}
-{"utc_ms": 1796389345913, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 743.745471, "vram_write_gbps": 19.271765, "window_ns": 270005343, "scope": "whole device"}
-{"utc_ms": 1796389346177, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 0.001041, "vram_write_gbps": 0.0, "window_ns": 260005123, "scope": "whole device"}
-{"utc_ms": 1796389346431, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 0.000181, "vram_write_gbps": 0.0, "window_ns": 260005155, "scope": "whole device"}
-{"utc_ms": 1796389346683, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 1.25141, "vram_write_gbps": 1.03028, "window_ns": 250004934, "scope": "whole device"}
-{"utc_ms": 1796389346948, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 251.233476, "vram_write_gbps": 170.182316, "window_ns": 270005343, "scope": "whole device"}
-{"utc_ms": 1796389347215, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 419.470325, "vram_write_gbps": 130.304304, "window_ns": 260005123, "scope": "whole device"}
-{"utc_ms": 1796389347480, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 893.619742, "vram_write_gbps": 18.109757, "window_ns": 270005344, "scope": "whole device"}
-{"utc_ms": 1796389347743, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 888.568144, "vram_write_gbps": 18.4355, "window_ns": 260005154, "scope": "whole device"}
-{"utc_ms": 1796389348008, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 877.730462, "vram_write_gbps": 17.937566, "window_ns": 260005156, "scope": "whole device"}
-{"utc_ms": 1796389348274, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 873.50699, "vram_write_gbps": 17.633342, "window_ns": 270005378, "scope": "whole device"}
-{"utc_ms": 1796389348541, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 893.75892, "vram_write_gbps": 18.413687, "window_ns": 270005377, "scope": "whole device"}
-{"utc_ms": 1796389348805, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 895.350089, "vram_write_gbps": 18.793716, "window_ns": 260005156, "scope": "whole device"}
-{"utc_ms": 1796389349070, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 905.067913, "vram_write_gbps": 18.781685, "window_ns": 270005378, "scope": "whole device"}
-{"utc_ms": 1796389349335, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 912.263742, "vram_write_gbps": 18.955367, "window_ns": 260005188, "scope": "whole device"}
-{"utc_ms": 1796389349602, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 918.700887, "vram_write_gbps": 19.220306, "window_ns": 270005346, "scope": "whole device"}
-{"utc_ms": 1796389349867, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 915.755519, "vram_write_gbps": 19.270358, "window_ns": 260005188, "scope": "whole device"}
-{"utc_ms": 1796389350131, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 918.088768, "vram_write_gbps": 18.455447, "window_ns": 270005378, "scope": "whole device"}
-{"utc_ms": 1796389350399, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 920.709681, "vram_write_gbps": 18.960293, "window_ns": 270005377, "scope": "whole device"}
-{"utc_ms": 1796389350666, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 143.225053, "vram_write_gbps": 58.9391, "window_ns": 260005156, "scope": "whole device"}
-{"utc_ms": 1796389350930, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 249.951839, "vram_write_gbps": 164.502876, "window_ns": 270005378, "scope": "whole device"}
-{"utc_ms": 1796389351183, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 342.996299, "vram_write_gbps": 155.536074, "window_ns": 250004966, "scope": "whole device"}
-{"utc_ms": 1796389351448, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 892.995466, "vram_write_gbps": 18.779228, "window_ns": 270005378, "scope": "whole device"}
-{"utc_ms": 1796389351716, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 888.496597, "vram_write_gbps": 18.925296, "window_ns": 260005156, "scope": "whole device"}
-{"utc_ms": 1796389351969, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 882.311129, "vram_write_gbps": 19.175197, "window_ns": 260005188, "scope": "whole device"}
-{"utc_ms": 1796389352236, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 882.791362, "vram_write_gbps": 19.177696, "window_ns": 260005232, "scope": "whole device"}
-{"utc_ms": 1796389352488, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 891.786662, "vram_write_gbps": 18.51842, "window_ns": 250005071, "scope": "whole device"}
-{"utc_ms": 1796389352755, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 408.037414, "vram_write_gbps": 8.70197, "window_ns": 270005457, "scope": "whole device"}
-{"utc_ms": 1796389353007, "status": "ok", "source": "CUPTI PM Sampling", "vram_read_gbps": 0.00068, "vram_write_gbps": 0.0, "window_ns": 250005039, "scope": "whole device"}
+{"elapsed_ms":-93,"vram_read_gbps":1e-06,"vram_write_gbps":0.0}
+{"elapsed_ms":173,"vram_read_gbps":0.0,"vram_write_gbps":0.0}
+{"elapsed_ms":438,"vram_read_gbps":5e-06,"vram_write_gbps":0.0}
+{"elapsed_ms":702,"vram_read_gbps":3e-06,"vram_write_gbps":0.0}
+{"elapsed_ms":966,"vram_read_gbps":0.0,"vram_write_gbps":0.0}
+{"elapsed_ms":1232,"vram_read_gbps":1.7e-05,"vram_write_gbps":0.0}
+{"elapsed_ms":1498,"vram_read_gbps":0.0,"vram_write_gbps":0.0}
+{"elapsed_ms":1764,"vram_read_gbps":1e-06,"vram_write_gbps":0.0}
+{"elapsed_ms":2029,"vram_read_gbps":14.176424,"vram_write_gbps":17.007632}
+{"elapsed_ms":2293,"vram_read_gbps":402.213296,"vram_write_gbps":340.338893}
+{"elapsed_ms":2544,"vram_read_gbps":439.362996,"vram_write_gbps":388.153145}
+{"elapsed_ms":2809,"vram_read_gbps":391.7894,"vram_write_gbps":328.998141}
+{"elapsed_ms":3060,"vram_read_gbps":281.737493,"vram_write_gbps":180.683458}
+{"elapsed_ms":3326,"vram_read_gbps":347.724004,"vram_write_gbps":232.380646}
+{"elapsed_ms":3593,"vram_read_gbps":528.402632,"vram_write_gbps":45.34711}
+{"elapsed_ms":3845,"vram_read_gbps":779.235543,"vram_write_gbps":23.161628}
+{"elapsed_ms":4097,"vram_read_gbps":652.13004,"vram_write_gbps":18.455133}
+{"elapsed_ms":4362,"vram_read_gbps":879.563497,"vram_write_gbps":18.69584}
+{"elapsed_ms":4615,"vram_read_gbps":894.008093,"vram_write_gbps":17.382357}
+{"elapsed_ms":4881,"vram_read_gbps":899.849877,"vram_write_gbps":17.709939}
+{"elapsed_ms":5147,"vram_read_gbps":873.615089,"vram_write_gbps":16.749314}
+{"elapsed_ms":5412,"vram_read_gbps":877.819776,"vram_write_gbps":18.985686}
+{"elapsed_ms":5677,"vram_read_gbps":862.064025,"vram_write_gbps":19.669632}
+{"elapsed_ms":5943,"vram_read_gbps":875.836702,"vram_write_gbps":16.612759}
+{"elapsed_ms":6208,"vram_read_gbps":886.516533,"vram_write_gbps":17.786615}
+{"elapsed_ms":6473,"vram_read_gbps":860.896806,"vram_write_gbps":19.270297}
+{"elapsed_ms":6724,"vram_read_gbps":800.885564,"vram_write_gbps":63.772728}
+{"elapsed_ms":6975,"vram_read_gbps":427.642711,"vram_write_gbps":368.493744}
+{"elapsed_ms":7227,"vram_read_gbps":444.215883,"vram_write_gbps":391.718158}
+{"elapsed_ms":7494,"vram_read_gbps":381.960211,"vram_write_gbps":303.302234}
+{"elapsed_ms":7760,"vram_read_gbps":284.952709,"vram_write_gbps":186.706928}
+{"elapsed_ms":8025,"vram_read_gbps":345.689214,"vram_write_gbps":228.520704}
+{"elapsed_ms":8291,"vram_read_gbps":699.4351,"vram_write_gbps":48.570107}
+{"elapsed_ms":8557,"vram_read_gbps":541.666068,"vram_write_gbps":73.993629}
+{"elapsed_ms":8809,"vram_read_gbps":303.029123,"vram_write_gbps":190.964052}
+{"elapsed_ms":9061,"vram_read_gbps":376.076214,"vram_write_gbps":243.112381}
+{"elapsed_ms":9326,"vram_read_gbps":624.241203,"vram_write_gbps":90.718744}
+{"elapsed_ms":9579,"vram_read_gbps":424.639334,"vram_write_gbps":135.795862}
+{"elapsed_ms":9843,"vram_read_gbps":517.085939,"vram_write_gbps":342.326255}
+{"elapsed_ms":10110,"vram_read_gbps":559.294416,"vram_write_gbps":240.538878}
+{"elapsed_ms":10376,"vram_read_gbps":484.509037,"vram_write_gbps":217.32429}
+{"elapsed_ms":10640,"vram_read_gbps":555.671453,"vram_write_gbps":363.833905}
+{"elapsed_ms":10905,"vram_read_gbps":572.364811,"vram_write_gbps":207.527487}
+{"elapsed_ms":11156,"vram_read_gbps":911.731627,"vram_write_gbps":17.595408}
+{"elapsed_ms":11408,"vram_read_gbps":891.490151,"vram_write_gbps":16.946922}
+{"elapsed_ms":11660,"vram_read_gbps":888.458197,"vram_write_gbps":17.489266}
+{"elapsed_ms":11925,"vram_read_gbps":906.366074,"vram_write_gbps":17.921383}
+{"elapsed_ms":12176,"vram_read_gbps":910.351184,"vram_write_gbps":17.286501}
+{"elapsed_ms":12429,"vram_read_gbps":903.890816,"vram_write_gbps":17.821236}
+{"elapsed_ms":12681,"vram_read_gbps":891.524343,"vram_write_gbps":17.593169}
+{"elapsed_ms":12946,"vram_read_gbps":927.789823,"vram_write_gbps":18.604988}
+{"elapsed_ms":13211,"vram_read_gbps":928.42797,"vram_write_gbps":18.147694}
+{"elapsed_ms":13476,"vram_read_gbps":926.945484,"vram_write_gbps":18.414545}
+{"elapsed_ms":13742,"vram_read_gbps":916.558999,"vram_write_gbps":17.81432}
+{"elapsed_ms":13993,"vram_read_gbps":913.146445,"vram_write_gbps":18.773211}
+{"elapsed_ms":14259,"vram_read_gbps":912.844257,"vram_write_gbps":17.540738}
+{"elapsed_ms":14525,"vram_read_gbps":908.351552,"vram_write_gbps":17.898363}
+{"elapsed_ms":14789,"vram_read_gbps":908.631114,"vram_write_gbps":17.169926}
+{"elapsed_ms":15041,"vram_read_gbps":912.032556,"vram_write_gbps":18.251667}
+{"elapsed_ms":15307,"vram_read_gbps":901.03099,"vram_write_gbps":17.199578}
+{"elapsed_ms":15571,"vram_read_gbps":903.798045,"vram_write_gbps":17.558978}
+{"elapsed_ms":15836,"vram_read_gbps":903.680461,"vram_write_gbps":17.306074}
+{"elapsed_ms":16087,"vram_read_gbps":903.833522,"vram_write_gbps":16.909363}
+{"elapsed_ms":16353,"vram_read_gbps":909.477492,"vram_write_gbps":17.237369}
+{"elapsed_ms":16620,"vram_read_gbps":934.790648,"vram_write_gbps":18.705125}
+{"elapsed_ms":16871,"vram_read_gbps":928.518242,"vram_write_gbps":18.769509}
+{"elapsed_ms":17138,"vram_read_gbps":898.124696,"vram_write_gbps":21.905329}
+{"elapsed_ms":17388,"vram_read_gbps":924.12324,"vram_write_gbps":18.602521}
+{"elapsed_ms":17640,"vram_read_gbps":909.604165,"vram_write_gbps":17.435126}
+{"elapsed_ms":17905,"vram_read_gbps":922.900397,"vram_write_gbps":17.789821}
+{"elapsed_ms":18158,"vram_read_gbps":917.060305,"vram_write_gbps":17.877185}
+{"elapsed_ms":18409,"vram_read_gbps":902.702369,"vram_write_gbps":17.292687}
+{"elapsed_ms":18661,"vram_read_gbps":924.178084,"vram_write_gbps":18.007594}
+{"elapsed_ms":18927,"vram_read_gbps":906.427808,"vram_write_gbps":18.500206}
+{"elapsed_ms":19179,"vram_read_gbps":910.458666,"vram_write_gbps":17.698081}
+{"elapsed_ms":19445,"vram_read_gbps":901.598145,"vram_write_gbps":17.509945}
+{"elapsed_ms":19710,"vram_read_gbps":899.309575,"vram_write_gbps":16.618682}
+{"elapsed_ms":19976,"vram_read_gbps":899.878066,"vram_write_gbps":17.417759}
+{"elapsed_ms":20242,"vram_read_gbps":899.454661,"vram_write_gbps":18.39931}
+{"elapsed_ms":20508,"vram_read_gbps":909.64846,"vram_write_gbps":18.406279}
+{"elapsed_ms":20761,"vram_read_gbps":905.993332,"vram_write_gbps":17.555864}
+{"elapsed_ms":21028,"vram_read_gbps":921.021624,"vram_write_gbps":17.799993}
+{"elapsed_ms":21294,"vram_read_gbps":922.609878,"vram_write_gbps":19.376193}
+{"elapsed_ms":21560,"vram_read_gbps":915.867682,"vram_write_gbps":17.190773}
+{"elapsed_ms":21827,"vram_read_gbps":928.227795,"vram_write_gbps":18.721174}
+{"elapsed_ms":22078,"vram_read_gbps":929.750914,"vram_write_gbps":18.195416}
+{"elapsed_ms":22343,"vram_read_gbps":915.134421,"vram_write_gbps":17.413852}
+{"elapsed_ms":22596,"vram_read_gbps":914.936515,"vram_write_gbps":17.438749}
+{"elapsed_ms":22863,"vram_read_gbps":917.77373,"vram_write_gbps":17.694884}
+{"elapsed_ms":23129,"vram_read_gbps":914.864499,"vram_write_gbps":18.641347}
+{"elapsed_ms":23381,"vram_read_gbps":894.281592,"vram_write_gbps":18.270554}
+{"elapsed_ms":23647,"vram_read_gbps":897.392922,"vram_write_gbps":18.57623}
+{"elapsed_ms":23912,"vram_read_gbps":902.846026,"vram_write_gbps":18.735339}
+{"elapsed_ms":24178,"vram_read_gbps":911.140504,"vram_write_gbps":18.150167}
+{"elapsed_ms":24444,"vram_read_gbps":899.375861,"vram_write_gbps":17.064244}
+{"elapsed_ms":24708,"vram_read_gbps":905.283236,"vram_write_gbps":18.182566}
+{"elapsed_ms":24974,"vram_read_gbps":912.601916,"vram_write_gbps":17.524603}
+{"elapsed_ms":25239,"vram_read_gbps":907.552924,"vram_write_gbps":17.669988}
+{"elapsed_ms":25504,"vram_read_gbps":923.606391,"vram_write_gbps":17.495293}
+{"elapsed_ms":25756,"vram_read_gbps":899.898799,"vram_write_gbps":16.352165}
+{"elapsed_ms":26021,"vram_read_gbps":931.314639,"vram_write_gbps":17.942618}
+{"elapsed_ms":26273,"vram_read_gbps":925.202062,"vram_write_gbps":20.530229}
+{"elapsed_ms":26538,"vram_read_gbps":942.599065,"vram_write_gbps":18.770764}
+{"elapsed_ms":26791,"vram_read_gbps":920.831264,"vram_write_gbps":19.467553}
+{"elapsed_ms":27042,"vram_read_gbps":940.045435,"vram_write_gbps":19.741269}
+{"elapsed_ms":27306,"vram_read_gbps":907.920318,"vram_write_gbps":21.092391}
+{"elapsed_ms":27559,"vram_read_gbps":907.040059,"vram_write_gbps":19.590323}
+{"elapsed_ms":27824,"vram_read_gbps":913.348476,"vram_write_gbps":18.434051}
+{"elapsed_ms":28091,"vram_read_gbps":898.581813,"vram_write_gbps":19.887461}
+{"elapsed_ms":28356,"vram_read_gbps":900.546543,"vram_write_gbps":20.383216}
+{"elapsed_ms":28622,"vram_read_gbps":909.882838,"vram_write_gbps":18.572545}
+{"elapsed_ms":28888,"vram_read_gbps":926.344729,"vram_write_gbps":18.609026}
+{"elapsed_ms":29152,"vram_read_gbps":922.047038,"vram_write_gbps":20.412938}
+{"elapsed_ms":29418,"vram_read_gbps":891.87136,"vram_write_gbps":20.850249}
+{"elapsed_ms":29683,"vram_read_gbps":911.121333,"vram_write_gbps":18.428137}
+{"elapsed_ms":29949,"vram_read_gbps":908.486138,"vram_write_gbps":20.126271}
+{"elapsed_ms":30213,"vram_read_gbps":894.235285,"vram_write_gbps":21.38534}
+{"elapsed_ms":30465,"vram_read_gbps":905.765315,"vram_write_gbps":17.925047}
+{"elapsed_ms":30730,"vram_read_gbps":898.849888,"vram_write_gbps":16.848836}
+{"elapsed_ms":30983,"vram_read_gbps":916.62848,"vram_write_gbps":18.317912}
+{"elapsed_ms":31249,"vram_read_gbps":929.04469,"vram_write_gbps":19.644195}
+{"elapsed_ms":31514,"vram_read_gbps":904.379969,"vram_write_gbps":19.244306}
+{"elapsed_ms":31765,"vram_read_gbps":912.135872,"vram_write_gbps":18.4974}
+{"elapsed_ms":32018,"vram_read_gbps":913.732424,"vram_write_gbps":17.887245}
+{"elapsed_ms":32270,"vram_read_gbps":911.990079,"vram_write_gbps":17.749616}
+{"elapsed_ms":32525,"vram_read_gbps":917.032835,"vram_write_gbps":17.619049}
+{"elapsed_ms":32777,"vram_read_gbps":921.317877,"vram_write_gbps":17.531749}
+{"elapsed_ms":33040,"vram_read_gbps":922.998593,"vram_write_gbps":18.378818}
+{"elapsed_ms":33292,"vram_read_gbps":918.048016,"vram_write_gbps":16.694635}
+{"elapsed_ms":33558,"vram_read_gbps":928.824197,"vram_write_gbps":18.217066}
+{"elapsed_ms":33811,"vram_read_gbps":922.024798,"vram_write_gbps":17.87442}
+{"elapsed_ms":34063,"vram_read_gbps":911.455299,"vram_write_gbps":17.291629}
+{"elapsed_ms":34316,"vram_read_gbps":891.07915,"vram_write_gbps":17.989986}
+{"elapsed_ms":34582,"vram_read_gbps":756.834782,"vram_write_gbps":14.835406}
+{"elapsed_ms":34845,"vram_read_gbps":843.446013,"vram_write_gbps":15.969653}
+{"elapsed_ms":35109,"vram_read_gbps":804.953772,"vram_write_gbps":17.107968}
+{"elapsed_ms":35373,"vram_read_gbps":915.778674,"vram_write_gbps":17.927397}
+{"elapsed_ms":35639,"vram_read_gbps":909.792779,"vram_write_gbps":19.973077}
+{"elapsed_ms":35891,"vram_read_gbps":911.08059,"vram_write_gbps":17.903016}
+{"elapsed_ms":36157,"vram_read_gbps":914.096356,"vram_write_gbps":18.558831}
+{"elapsed_ms":36411,"vram_read_gbps":921.507021,"vram_write_gbps":18.204739}
+{"elapsed_ms":36678,"vram_read_gbps":914.976289,"vram_write_gbps":17.916221}
+{"elapsed_ms":36946,"vram_read_gbps":911.98429,"vram_write_gbps":17.296478}
+{"elapsed_ms":37212,"vram_read_gbps":906.25261,"vram_write_gbps":18.839036}
+{"elapsed_ms":37476,"vram_read_gbps":905.57781,"vram_write_gbps":18.729704}
+{"elapsed_ms":37729,"vram_read_gbps":904.815494,"vram_write_gbps":17.130515}
+{"elapsed_ms":37996,"vram_read_gbps":896.57498,"vram_write_gbps":17.353827}
+{"elapsed_ms":38250,"vram_read_gbps":906.631134,"vram_write_gbps":18.150754}
+{"elapsed_ms":38514,"vram_read_gbps":904.890768,"vram_write_gbps":17.79632}
+{"elapsed_ms":38781,"vram_read_gbps":920.156466,"vram_write_gbps":18.744057}
+{"elapsed_ms":39046,"vram_read_gbps":905.083704,"vram_write_gbps":17.431504}
+{"elapsed_ms":39297,"vram_read_gbps":894.618854,"vram_write_gbps":17.92812}
+{"elapsed_ms":39565,"vram_read_gbps":879.20233,"vram_write_gbps":16.819032}
+{"elapsed_ms":39831,"vram_read_gbps":893.514187,"vram_write_gbps":17.315612}
+{"elapsed_ms":40097,"vram_read_gbps":911.568685,"vram_write_gbps":18.26138}
+{"elapsed_ms":40349,"vram_read_gbps":902.215448,"vram_write_gbps":17.253404}
+{"elapsed_ms":40600,"vram_read_gbps":901.784211,"vram_write_gbps":19.749135}
+{"elapsed_ms":40865,"vram_read_gbps":922.317368,"vram_write_gbps":17.808665}
+{"elapsed_ms":41129,"vram_read_gbps":908.429319,"vram_write_gbps":17.231576}
+{"elapsed_ms":41394,"vram_read_gbps":891.270921,"vram_write_gbps":17.53772}
+{"elapsed_ms":41647,"vram_read_gbps":905.595003,"vram_write_gbps":18.413579}
+{"elapsed_ms":41899,"vram_read_gbps":899.302861,"vram_write_gbps":16.986278}
+{"elapsed_ms":42161,"vram_read_gbps":932.561204,"vram_write_gbps":20.290038}
+{"elapsed_ms":42427,"vram_read_gbps":932.01173,"vram_write_gbps":20.329275}
+{"elapsed_ms":42692,"vram_read_gbps":930.644845,"vram_write_gbps":18.753076}
+{"elapsed_ms":42944,"vram_read_gbps":918.197215,"vram_write_gbps":19.111434}
+{"elapsed_ms":43196,"vram_read_gbps":917.57084,"vram_write_gbps":18.696028}
+{"elapsed_ms":43461,"vram_read_gbps":919.505939,"vram_write_gbps":18.624935}
+{"elapsed_ms":43713,"vram_read_gbps":915.898123,"vram_write_gbps":18.67628}
+{"elapsed_ms":43978,"vram_read_gbps":913.874917,"vram_write_gbps":17.609592}
+{"elapsed_ms":44243,"vram_read_gbps":911.949449,"vram_write_gbps":18.288958}
+{"elapsed_ms":44508,"vram_read_gbps":936.176045,"vram_write_gbps":19.559717}
+{"elapsed_ms":44773,"vram_read_gbps":912.335986,"vram_write_gbps":20.257771}
+{"elapsed_ms":45040,"vram_read_gbps":935.568785,"vram_write_gbps":18.797946}
+{"elapsed_ms":45303,"vram_read_gbps":899.637754,"vram_write_gbps":18.478446}
+{"elapsed_ms":45568,"vram_read_gbps":916.435584,"vram_write_gbps":19.249978}
+{"elapsed_ms":45833,"vram_read_gbps":932.057234,"vram_write_gbps":18.551372}
+{"elapsed_ms":46099,"vram_read_gbps":924.11552,"vram_write_gbps":20.908063}
+{"elapsed_ms":46365,"vram_read_gbps":956.773676,"vram_write_gbps":21.087029}
+{"elapsed_ms":46616,"vram_read_gbps":916.400556,"vram_write_gbps":20.121106}
+{"elapsed_ms":46868,"vram_read_gbps":906.549382,"vram_write_gbps":19.733573}
+{"elapsed_ms":47131,"vram_read_gbps":922.622187,"vram_write_gbps":19.216736}
+{"elapsed_ms":47398,"vram_read_gbps":933.332324,"vram_write_gbps":20.520072}
+{"elapsed_ms":47662,"vram_read_gbps":935.013309,"vram_write_gbps":19.736869}
+{"elapsed_ms":47916,"vram_read_gbps":927.269419,"vram_write_gbps":19.143557}
+{"elapsed_ms":48182,"vram_read_gbps":940.219196,"vram_write_gbps":19.487144}
+{"elapsed_ms":48447,"vram_read_gbps":911.336941,"vram_write_gbps":21.765743}
+{"elapsed_ms":48712,"vram_read_gbps":956.801326,"vram_write_gbps":21.405728}
+{"elapsed_ms":48967,"vram_read_gbps":927.190205,"vram_write_gbps":17.954802}
+{"elapsed_ms":49233,"vram_read_gbps":925.810385,"vram_write_gbps":18.79478}
+{"elapsed_ms":49484,"vram_read_gbps":918.822942,"vram_write_gbps":22.098218}
+{"elapsed_ms":49751,"vram_read_gbps":925.57166,"vram_write_gbps":17.861414}
+{"elapsed_ms":50017,"vram_read_gbps":918.046659,"vram_write_gbps":19.114131}
+{"elapsed_ms":50284,"vram_read_gbps":935.965972,"vram_write_gbps":18.496386}
+{"elapsed_ms":50550,"vram_read_gbps":941.941936,"vram_write_gbps":21.231295}
+{"elapsed_ms":50815,"vram_read_gbps":940.654709,"vram_write_gbps":19.941847}
+{"elapsed_ms":51081,"vram_read_gbps":913.100732,"vram_write_gbps":19.609973}
+{"elapsed_ms":51345,"vram_read_gbps":930.940836,"vram_write_gbps":19.010588}
+{"elapsed_ms":51610,"vram_read_gbps":918.210024,"vram_write_gbps":19.756631}
+{"elapsed_ms":51863,"vram_read_gbps":911.510019,"vram_write_gbps":18.383078}
+{"elapsed_ms":52130,"vram_read_gbps":936.960371,"vram_write_gbps":19.259295}
+{"elapsed_ms":52394,"vram_read_gbps":925.251342,"vram_write_gbps":20.134716}
+{"elapsed_ms":52661,"vram_read_gbps":900.519212,"vram_write_gbps":19.278388}
+{"elapsed_ms":52926,"vram_read_gbps":906.003844,"vram_write_gbps":19.173245}
+{"elapsed_ms":53178,"vram_read_gbps":905.937266,"vram_write_gbps":17.363338}
+{"elapsed_ms":53445,"vram_read_gbps":902.712533,"vram_write_gbps":17.864453}
+{"elapsed_ms":53709,"vram_read_gbps":887.118835,"vram_write_gbps":19.00192}
+{"elapsed_ms":53971,"vram_read_gbps":911.517463,"vram_write_gbps":19.005971}
+{"elapsed_ms":54224,"vram_read_gbps":884.370648,"vram_write_gbps":21.042556}
+{"elapsed_ms":54488,"vram_read_gbps":891.126502,"vram_write_gbps":20.923225}
+{"elapsed_ms":54741,"vram_read_gbps":911.605867,"vram_write_gbps":19.070743}
+{"elapsed_ms":55007,"vram_read_gbps":921.419456,"vram_write_gbps":17.774969}
+{"elapsed_ms":55274,"vram_read_gbps":908.637654,"vram_write_gbps":18.850213}
+{"elapsed_ms":55541,"vram_read_gbps":900.425153,"vram_write_gbps":19.479735}
+{"elapsed_ms":55792,"vram_read_gbps":911.532681,"vram_write_gbps":19.29597}
+{"elapsed_ms":56046,"vram_read_gbps":900.296232,"vram_write_gbps":19.371812}
+{"elapsed_ms":56298,"vram_read_gbps":892.969489,"vram_write_gbps":20.187113}
+{"elapsed_ms":56563,"vram_read_gbps":919.092272,"vram_write_gbps":20.84004}
+{"elapsed_ms":56815,"vram_read_gbps":899.969195,"vram_write_gbps":19.247031}
+{"elapsed_ms":57079,"vram_read_gbps":903.595423,"vram_write_gbps":19.891297}
+{"elapsed_ms":57345,"vram_read_gbps":929.871424,"vram_write_gbps":22.003277}
+{"elapsed_ms":57611,"vram_read_gbps":918.725539,"vram_write_gbps":20.816397}
+{"elapsed_ms":57876,"vram_read_gbps":925.480904,"vram_write_gbps":18.635102}
+{"elapsed_ms":58138,"vram_read_gbps":931.630321,"vram_write_gbps":20.674746}
+{"elapsed_ms":58405,"vram_read_gbps":932.385965,"vram_write_gbps":19.964729}
+{"elapsed_ms":58671,"vram_read_gbps":924.1742,"vram_write_gbps":20.622701}
+{"elapsed_ms":58937,"vram_read_gbps":926.496871,"vram_write_gbps":22.328957}
+{"elapsed_ms":59204,"vram_read_gbps":929.974144,"vram_write_gbps":18.459753}
+{"elapsed_ms":59468,"vram_read_gbps":932.80262,"vram_write_gbps":21.084929}
+{"elapsed_ms":59733,"vram_read_gbps":884.062781,"vram_write_gbps":23.695805}
+{"elapsed_ms":59999,"vram_read_gbps":929.021136,"vram_write_gbps":19.129465}
+{"elapsed_ms":60263,"vram_read_gbps":926.789788,"vram_write_gbps":21.54604}
+{"elapsed_ms":60527,"vram_read_gbps":915.696833,"vram_write_gbps":20.204938}
+{"elapsed_ms":60793,"vram_read_gbps":932.810989,"vram_write_gbps":18.95068}
+{"elapsed_ms":61045,"vram_read_gbps":902.065525,"vram_write_gbps":21.692186}
+{"elapsed_ms":61309,"vram_read_gbps":926.364722,"vram_write_gbps":19.402128}
+{"elapsed_ms":61560,"vram_read_gbps":932.990542,"vram_write_gbps":18.048678}
+{"elapsed_ms":61812,"vram_read_gbps":917.147829,"vram_write_gbps":17.923366}
+{"elapsed_ms":62077,"vram_read_gbps":928.411325,"vram_write_gbps":18.332633}
+{"elapsed_ms":62343,"vram_read_gbps":922.555696,"vram_write_gbps":18.21851}
+{"elapsed_ms":62608,"vram_read_gbps":922.081362,"vram_write_gbps":19.283206}
+{"elapsed_ms":62871,"vram_read_gbps":921.677904,"vram_write_gbps":18.492937}
+{"elapsed_ms":63125,"vram_read_gbps":897.431031,"vram_write_gbps":20.164507}
+{"elapsed_ms":63389,"vram_read_gbps":918.189961,"vram_write_gbps":19.093569}
+{"elapsed_ms":63657,"vram_read_gbps":914.16718,"vram_write_gbps":18.806423}
+{"elapsed_ms":63922,"vram_read_gbps":900.76357,"vram_write_gbps":18.005428}
+{"elapsed_ms":64188,"vram_read_gbps":905.301362,"vram_write_gbps":18.794774}
+{"elapsed_ms":64451,"vram_read_gbps":897.886433,"vram_write_gbps":17.639625}
+{"elapsed_ms":64717,"vram_read_gbps":915.908883,"vram_write_gbps":18.860124}
+{"elapsed_ms":64982,"vram_read_gbps":908.529314,"vram_write_gbps":19.883829}
+{"elapsed_ms":65247,"vram_read_gbps":927.076801,"vram_write_gbps":20.219193}
+{"elapsed_ms":65513,"vram_read_gbps":942.613636,"vram_write_gbps":22.008985}
+{"elapsed_ms":65779,"vram_read_gbps":919.081282,"vram_write_gbps":22.641968}
+{"elapsed_ms":66046,"vram_read_gbps":917.068574,"vram_write_gbps":22.43152}
+{"elapsed_ms":66313,"vram_read_gbps":920.907909,"vram_write_gbps":21.962203}
+{"elapsed_ms":66577,"vram_read_gbps":904.10881,"vram_write_gbps":20.930962}
+{"elapsed_ms":66842,"vram_read_gbps":893.138979,"vram_write_gbps":17.783867}
+{"elapsed_ms":67107,"vram_read_gbps":914.985589,"vram_write_gbps":19.488894}
+{"elapsed_ms":67359,"vram_read_gbps":914.688004,"vram_write_gbps":19.742177}
+{"elapsed_ms":67622,"vram_read_gbps":897.338968,"vram_write_gbps":18.52805}
+{"elapsed_ms":67886,"vram_read_gbps":921.811313,"vram_write_gbps":19.341925}
+{"elapsed_ms":68137,"vram_read_gbps":910.056457,"vram_write_gbps":18.278649}
+{"elapsed_ms":68389,"vram_read_gbps":901.639637,"vram_write_gbps":18.624758}
+{"elapsed_ms":68653,"vram_read_gbps":921.346894,"vram_write_gbps":19.309162}
+{"elapsed_ms":68907,"vram_read_gbps":929.051295,"vram_write_gbps":18.607957}
+{"elapsed_ms":69172,"vram_read_gbps":934.110086,"vram_write_gbps":20.593673}
+{"elapsed_ms":69435,"vram_read_gbps":938.593175,"vram_write_gbps":18.966166}
+{"elapsed_ms":69700,"vram_read_gbps":929.7101,"vram_write_gbps":19.314278}
+{"elapsed_ms":69953,"vram_read_gbps":925.728293,"vram_write_gbps":18.797636}
+{"elapsed_ms":70219,"vram_read_gbps":934.637026,"vram_write_gbps":18.94521}
+{"elapsed_ms":70485,"vram_read_gbps":911.918579,"vram_write_gbps":19.037503}
+{"elapsed_ms":70749,"vram_read_gbps":909.710876,"vram_write_gbps":19.28061}
+{"elapsed_ms":71015,"vram_read_gbps":903.467487,"vram_write_gbps":19.102664}
+{"elapsed_ms":71270,"vram_read_gbps":900.341784,"vram_write_gbps":17.952501}
+{"elapsed_ms":71536,"vram_read_gbps":897.904909,"vram_write_gbps":19.452424}
+{"elapsed_ms":71788,"vram_read_gbps":884.58359,"vram_write_gbps":18.085914}
+{"elapsed_ms":72053,"vram_read_gbps":896.744557,"vram_write_gbps":19.548385}
+{"elapsed_ms":72320,"vram_read_gbps":905.252389,"vram_write_gbps":17.429767}
+{"elapsed_ms":72587,"vram_read_gbps":925.531606,"vram_write_gbps":19.15344}
+{"elapsed_ms":72849,"vram_read_gbps":935.344164,"vram_write_gbps":18.494527}
+{"elapsed_ms":73116,"vram_read_gbps":923.510223,"vram_write_gbps":18.794167}
+{"elapsed_ms":73383,"vram_read_gbps":921.795485,"vram_write_gbps":18.721903}
+{"elapsed_ms":73647,"vram_read_gbps":912.383767,"vram_write_gbps":17.79338}
+{"elapsed_ms":73902,"vram_read_gbps":923.598527,"vram_write_gbps":18.811586}
+{"elapsed_ms":74168,"vram_read_gbps":914.818703,"vram_write_gbps":18.804953}
+{"elapsed_ms":74435,"vram_read_gbps":891.725938,"vram_write_gbps":21.934793}
+{"elapsed_ms":74700,"vram_read_gbps":881.578099,"vram_write_gbps":21.094646}
+{"elapsed_ms":74953,"vram_read_gbps":879.876339,"vram_write_gbps":17.975668}
+{"elapsed_ms":75219,"vram_read_gbps":859.437479,"vram_write_gbps":21.085699}
+{"elapsed_ms":75487,"vram_read_gbps":888.923688,"vram_write_gbps":18.87461}
+{"elapsed_ms":75752,"vram_read_gbps":863.94757,"vram_write_gbps":22.638065}
+{"elapsed_ms":76019,"vram_read_gbps":853.639825,"vram_write_gbps":23.292753}
+{"elapsed_ms":76284,"vram_read_gbps":913.920428,"vram_write_gbps":21.407411}
+{"elapsed_ms":76549,"vram_read_gbps":908.076451,"vram_write_gbps":19.357706}
+{"elapsed_ms":76815,"vram_read_gbps":894.739576,"vram_write_gbps":17.892635}
+{"elapsed_ms":77082,"vram_read_gbps":887.829984,"vram_write_gbps":17.393796}
+{"elapsed_ms":77349,"vram_read_gbps":901.916203,"vram_write_gbps":17.770417}
+{"elapsed_ms":77612,"vram_read_gbps":881.518566,"vram_write_gbps":20.711454}
+{"elapsed_ms":77878,"vram_read_gbps":857.234517,"vram_write_gbps":22.554209}
+{"elapsed_ms":78131,"vram_read_gbps":839.738911,"vram_write_gbps":21.400635}
+{"elapsed_ms":78394,"vram_read_gbps":866.419913,"vram_write_gbps":17.283037}
+{"elapsed_ms":78646,"vram_read_gbps":869.506323,"vram_write_gbps":18.515822}
+{"elapsed_ms":78899,"vram_read_gbps":856.346373,"vram_write_gbps":19.920494}
+{"elapsed_ms":79165,"vram_read_gbps":849.494913,"vram_write_gbps":21.035045}
+{"elapsed_ms":79432,"vram_read_gbps":863.789792,"vram_write_gbps":18.837314}
+{"elapsed_ms":79684,"vram_read_gbps":867.34847,"vram_write_gbps":20.979485}
+{"elapsed_ms":79949,"vram_read_gbps":872.173577,"vram_write_gbps":19.663981}
+{"elapsed_ms":80201,"vram_read_gbps":837.442469,"vram_write_gbps":21.806215}
+{"elapsed_ms":80467,"vram_read_gbps":900.460268,"vram_write_gbps":18.421306}
+{"elapsed_ms":80731,"vram_read_gbps":857.905234,"vram_write_gbps":18.542571}
+{"elapsed_ms":80995,"vram_read_gbps":878.063221,"vram_write_gbps":20.811875}
+{"elapsed_ms":81260,"vram_read_gbps":878.687801,"vram_write_gbps":17.837131}
+{"elapsed_ms":81513,"vram_read_gbps":875.559269,"vram_write_gbps":17.711871}
+{"elapsed_ms":81780,"vram_read_gbps":867.416261,"vram_write_gbps":19.401685}
+{"elapsed_ms":82032,"vram_read_gbps":872.256055,"vram_write_gbps":18.399105}
+{"elapsed_ms":82297,"vram_read_gbps":877.143367,"vram_write_gbps":19.101727}
+{"elapsed_ms":82549,"vram_read_gbps":875.787482,"vram_write_gbps":21.380769}
+{"elapsed_ms":82800,"vram_read_gbps":887.327435,"vram_write_gbps":17.801222}
+{"elapsed_ms":83053,"vram_read_gbps":889.456796,"vram_write_gbps":18.250348}
+{"elapsed_ms":83314,"vram_read_gbps":912.418113,"vram_write_gbps":19.194475}
+{"elapsed_ms":83577,"vram_read_gbps":901.809718,"vram_write_gbps":17.667325}
+{"elapsed_ms":83842,"vram_read_gbps":896.279019,"vram_write_gbps":18.868873}
+{"elapsed_ms":84109,"vram_read_gbps":879.247933,"vram_write_gbps":19.642217}
+{"elapsed_ms":84375,"vram_read_gbps":871.653444,"vram_write_gbps":17.486894}
+{"elapsed_ms":84641,"vram_read_gbps":864.985276,"vram_write_gbps":17.225098}
+{"elapsed_ms":84905,"vram_read_gbps":869.475319,"vram_write_gbps":17.608802}
+{"elapsed_ms":85157,"vram_read_gbps":871.281417,"vram_write_gbps":18.109323}
+{"elapsed_ms":85421,"vram_read_gbps":876.849663,"vram_write_gbps":18.412057}
+{"elapsed_ms":85687,"vram_read_gbps":891.110828,"vram_write_gbps":18.413801}
+{"elapsed_ms":85954,"vram_read_gbps":880.381785,"vram_write_gbps":17.363349}
+{"elapsed_ms":86219,"vram_read_gbps":876.176029,"vram_write_gbps":18.833554}
+{"elapsed_ms":86482,"vram_read_gbps":892.636453,"vram_write_gbps":19.548424}
+{"elapsed_ms":86751,"vram_read_gbps":864.595302,"vram_write_gbps":18.830732}
+{"elapsed_ms":87017,"vram_read_gbps":883.173428,"vram_write_gbps":18.22349}
+{"elapsed_ms":87285,"vram_read_gbps":895.799521,"vram_write_gbps":19.081208}
+{"elapsed_ms":87548,"vram_read_gbps":887.237804,"vram_write_gbps":18.444381}
+{"elapsed_ms":87802,"vram_read_gbps":880.268727,"vram_write_gbps":18.848761}
+{"elapsed_ms":88067,"vram_read_gbps":860.710956,"vram_write_gbps":19.600457}
+{"elapsed_ms":88331,"vram_read_gbps":888.106467,"vram_write_gbps":21.065291}
+{"elapsed_ms":88596,"vram_read_gbps":879.786799,"vram_write_gbps":18.998638}
+{"elapsed_ms":88848,"vram_read_gbps":803.786231,"vram_write_gbps":21.871641}
+{"elapsed_ms":89112,"vram_read_gbps":858.229454,"vram_write_gbps":22.151461}
+{"elapsed_ms":89376,"vram_read_gbps":874.99117,"vram_write_gbps":18.386158}
+{"elapsed_ms":89640,"vram_read_gbps":871.52963,"vram_write_gbps":19.398577}
+{"elapsed_ms":89895,"vram_read_gbps":888.49834,"vram_write_gbps":19.505049}
+{"elapsed_ms":90160,"vram_read_gbps":903.961093,"vram_write_gbps":19.154994}
+{"elapsed_ms":90426,"vram_read_gbps":884.417728,"vram_write_gbps":21.260613}
+{"elapsed_ms":90692,"vram_read_gbps":863.994554,"vram_write_gbps":23.574696}
+{"elapsed_ms":90955,"vram_read_gbps":890.735459,"vram_write_gbps":20.764323}
+{"elapsed_ms":91222,"vram_read_gbps":866.047998,"vram_write_gbps":20.939129}
+{"elapsed_ms":91485,"vram_read_gbps":873.438729,"vram_write_gbps":18.348718}
+{"elapsed_ms":91751,"vram_read_gbps":619.494191,"vram_write_gbps":15.872356}
+{"elapsed_ms":92017,"vram_read_gbps":762.864645,"vram_write_gbps":17.338442}
+{"elapsed_ms":92282,"vram_read_gbps":793.020457,"vram_write_gbps":16.779019}
+{"elapsed_ms":92546,"vram_read_gbps":874.70526,"vram_write_gbps":19.577103}
+{"elapsed_ms":92810,"vram_read_gbps":855.155519,"vram_write_gbps":18.456977}
+{"elapsed_ms":93072,"vram_read_gbps":867.173644,"vram_write_gbps":18.384178}
+{"elapsed_ms":93324,"vram_read_gbps":870.728072,"vram_write_gbps":18.486745}
+{"elapsed_ms":93589,"vram_read_gbps":874.812083,"vram_write_gbps":17.932601}
+{"elapsed_ms":93855,"vram_read_gbps":875.105793,"vram_write_gbps":17.912557}
+{"elapsed_ms":94121,"vram_read_gbps":874.328171,"vram_write_gbps":18.808278}
+{"elapsed_ms":94382,"vram_read_gbps":899.35321,"vram_write_gbps":19.724622}
+{"elapsed_ms":94649,"vram_read_gbps":896.903698,"vram_write_gbps":18.578933}
+{"elapsed_ms":94916,"vram_read_gbps":894.833639,"vram_write_gbps":18.407462}
+{"elapsed_ms":95168,"vram_read_gbps":888.091617,"vram_write_gbps":18.593475}
+{"elapsed_ms":95431,"vram_read_gbps":894.136088,"vram_write_gbps":18.648894}
+{"elapsed_ms":95696,"vram_read_gbps":880.043178,"vram_write_gbps":17.979591}
+{"elapsed_ms":95961,"vram_read_gbps":866.97801,"vram_write_gbps":18.055763}
+{"elapsed_ms":96225,"vram_read_gbps":868.474385,"vram_write_gbps":17.63441}
+{"elapsed_ms":96491,"vram_read_gbps":880.735785,"vram_write_gbps":17.932364}
+{"elapsed_ms":96743,"vram_read_gbps":864.471424,"vram_write_gbps":18.065468}
+{"elapsed_ms":96994,"vram_read_gbps":874.762495,"vram_write_gbps":19.951519}
+{"elapsed_ms":97261,"vram_read_gbps":895.011776,"vram_write_gbps":19.379722}
+{"elapsed_ms":97526,"vram_read_gbps":883.250226,"vram_write_gbps":19.109933}
+{"elapsed_ms":97793,"vram_read_gbps":888.305572,"vram_write_gbps":19.293269}
+{"elapsed_ms":98058,"vram_read_gbps":883.28002,"vram_write_gbps":18.393377}
+{"elapsed_ms":98325,"vram_read_gbps":877.864326,"vram_write_gbps":21.051123}
+{"elapsed_ms":98592,"vram_read_gbps":877.005226,"vram_write_gbps":17.983215}
+{"elapsed_ms":98857,"vram_read_gbps":891.586168,"vram_write_gbps":18.548417}
+{"elapsed_ms":99108,"vram_read_gbps":879.247063,"vram_write_gbps":20.439405}
+{"elapsed_ms":99374,"vram_read_gbps":888.203686,"vram_write_gbps":18.904958}
+{"elapsed_ms":99640,"vram_read_gbps":888.944765,"vram_write_gbps":18.26612}
+{"elapsed_ms":99902,"vram_read_gbps":885.844076,"vram_write_gbps":18.368836}
+{"elapsed_ms":100169,"vram_read_gbps":885.028464,"vram_write_gbps":19.014472}
+{"elapsed_ms":100421,"vram_read_gbps":885.068469,"vram_write_gbps":19.812161}
+{"elapsed_ms":100685,"vram_read_gbps":890.853009,"vram_write_gbps":19.580058}
+{"elapsed_ms":100949,"vram_read_gbps":869.384307,"vram_write_gbps":18.655158}
+{"elapsed_ms":101215,"vram_read_gbps":880.301797,"vram_write_gbps":18.935704}
+{"elapsed_ms":101480,"vram_read_gbps":872.456734,"vram_write_gbps":18.483554}
+{"elapsed_ms":101748,"vram_read_gbps":873.65717,"vram_write_gbps":17.650497}
+{"elapsed_ms":102014,"vram_read_gbps":868.349854,"vram_write_gbps":18.223551}
+{"elapsed_ms":102266,"vram_read_gbps":885.56418,"vram_write_gbps":18.286924}
+{"elapsed_ms":102530,"vram_read_gbps":871.033734,"vram_write_gbps":19.780035}
+{"elapsed_ms":102795,"vram_read_gbps":897.205878,"vram_write_gbps":18.645924}
+{"elapsed_ms":103061,"vram_read_gbps":874.784389,"vram_write_gbps":19.419261}
+{"elapsed_ms":103313,"vram_read_gbps":896.604244,"vram_write_gbps":18.680516}
+{"elapsed_ms":103577,"vram_read_gbps":868.733663,"vram_write_gbps":21.404048}
+{"elapsed_ms":103843,"vram_read_gbps":903.213913,"vram_write_gbps":19.997437}
+{"elapsed_ms":104095,"vram_read_gbps":870.557747,"vram_write_gbps":18.253429}
+{"elapsed_ms":104346,"vram_read_gbps":865.3321,"vram_write_gbps":18.656902}
+{"elapsed_ms":104612,"vram_read_gbps":863.545986,"vram_write_gbps":17.988538}
+{"elapsed_ms":104879,"vram_read_gbps":876.399053,"vram_write_gbps":18.051638}
+{"elapsed_ms":105142,"vram_read_gbps":864.49695,"vram_write_gbps":17.887576}
+{"elapsed_ms":105406,"vram_read_gbps":869.890314,"vram_write_gbps":18.68489}
+{"elapsed_ms":105672,"vram_read_gbps":863.678467,"vram_write_gbps":19.302483}
+{"elapsed_ms":105938,"vram_read_gbps":875.264941,"vram_write_gbps":20.010513}
+{"elapsed_ms":106201,"vram_read_gbps":861.031077,"vram_write_gbps":19.369754}
+{"elapsed_ms":106467,"vram_read_gbps":863.683435,"vram_write_gbps":18.264954}
+{"elapsed_ms":106732,"vram_read_gbps":868.137961,"vram_write_gbps":18.246253}
+{"elapsed_ms":106998,"vram_read_gbps":882.828571,"vram_write_gbps":17.958813}
+{"elapsed_ms":107263,"vram_read_gbps":886.589944,"vram_write_gbps":17.833195}
+{"elapsed_ms":107527,"vram_read_gbps":882.99681,"vram_write_gbps":18.387887}
+{"elapsed_ms":107795,"vram_read_gbps":904.671481,"vram_write_gbps":18.764134}
+{"elapsed_ms":108060,"vram_read_gbps":903.518089,"vram_write_gbps":21.145888}
+{"elapsed_ms":108312,"vram_read_gbps":886.096556,"vram_write_gbps":22.279711}
+{"elapsed_ms":108576,"vram_read_gbps":866.691253,"vram_write_gbps":17.712299}
+{"elapsed_ms":108842,"vram_read_gbps":881.636216,"vram_write_gbps":18.056229}
+{"elapsed_ms":109108,"vram_read_gbps":882.290007,"vram_write_gbps":18.666256}
+{"elapsed_ms":109374,"vram_read_gbps":881.092864,"vram_write_gbps":18.190639}
+{"elapsed_ms":109627,"vram_read_gbps":865.027533,"vram_write_gbps":17.841772}
+{"elapsed_ms":109891,"vram_read_gbps":871.420457,"vram_write_gbps":18.644886}
+{"elapsed_ms":110159,"vram_read_gbps":864.48841,"vram_write_gbps":18.619212}
+{"elapsed_ms":110421,"vram_read_gbps":861.499981,"vram_write_gbps":18.237834}
+{"elapsed_ms":110689,"vram_read_gbps":871.462159,"vram_write_gbps":18.159965}
+{"elapsed_ms":110951,"vram_read_gbps":864.86924,"vram_write_gbps":17.688026}
+{"elapsed_ms":111217,"vram_read_gbps":865.568465,"vram_write_gbps":17.809226}
+{"elapsed_ms":111483,"vram_read_gbps":880.503261,"vram_write_gbps":18.420347}
+{"elapsed_ms":111745,"vram_read_gbps":894.437005,"vram_write_gbps":18.445828}
+{"elapsed_ms":112008,"vram_read_gbps":893.522875,"vram_write_gbps":18.60483}
+{"elapsed_ms":112262,"vram_read_gbps":891.903504,"vram_write_gbps":18.619512}
+{"elapsed_ms":112529,"vram_read_gbps":898.918178,"vram_write_gbps":18.337405}
+{"elapsed_ms":112793,"vram_read_gbps":892.361442,"vram_write_gbps":19.522982}
+{"elapsed_ms":113056,"vram_read_gbps":913.47257,"vram_write_gbps":18.932481}
+{"elapsed_ms":113324,"vram_read_gbps":881.224026,"vram_write_gbps":18.684908}
+{"elapsed_ms":113590,"vram_read_gbps":876.121308,"vram_write_gbps":18.46123}
+{"elapsed_ms":113858,"vram_read_gbps":864.422848,"vram_write_gbps":19.773926}
+{"elapsed_ms":114123,"vram_read_gbps":851.753953,"vram_write_gbps":19.952413}
+{"elapsed_ms":114391,"vram_read_gbps":863.939208,"vram_write_gbps":18.629795}
+{"elapsed_ms":114658,"vram_read_gbps":878.00064,"vram_write_gbps":18.720496}
+{"elapsed_ms":114920,"vram_read_gbps":884.588906,"vram_write_gbps":18.48487}
+{"elapsed_ms":115185,"vram_read_gbps":876.107686,"vram_write_gbps":19.057927}
+{"elapsed_ms":115452,"vram_read_gbps":883.336593,"vram_write_gbps":19.142103}
+{"elapsed_ms":115719,"vram_read_gbps":872.857934,"vram_write_gbps":18.222105}
+{"elapsed_ms":115984,"vram_read_gbps":874.617104,"vram_write_gbps":18.279586}
+{"elapsed_ms":116247,"vram_read_gbps":872.415696,"vram_write_gbps":18.127732}
+{"elapsed_ms":116500,"vram_read_gbps":879.241506,"vram_write_gbps":18.33002}
+{"elapsed_ms":116766,"vram_read_gbps":885.136079,"vram_write_gbps":18.178642}
+{"elapsed_ms":117032,"vram_read_gbps":889.115884,"vram_write_gbps":18.097989}
+{"elapsed_ms":117296,"vram_read_gbps":903.50727,"vram_write_gbps":18.567065}
+{"elapsed_ms":117561,"vram_read_gbps":898.604795,"vram_write_gbps":19.454933}
+{"elapsed_ms":117828,"vram_read_gbps":912.959252,"vram_write_gbps":19.420962}
+{"elapsed_ms":118094,"vram_read_gbps":859.617171,"vram_write_gbps":19.177543}
+{"elapsed_ms":118356,"vram_read_gbps":880.705911,"vram_write_gbps":18.106346}
+{"elapsed_ms":118623,"vram_read_gbps":860.242189,"vram_write_gbps":17.922512}
+{"elapsed_ms":118888,"vram_read_gbps":864.142707,"vram_write_gbps":17.557348}
+{"elapsed_ms":119152,"vram_read_gbps":871.693367,"vram_write_gbps":18.518074}
+{"elapsed_ms":119417,"vram_read_gbps":863.065467,"vram_write_gbps":17.674496}
+{"elapsed_ms":119684,"vram_read_gbps":881.960832,"vram_write_gbps":19.195359}
+{"elapsed_ms":119950,"vram_read_gbps":867.196736,"vram_write_gbps":18.272639}
+{"elapsed_ms":120204,"vram_read_gbps":862.019621,"vram_write_gbps":18.66603}
+{"elapsed_ms":120470,"vram_read_gbps":896.866145,"vram_write_gbps":19.229942}
+{"elapsed_ms":120734,"vram_read_gbps":272.862462,"vram_write_gbps":116.667342}
+{"elapsed_ms":121000,"vram_read_gbps":358.900519,"vram_write_gbps":304.904509}
+{"elapsed_ms":121264,"vram_read_gbps":390.432682,"vram_write_gbps":333.636106}
+{"elapsed_ms":121530,"vram_read_gbps":350.804693,"vram_write_gbps":292.733834}
+{"elapsed_ms":121794,"vram_read_gbps":295.206813,"vram_write_gbps":259.007728}
+{"elapsed_ms":122057,"vram_read_gbps":318.678839,"vram_write_gbps":267.831912}
+{"elapsed_ms":122323,"vram_read_gbps":372.122722,"vram_write_gbps":318.292113}
+{"elapsed_ms":122590,"vram_read_gbps":305.628311,"vram_write_gbps":250.739702}
+{"elapsed_ms":122856,"vram_read_gbps":230.940609,"vram_write_gbps":150.081063}
+{"elapsed_ms":123121,"vram_read_gbps":289.257871,"vram_write_gbps":189.796247}
+{"elapsed_ms":123374,"vram_read_gbps":297.288691,"vram_write_gbps":170.17476}
+{"elapsed_ms":123642,"vram_read_gbps":859.300439,"vram_write_gbps":20.124677}
+{"elapsed_ms":123907,"vram_read_gbps":805.998004,"vram_write_gbps":19.595145}
+{"elapsed_ms":124175,"vram_read_gbps":23.092898,"vram_write_gbps":16.999053}
+{"elapsed_ms":124440,"vram_read_gbps":227.965264,"vram_write_gbps":145.727309}
+{"elapsed_ms":124704,"vram_read_gbps":321.005476,"vram_write_gbps":210.526425}
+{"elapsed_ms":124969,"vram_read_gbps":321.354557,"vram_write_gbps":157.43197}
+{"elapsed_ms":125236,"vram_read_gbps":857.015356,"vram_write_gbps":17.553542}
+{"elapsed_ms":125499,"vram_read_gbps":865.289198,"vram_write_gbps":18.934692}
+{"elapsed_ms":125765,"vram_read_gbps":886.032228,"vram_write_gbps":18.865421}
+{"elapsed_ms":126029,"vram_read_gbps":875.766109,"vram_write_gbps":18.559666}
+{"elapsed_ms":126281,"vram_read_gbps":887.626694,"vram_write_gbps":18.447594}
+{"elapsed_ms":126533,"vram_read_gbps":893.050852,"vram_write_gbps":19.154271}
+{"elapsed_ms":126800,"vram_read_gbps":875.628724,"vram_write_gbps":20.054412}
+{"elapsed_ms":127052,"vram_read_gbps":893.25135,"vram_write_gbps":19.165921}
+{"elapsed_ms":127305,"vram_read_gbps":924.251818,"vram_write_gbps":20.904314}
+{"elapsed_ms":127570,"vram_read_gbps":920.281363,"vram_write_gbps":21.751981}
+{"elapsed_ms":127836,"vram_read_gbps":900.202529,"vram_write_gbps":22.101101}
+{"elapsed_ms":128101,"vram_read_gbps":891.50981,"vram_write_gbps":21.609027}
+{"elapsed_ms":128367,"vram_read_gbps":886.749697,"vram_write_gbps":20.992445}
+{"elapsed_ms":128634,"vram_read_gbps":861.21397,"vram_write_gbps":22.678872}
+{"elapsed_ms":128895,"vram_read_gbps":853.713507,"vram_write_gbps":22.568083}
+{"elapsed_ms":129146,"vram_read_gbps":882.755329,"vram_write_gbps":22.86451}
+{"elapsed_ms":129412,"vram_read_gbps":715.316199,"vram_write_gbps":17.036102}
+{"elapsed_ms":129677,"vram_read_gbps":267.787554,"vram_write_gbps":194.12614}
+{"elapsed_ms":129941,"vram_read_gbps":464.698883,"vram_write_gbps":308.536417}
+{"elapsed_ms":130206,"vram_read_gbps":432.082015,"vram_write_gbps":195.394582}
+{"elapsed_ms":130469,"vram_read_gbps":889.601169,"vram_write_gbps":19.691176}
+{"elapsed_ms":130722,"vram_read_gbps":242.592592,"vram_write_gbps":5.294032}
+{"elapsed_ms":130988,"vram_read_gbps":60.475407,"vram_write_gbps":47.525211}
+{"elapsed_ms":131252,"vram_read_gbps":381.545807,"vram_write_gbps":259.554214}
+{"elapsed_ms":131518,"vram_read_gbps":429.382693,"vram_write_gbps":286.702561}
+{"elapsed_ms":131782,"vram_read_gbps":548.819427,"vram_write_gbps":143.669898}
+{"elapsed_ms":132048,"vram_read_gbps":849.908857,"vram_write_gbps":22.734046}
+{"elapsed_ms":132300,"vram_read_gbps":867.788248,"vram_write_gbps":22.622742}
+{"elapsed_ms":132552,"vram_read_gbps":869.187705,"vram_write_gbps":23.834219}
+{"elapsed_ms":132818,"vram_read_gbps":921.949787,"vram_write_gbps":21.603416}
+{"elapsed_ms":133071,"vram_read_gbps":896.08909,"vram_write_gbps":23.595325}
+{"elapsed_ms":133324,"vram_read_gbps":889.234164,"vram_write_gbps":22.852396}
+{"elapsed_ms":133590,"vram_read_gbps":899.540135,"vram_write_gbps":22.610722}
+{"elapsed_ms":133842,"vram_read_gbps":889.51041,"vram_write_gbps":22.027486}
+{"elapsed_ms":134110,"vram_read_gbps":890.181965,"vram_write_gbps":22.723684}
+{"elapsed_ms":134375,"vram_read_gbps":872.928278,"vram_write_gbps":23.000704}
+{"elapsed_ms":134642,"vram_read_gbps":885.001155,"vram_write_gbps":23.140049}
+{"elapsed_ms":134894,"vram_read_gbps":909.323046,"vram_write_gbps":22.680346}
+{"elapsed_ms":135162,"vram_read_gbps":919.679257,"vram_write_gbps":22.942592}
+{"elapsed_ms":135427,"vram_read_gbps":896.71094,"vram_write_gbps":22.512292}
+{"elapsed_ms":135680,"vram_read_gbps":733.878934,"vram_write_gbps":18.134903}
+{"elapsed_ms":135944,"vram_read_gbps":209.930356,"vram_write_gbps":155.54062}
+{"elapsed_ms":136212,"vram_read_gbps":352.939969,"vram_write_gbps":230.251591}
+{"elapsed_ms":136472,"vram_read_gbps":460.246988,"vram_write_gbps":301.067053}
+{"elapsed_ms":136738,"vram_read_gbps":479.624893,"vram_write_gbps":197.832579}
+{"elapsed_ms":137001,"vram_read_gbps":885.935077,"vram_write_gbps":18.930518}
+{"elapsed_ms":137265,"vram_read_gbps":402.142918,"vram_write_gbps":8.798916}
+{"elapsed_ms":137532,"vram_read_gbps":140.974272,"vram_write_gbps":104.804139}
+{"elapsed_ms":137796,"vram_read_gbps":422.628491,"vram_write_gbps":280.547756}
+{"elapsed_ms":138062,"vram_read_gbps":420.961915,"vram_write_gbps":277.307276}
+{"elapsed_ms":138327,"vram_read_gbps":395.277703,"vram_write_gbps":223.305091}
+{"elapsed_ms":138582,"vram_read_gbps":869.336889,"vram_write_gbps":17.31262}
+{"elapsed_ms":138848,"vram_read_gbps":895.848332,"vram_write_gbps":18.231282}
+{"elapsed_ms":139111,"vram_read_gbps":890.652417,"vram_write_gbps":18.932977}
+{"elapsed_ms":139365,"vram_read_gbps":890.372693,"vram_write_gbps":19.427677}
+{"elapsed_ms":139636,"vram_read_gbps":899.938582,"vram_write_gbps":18.550295}
+{"elapsed_ms":139895,"vram_read_gbps":885.387314,"vram_write_gbps":19.430038}
+{"elapsed_ms":140160,"vram_read_gbps":908.031863,"vram_write_gbps":19.293891}
+{"elapsed_ms":140426,"vram_read_gbps":901.550488,"vram_write_gbps":19.653021}
+{"elapsed_ms":140692,"vram_read_gbps":895.749859,"vram_write_gbps":19.905124}
+{"elapsed_ms":140960,"vram_read_gbps":876.778457,"vram_write_gbps":19.390526}
+{"elapsed_ms":141225,"vram_read_gbps":880.297567,"vram_write_gbps":18.369139}
+{"elapsed_ms":141488,"vram_read_gbps":874.568632,"vram_write_gbps":20.375929}
+{"elapsed_ms":141753,"vram_read_gbps":884.403512,"vram_write_gbps":18.815445}
+{"elapsed_ms":142019,"vram_read_gbps":872.835645,"vram_write_gbps":18.510692}
+{"elapsed_ms":142272,"vram_read_gbps":892.483793,"vram_write_gbps":20.03931}
+{"elapsed_ms":142537,"vram_read_gbps":896.791713,"vram_write_gbps":18.619317}
+{"elapsed_ms":142798,"vram_read_gbps":885.226331,"vram_write_gbps":18.247305}
+{"elapsed_ms":143051,"vram_read_gbps":873.386191,"vram_write_gbps":18.378023}
+{"elapsed_ms":143316,"vram_read_gbps":874.45015,"vram_write_gbps":18.380982}
+{"elapsed_ms":143569,"vram_read_gbps":883.744812,"vram_write_gbps":18.584325}
+{"elapsed_ms":143834,"vram_read_gbps":892.963199,"vram_write_gbps":18.426368}
+{"elapsed_ms":144100,"vram_read_gbps":896.986753,"vram_write_gbps":18.384892}
+{"elapsed_ms":144365,"vram_read_gbps":890.147006,"vram_write_gbps":18.708034}
+{"elapsed_ms":144630,"vram_read_gbps":888.835452,"vram_write_gbps":18.203006}
+{"elapsed_ms":144896,"vram_read_gbps":895.950976,"vram_write_gbps":18.517949}
+{"elapsed_ms":145162,"vram_read_gbps":896.266778,"vram_write_gbps":19.548049}
+{"elapsed_ms":145413,"vram_read_gbps":891.57429,"vram_write_gbps":19.455797}
+{"elapsed_ms":145677,"vram_read_gbps":902.367815,"vram_write_gbps":19.051793}
+{"elapsed_ms":145942,"vram_read_gbps":896.497394,"vram_write_gbps":18.618189}
+{"elapsed_ms":146209,"vram_read_gbps":885.576002,"vram_write_gbps":18.292608}
+{"elapsed_ms":146474,"vram_read_gbps":883.402715,"vram_write_gbps":18.627327}
+{"elapsed_ms":146725,"vram_read_gbps":885.053646,"vram_write_gbps":18.425685}
+{"elapsed_ms":146991,"vram_read_gbps":880.459618,"vram_write_gbps":17.87861}
+{"elapsed_ms":147256,"vram_read_gbps":880.287914,"vram_write_gbps":18.067061}
+{"elapsed_ms":147521,"vram_read_gbps":896.795441,"vram_write_gbps":18.901861}
+{"elapsed_ms":147786,"vram_read_gbps":900.602185,"vram_write_gbps":21.47641}
+{"elapsed_ms":148052,"vram_read_gbps":908.861593,"vram_write_gbps":20.875104}
+{"elapsed_ms":148320,"vram_read_gbps":912.925267,"vram_write_gbps":21.298578}
+{"elapsed_ms":148584,"vram_read_gbps":904.005219,"vram_write_gbps":22.223247}
+{"elapsed_ms":148838,"vram_read_gbps":888.705018,"vram_write_gbps":22.811187}
+{"elapsed_ms":149102,"vram_read_gbps":896.090227,"vram_write_gbps":22.712768}
+{"elapsed_ms":149367,"vram_read_gbps":887.815648,"vram_write_gbps":22.452713}
+{"elapsed_ms":149631,"vram_read_gbps":876.790044,"vram_write_gbps":22.35961}
+{"elapsed_ms":149896,"vram_read_gbps":864.705636,"vram_write_gbps":23.145818}
+{"elapsed_ms":150163,"vram_read_gbps":866.249461,"vram_write_gbps":21.231131}
+{"elapsed_ms":150429,"vram_read_gbps":866.606379,"vram_write_gbps":17.748766}
+{"elapsed_ms":150693,"vram_read_gbps":883.936322,"vram_write_gbps":18.25726}
+{"elapsed_ms":150959,"vram_read_gbps":852.830468,"vram_write_gbps":17.931496}
+{"elapsed_ms":151221,"vram_read_gbps":873.630111,"vram_write_gbps":17.807493}
+{"elapsed_ms":151485,"vram_read_gbps":888.214273,"vram_write_gbps":18.135826}
+{"elapsed_ms":151738,"vram_read_gbps":892.958167,"vram_write_gbps":19.162749}
+{"elapsed_ms":152002,"vram_read_gbps":875.833731,"vram_write_gbps":19.165676}
+{"elapsed_ms":152254,"vram_read_gbps":891.241069,"vram_write_gbps":18.547049}
+{"elapsed_ms":152521,"vram_read_gbps":889.989563,"vram_write_gbps":18.421259}
+{"elapsed_ms":152784,"vram_read_gbps":899.714156,"vram_write_gbps":18.796307}
+{"elapsed_ms":153047,"vram_read_gbps":887.652654,"vram_write_gbps":19.122996}
+{"elapsed_ms":153301,"vram_read_gbps":888.055727,"vram_write_gbps":19.195805}
+{"elapsed_ms":153566,"vram_read_gbps":872.824883,"vram_write_gbps":19.760513}
+{"elapsed_ms":153833,"vram_read_gbps":876.220425,"vram_write_gbps":18.671323}
+{"elapsed_ms":154100,"vram_read_gbps":882.4894,"vram_write_gbps":19.607943}
+{"elapsed_ms":154363,"vram_read_gbps":871.144615,"vram_write_gbps":18.347941}
+{"elapsed_ms":154629,"vram_read_gbps":857.157048,"vram_write_gbps":18.051014}
+{"elapsed_ms":154896,"vram_read_gbps":885.023467,"vram_write_gbps":18.24559}
+{"elapsed_ms":155162,"vram_read_gbps":877.639897,"vram_write_gbps":19.00094}
+{"elapsed_ms":155426,"vram_read_gbps":867.372041,"vram_write_gbps":19.113541}
+{"elapsed_ms":155690,"vram_read_gbps":875.772436,"vram_write_gbps":18.055369}
+{"elapsed_ms":155957,"vram_read_gbps":879.969655,"vram_write_gbps":17.682936}
+{"elapsed_ms":156222,"vram_read_gbps":892.522811,"vram_write_gbps":18.356732}
+{"elapsed_ms":156485,"vram_read_gbps":902.054188,"vram_write_gbps":18.853559}
+{"elapsed_ms":156751,"vram_read_gbps":899.121924,"vram_write_gbps":18.141476}
+{"elapsed_ms":157017,"vram_read_gbps":897.439626,"vram_write_gbps":18.647354}
+{"elapsed_ms":157283,"vram_read_gbps":899.079485,"vram_write_gbps":20.445012}
+{"elapsed_ms":157545,"vram_read_gbps":907.170321,"vram_write_gbps":18.426958}
+{"elapsed_ms":157812,"vram_read_gbps":909.634691,"vram_write_gbps":19.470093}
+{"elapsed_ms":158078,"vram_read_gbps":919.419739,"vram_write_gbps":19.773141}
+{"elapsed_ms":158344,"vram_read_gbps":887.990606,"vram_write_gbps":22.032754}
+{"elapsed_ms":158597,"vram_read_gbps":899.19192,"vram_write_gbps":20.607538}
+{"elapsed_ms":158861,"vram_read_gbps":881.035235,"vram_write_gbps":21.129169}
+{"elapsed_ms":159127,"vram_read_gbps":899.24667,"vram_write_gbps":19.10722}
+{"elapsed_ms":159379,"vram_read_gbps":608.327967,"vram_write_gbps":16.354367}
+{"elapsed_ms":159643,"vram_read_gbps":737.644547,"vram_write_gbps":19.071908}
+{"elapsed_ms":159907,"vram_read_gbps":824.79548,"vram_write_gbps":19.508375}
+{"elapsed_ms":160170,"vram_read_gbps":876.711847,"vram_write_gbps":21.580482}
+{"elapsed_ms":160435,"vram_read_gbps":334.19189,"vram_write_gbps":7.108819}
+{"elapsed_ms":160702,"vram_read_gbps":214.716596,"vram_write_gbps":200.029115}
+{"elapsed_ms":160968,"vram_read_gbps":282.018551,"vram_write_gbps":236.145171}
+{"elapsed_ms":161234,"vram_read_gbps":276.408271,"vram_write_gbps":235.164021}
+{"elapsed_ms":161501,"vram_read_gbps":341.917192,"vram_write_gbps":297.694332}
+{"elapsed_ms":161767,"vram_read_gbps":281.186082,"vram_write_gbps":154.87707}
+{"elapsed_ms":162033,"vram_read_gbps":881.860305,"vram_write_gbps":20.835999}
+{"elapsed_ms":162298,"vram_read_gbps":902.285825,"vram_write_gbps":18.515195}
+{"elapsed_ms":162563,"vram_read_gbps":887.706688,"vram_write_gbps":18.684272}
+{"elapsed_ms":162826,"vram_read_gbps":880.928089,"vram_write_gbps":18.985968}
+{"elapsed_ms":163092,"vram_read_gbps":896.037185,"vram_write_gbps":19.991044}
+{"elapsed_ms":163359,"vram_read_gbps":907.47286,"vram_write_gbps":18.929803}
+{"elapsed_ms":163624,"vram_read_gbps":904.904196,"vram_write_gbps":22.016479}
+{"elapsed_ms":163888,"vram_read_gbps":909.90316,"vram_write_gbps":21.36381}
+{"elapsed_ms":164154,"vram_read_gbps":935.84787,"vram_write_gbps":20.600071}
+{"elapsed_ms":164419,"vram_read_gbps":916.861343,"vram_write_gbps":20.97722}
+{"elapsed_ms":164683,"vram_read_gbps":890.005345,"vram_write_gbps":21.098467}
+{"elapsed_ms":164949,"vram_read_gbps":912.921524,"vram_write_gbps":21.237474}
+{"elapsed_ms":165215,"vram_read_gbps":922.443043,"vram_write_gbps":20.385954}
+{"elapsed_ms":165480,"vram_read_gbps":898.089959,"vram_write_gbps":23.063165}
+{"elapsed_ms":165746,"vram_read_gbps":893.017815,"vram_write_gbps":22.483036}
+{"elapsed_ms":165998,"vram_read_gbps":891.680394,"vram_write_gbps":22.840295}
+{"elapsed_ms":166266,"vram_read_gbps":877.390996,"vram_write_gbps":23.138747}
+{"elapsed_ms":166518,"vram_read_gbps":859.582254,"vram_write_gbps":21.721637}
+{"elapsed_ms":166771,"vram_read_gbps":850.913379,"vram_write_gbps":23.559391}
+{"elapsed_ms":167036,"vram_read_gbps":898.556574,"vram_write_gbps":19.278559}
+{"elapsed_ms":167303,"vram_read_gbps":625.029467,"vram_write_gbps":13.269778}
+{"elapsed_ms":167569,"vram_read_gbps":168.584525,"vram_write_gbps":114.8148}
+{"elapsed_ms":167835,"vram_read_gbps":627.055309,"vram_write_gbps":80.423074}
+{"elapsed_ms":168100,"vram_read_gbps":764.44578,"vram_write_gbps":17.94228}
+{"elapsed_ms":168364,"vram_read_gbps":0.000348,"vram_write_gbps":0.0}
+{"elapsed_ms":168616,"vram_read_gbps":135.004335,"vram_write_gbps":88.179135}
+{"elapsed_ms":168881,"vram_read_gbps":399.809366,"vram_write_gbps":134.75585}
+{"elapsed_ms":169142,"vram_read_gbps":881.798267,"vram_write_gbps":18.60836}
+{"elapsed_ms":169412,"vram_read_gbps":872.223919,"vram_write_gbps":21.012296}
+{"elapsed_ms":169677,"vram_read_gbps":892.152804,"vram_write_gbps":20.573602}
+{"elapsed_ms":169942,"vram_read_gbps":743.745471,"vram_write_gbps":19.271765}
+{"elapsed_ms":170206,"vram_read_gbps":0.001041,"vram_write_gbps":0.0}
+{"elapsed_ms":170460,"vram_read_gbps":0.000181,"vram_write_gbps":0.0}
+{"elapsed_ms":170712,"vram_read_gbps":1.25141,"vram_write_gbps":1.03028}
+{"elapsed_ms":170977,"vram_read_gbps":251.233476,"vram_write_gbps":170.182316}
+{"elapsed_ms":171244,"vram_read_gbps":419.470325,"vram_write_gbps":130.304304}
+{"elapsed_ms":171509,"vram_read_gbps":893.619742,"vram_write_gbps":18.109757}
+{"elapsed_ms":171772,"vram_read_gbps":888.568144,"vram_write_gbps":18.4355}
+{"elapsed_ms":172037,"vram_read_gbps":877.730462,"vram_write_gbps":17.937566}
+{"elapsed_ms":172303,"vram_read_gbps":873.50699,"vram_write_gbps":17.633342}
+{"elapsed_ms":172570,"vram_read_gbps":893.75892,"vram_write_gbps":18.413687}
+{"elapsed_ms":172834,"vram_read_gbps":895.350089,"vram_write_gbps":18.793716}
+{"elapsed_ms":173099,"vram_read_gbps":905.067913,"vram_write_gbps":18.781685}
+{"elapsed_ms":173364,"vram_read_gbps":912.263742,"vram_write_gbps":18.955367}
+{"elapsed_ms":173631,"vram_read_gbps":918.700887,"vram_write_gbps":19.220306}
+{"elapsed_ms":173896,"vram_read_gbps":915.755519,"vram_write_gbps":19.270358}
+{"elapsed_ms":174160,"vram_read_gbps":918.088768,"vram_write_gbps":18.455447}
+{"elapsed_ms":174428,"vram_read_gbps":920.709681,"vram_write_gbps":18.960293}
+{"elapsed_ms":174695,"vram_read_gbps":143.225053,"vram_write_gbps":58.9391}
+{"elapsed_ms":174959,"vram_read_gbps":249.951839,"vram_write_gbps":164.502876}
+{"elapsed_ms":175212,"vram_read_gbps":342.996299,"vram_write_gbps":155.536074}
+{"elapsed_ms":175477,"vram_read_gbps":892.995466,"vram_write_gbps":18.779228}
+{"elapsed_ms":175745,"vram_read_gbps":888.496597,"vram_write_gbps":18.925296}
+{"elapsed_ms":175998,"vram_read_gbps":882.311129,"vram_write_gbps":19.175197}
+{"elapsed_ms":176265,"vram_read_gbps":882.791362,"vram_write_gbps":19.177696}
+{"elapsed_ms":176517,"vram_read_gbps":891.786662,"vram_write_gbps":18.51842}
+{"elapsed_ms":176784,"vram_read_gbps":408.037414,"vram_write_gbps":8.70197}
+{"elapsed_ms":177036,"vram_read_gbps":0.00068,"vram_write_gbps":0.0}

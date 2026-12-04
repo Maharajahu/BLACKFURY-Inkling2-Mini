@@ -59,12 +59,13 @@ def load_run(run_id, data_dir):
     native = _load_jsonl(os.path.join(run_dir, "native-live-history.jsonl"))
     vram = _load_jsonl(os.path.join(run_dir, "vram-bandwidth.jsonl"))
 
-    t0_ms = min(r["utc_ms"] for r in live) if live else min(r["utc_ms"] for r in requests)
+    t0_ms = min((r["utc_ms"] for r in (live or requests) if "utc_ms" in r), default=0)
 
     def t_s(row):
-        return (row["utc_ms"] - t0_ms) / 1000.0
+        elapsed_ms = row["elapsed_ms"] if "elapsed_ms" in row else row["utc_ms"] - t0_ms
+        return elapsed_ms / 1000.0
 
-    # ---- request rows: absolute timestamps -> elapsed seconds, derived metrics
+    # ---- request rows: elapsed seconds and derived metrics
     out_requests = []
     for r in requests:
         overhead = r["wall_s"] - r["prefill_s"] - r["decode_s"]
@@ -91,7 +92,6 @@ def load_run(run_id, data_dir):
             "tool_names": r.get("tool_names", []),
             "messages": r.get("messages"),
             "peak_sequence": r.get("peak_sequence"),
-            "native_hash": r.get("native_hash"),
         })
 
     # ---- live-history snapshots: keep only the fields the viewer renders
@@ -110,7 +110,6 @@ def load_run(run_id, data_dir):
             "context_limit": row["context_limit"],
             "board_power_limit_w": row["board_power_limit_w"],
             "model": row["model"],
-            "profile": row["profile"],
         })
     # ---- native engine rows: cumulative counters + per-second rates
     native_slim = []
@@ -146,8 +145,11 @@ def load_run(run_id, data_dir):
         })
 
     # ---- vram samples
-    for row in vram:
-        row["t_s"] = round(t_s(row), 3)
+    vram = [{
+        "t_s": round(t_s(row), 3),
+        "vram_read_gbps": row["vram_read_gbps"],
+        "vram_write_gbps": row["vram_write_gbps"],
+    } for row in vram]
 
     # ---- summary
     total_prompt = sum(r["prompt"] for r in out_requests)
@@ -180,7 +182,6 @@ def load_run(run_id, data_dir):
         "context_peak": max((r["peak_sequence"] or 0) for r in out_requests),
         "max_context_limit": live[0]["context_limit"] if live else 131072,
         "model": live[0]["model"] if live else None,
-        "profile": live[0]["profile"] if live else None,
         "memory_total_gib": live[0]["memory_total_gib"] if live else None,
         "board_power_limit_w": live[0]["board_power_limit_w"] if live else None,
         "peak_power_w": round(max(r["power_w"] for r in live), 1) if live else None,
@@ -207,7 +208,6 @@ def load_run(run_id, data_dir):
     return {
         "id": run_id,
         "name": _run_display_name(run_id),
-        "t0_ms": t0_ms,
         "summary": summary,
         "requests": out_requests,
         "live": live_dec,
