@@ -1,5 +1,17 @@
 <h1 align="center">BLACKFURY Inkling2 Mini v1.0.1</h1>
-<p align="center"><strong>Inkling 2 Mini on one RTX 5090</strong><br>Windows x64 · TensorFold CUDA · DFlash2 · ByteHinge</p>
+<p align="center"><strong>Inkling 2 Mini on one RTX 5090</strong><br>Powered by TensorFold CUDA · Windows x64 · DFlash2 · ByteHinge</p>
+
+## 128K release benchmarks
+
+| Workload | Decode | Prefill | TTFT |
+| --- | ---: | ---: | ---: |
+| Code | **458.48 tok/s** | 11,913 tok/s | 10.832 s |
+| JSON Lines | **318.98 tok/s** | 11,971 tok/s | 10.779 s |
+| Prose | **204.62 tok/s** | 11,999 tok/s | 10.755 s |
+
+Median of three cold runs per workload on one RTX 5090. Each run processed 129,024 fresh input tokens and generated 2,048 on one stream with DFlash2, temperature 1.0 and seed 42. TTFT measures time from request acceptance to the first token.
+
+**Native 256K:** **193.64 tok/s** decode and **9,128 tok/s** prefill, with 260,096 fresh input tokens, 2,048 generated and 2.20 GiB minimum free VRAM. [256K results](#native-256k-qualification) · [128K ranges and run data](benchmarks/release-128k.json)
 
 <p align="center">
   <a href="https://github.com/Maharajahu/BLACKFURY-Inkling2-Mini/releases/download/v1.0.1-r4/BLACKFURY-Inkling2-Mini-v1.0.1-Windows-x64-RTX5090-r4.zip"><img src="figures/buttons/download.png" width="185" height="44" alt="Download Windows"></a>
@@ -17,39 +29,20 @@
 
 <p align="center"><img src="figures/blackfury-exact-logo.png" width="470" alt="BLACKFURY Exact"></p>
 
-BLACKFURY serves Inkling 2 Mini locally through an OpenAI-compatible API. On one 32 GB RTX 5090, the Windows runtime processed **260,096 fresh input tokens and 2,048 generated tokens** in a single 256K window. At 128K, the cold coding workload reached a median of **458.48 tok/s** native decode.
-
-I built this port on **TensorFold CUDA** and developed **ByteHinge** to pack the token embeddings in GPU memory. The runtime uses Thinking Machines Lab's original mixed **NVFP4/MXFP8** checkpoint, Inco AI's **DFlash2** drafter and FP8 KV. [Model downloads and credits](CREDITS.md)
-
-## 128K release benchmarks
-
-I ran the shipped Windows executable and CUDA kernels on one RTX 5090. Each workload started in a fresh process three times, with 129,024 uncached input tokens, 2,048 generated tokens, DFlash2, temperature 1.0 and seed 42. The table shows medians and the range across the three runs. Time to first token starts at the request. Model loading is recorded separately.
-
 [![Cold 128K decode and prefill by workload](figures/09-release-128k.gif)](figures/09-release-128k.png)
 
-| Workload | Decode (tok/s) | Decode range (tok/s) | Prefill (tok/s) | TTFT (s) |
-| --- | ---: | ---: | ---: | ---: |
-| Code | **458.48** | 455.75–460.18 | 11,913 | 10.832 |
-| JSON Lines coding | **318.98** | 318.77–319.19 | 11,971 | 10.779 |
-| Prose | **204.62** | 204.05–204.72 | 11,999 | 10.755 |
-
-All nine outputs matched the archived token IDs and complete response choices for their workload. Decode covers the full native generation, including any reasoning or output after the first answer. For visible code delivery in an agent, see the [filmed Switchyard session](#switchyard-in-omp). [Run details, fixtures and commands](benchmarks/runtime-checks.md) · [Individual measurements and hashes](benchmarks/release-128k.json)
+All nine outputs matched the archived token IDs and complete response choices for their workload. Decode covers the full native generation, including any reasoning or output after the first answer. For visible code delivery in an agent, see the [filmed Switchyard session](#switchyard). [Run details, fixtures and commands](benchmarks/runtime-checks.md) · [Individual measurements and hashes](benchmarks/release-128k.json)
 
 <details>
 <summary>Earlier 128K development measurements</summary>
 
-
-These measurements belong to the **earlier sampled DFlash2 checkpoint**. Each workload used 129,024 fresh input tokens and 2,048 generated tokens on one stream, temperature 1.0 and seed 42. Each row is a three-run median. The 256K qualification and filmed application above used the packaged v1.0.1 executable.
+These measurements belong to the **earlier sampled DFlash2 checkpoint**. Each workload used 129,024 fresh input tokens and 2,048 generated tokens on one stream, temperature 1.0 and seed 42. Each row is a three-run median. The 256K qualification and filmed application used the packaged v1.0.1 executable.
 
 [![128K checkpoint delivered 406.40 tok/s code, 300.90 JSON Lines and 197.34 prose](figures/02-workloads-128k.gif)](figures/02-workloads-128k.png)
 
 [Timing table and controls](benchmarks/sampled-128k.md) · [Per-run measurements](benchmarks/sampled-128k-runs.json)
 
 </details>
-
-## ByteHinge and DFlash2 on Switchyard
-
-ByteHinge stored 201,024 embedding rows in **632.33 MiB**, down from **883.41 MiB**. The engine verified all 926,318,592 original bytes and used the packed lookup in both the target and the drafter. The **251.07 MiB** saving applies to the embedding table. DFlash2 accepted **174,892 of 326,032 proposals (53.64%)** across 55,261 rounds. A separate ON/OFF timing would be needed to attribute a throughput gain to ByteHinge. [Board telemetry and counters](benchmarks/switchyard-hardware.json)
 
 ## Native 256K qualification
 
@@ -61,14 +54,21 @@ The cold request filled the window with **260,096 input + 2,048 generated tokens
 
 For the edited prompt, the engine reused **253,952 of 260,106 input tokens**. Cold and warm requests produced identical 128-token outputs, message hashes and speculative counts (83 accepted out of 177 proposals). A separate visible retrieval test returned the expected identifiers on both turns. [GPU receipt](benchmarks/gpu-256k.json) · [Visible retrieval checks](benchmarks/visible-cache.json)
 
+## ByteHinge and DFlash2 on Switchyard
+
+ByteHinge stored 201,024 embedding rows in **632.33 MiB**, down from **883.41 MiB**. The engine verified all 926,318,592 original bytes and used the packed lookup in both the target and the drafter. The **251.07 MiB** saving applies to the embedding table. DFlash2 accepted **174,892 of 326,032 proposals (53.64%)** across 55,261 rounds. A separate ON/OFF timing would be needed to attribute a throughput gain to ByteHinge. [Board telemetry and counters](benchmarks/switchyard-hardware.json)
+
+BLACKFURY serves Inkling 2 Mini locally through an OpenAI-compatible API.
+
+I built this port on **TensorFold CUDA** and developed **ByteHinge** to pack the token embeddings in GPU memory. The runtime uses Thinking Machines Lab's original mixed **NVFP4/MXFP8** checkpoint, Inco AI's **DFlash2** drafter and FP8 KV. [Model downloads and credits](CREDITS.md)
+
 ## Watch the recordings
 
-Both projects were built by Inkling in the Oh My Pi terminal. The recordings show the agent writing code and using tools, followed by a separate walkthrough of the application it produced. The four original files are H.264, 1920 × 1080 at 60 fps.
-
-- **Switchyard** · [Coding in OMP (23:15)](https://github.com/Maharajahu/BLACKFURY-Inkling2-Mini/releases/download/v1.0.1-r4/switchyard-omp-256k-1080p60.mp4) · [App demo (0:30)](https://github.com/Maharajahu/BLACKFURY-Inkling2-Mini/releases/download/v1.0.1-r4/switchyard-result-1080p60.mp4)
-- **Benchmark Viewer** · [Coding in OMP (10:29)](https://github.com/Maharajahu/BLACKFURY-Inkling2-Mini/releases/download/v1.0.1-r4/omp-coding-1080p60.mp4) · [App demo (0:30)](https://github.com/Maharajahu/BLACKFURY-Inkling2-Mini/releases/download/v1.0.1-r4/viewer-demo-1080p60.mp4)
+Both projects were built by Inkling in the Oh My Pi terminal. The recordings show the agent writing code and using tools, followed by a separate walkthrough of the application it produced. Play the recordings here or download the original 1080p60 MP4s while signed in to GitHub.
 
 ### Switchyard
+
+[Download coding MP4 (23:15)](https://github.com/Maharajahu/BLACKFURY-Inkling2-Mini/releases/download/v1.0.1-r4/switchyard-omp-256k-1080p60.mp4) · [Download demo MP4 (0:30)](https://github.com/Maharajahu/BLACKFURY-Inkling2-Mini/releases/download/v1.0.1-r4/switchyard-result-1080p60.mp4)
 
 **Full coding session · 23:15**
 
@@ -79,6 +79,8 @@ https://github.com/user-attachments/assets/e41dc147-1590-4a70-b16f-39d5eaa3c508
 https://github.com/user-attachments/assets/56708069-bac8-4cf5-9075-c8bf6e1f2e3e
 
 ### Benchmark Viewer
+
+[Download coding MP4 (10:29)](https://github.com/Maharajahu/BLACKFURY-Inkling2-Mini/releases/download/v1.0.1-r4/omp-coding-1080p60.mp4) · [Download demo MP4 (0:30)](https://github.com/Maharajahu/BLACKFURY-Inkling2-Mini/releases/download/v1.0.1-r4/viewer-demo-1080p60.mp4)
 
 **Full coding session · 10:29**
 
@@ -111,7 +113,7 @@ Both the code and prose rates use the model tokenizer and the elapsed time betwe
 
 ## Benchmark viewer in OMP
 
-[Watch the original benchmark-viewer build](https://github.com/Maharajahu/BLACKFURY-Inkling2-Mini/releases/download/v1.0.1-r4/omp-coding-1080p60.mp4) · [Watch the viewer walkthrough](https://github.com/Maharajahu/BLACKFURY-Inkling2-Mini/releases/download/v1.0.1-r4/viewer-demo-1080p60.mp4)
+[Play the coding session and walkthrough](#benchmark-viewer)
 
 Starting with two folders of raw benchmark logs, Inkling wrote an offline Python and JavaScript viewer in the **Oh My Pi CLI**. It implemented interactive charts, a request explorer, cache statistics and side-by-side run comparison. It used the browser to investigate a rendering defect and corrected the SVG construction. The delivered app passed **all 12 model-authored tests on an independent rerun** in a single run. In Chromium we also checked a displayed **451 tok/s** against **451.1165 tok/s** in the source log.
 

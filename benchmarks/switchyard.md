@@ -1,12 +1,12 @@
 # Switchyard in Oh My Pi
 
-[Watch the coding session · 23:15](https://github.com/Maharajahu/BLACKFURY-Inkling2-Mini/releases/download/v1.0.1-r4/switchyard-omp-256k-1080p60.mp4) · [Watch the running app · 0:30](https://github.com/Maharajahu/BLACKFURY-Inkling2-Mini/releases/download/v1.0.1-r4/switchyard-result-1080p60.mp4) · [Download the offline example](https://github.com/Maharajahu/BLACKFURY-Inkling2-Mini/releases/download/v1.0.1-r4/switchyard-offline-example.zip) · [Measurements as JSON](switchyard.json)
+[Watch both recordings](../README.md#switchyard) · [Download coding MP4 · 23:15](https://github.com/Maharajahu/BLACKFURY-Inkling2-Mini/releases/download/v1.0.1-r4/switchyard-omp-256k-1080p60.mp4) · [Download demo MP4 · 0:30](https://github.com/Maharajahu/BLACKFURY-Inkling2-Mini/releases/download/v1.0.1-r4/switchyard-result-1080p60.mp4) · [Download the offline example](https://github.com/Maharajahu/BLACKFURY-Inkling2-Mini/releases/download/v1.0.1-r4/switchyard-offline-example.zip) · [Measurements as JSON](switchyard.json)
 
 Inkling built an offline CPython migration atlas in the native Oh My Pi (OMP) terminal. The input comprises 48 source files from 24 paired modules and their SHA-256 manifest. The atlas indexed 3,470 definitions and identified 462 changes. The session used one RTX 5090, the packaged v1.0.1 profile, DFlash2, FP8 KV, a 262,144-token window, xhigh reasoning and temperature 1.0. Prompt reuse was enabled.
 
 ## Watch or run the result
 
-[![Switchyard opens the Python 3.12 definition of Path.walk and its source lines](../figures/switchyard-result.jpg)](https://github.com/Maharajahu/BLACKFURY-Inkling2-Mini/releases/download/v1.0.1-r4/switchyard-result-1080p60.mp4)
+[![Switchyard opens the Python 3.12 definition of Path.walk and its source lines](../figures/switchyard-result.jpg)](../README.md#switchyard)
 
 In the build video the CSS starts at **10:05**, HTML at **10:33**, JavaScript at **10:47** and browser verification at **12:16**. Early file writes were buffered by the client. I asked the model once to show the source in the normal terminal output. The model implemented the project, ran its tools and completed its OMP goal. The separate demo follows `Path.walk` and `Runner.close` back to their source.
 
