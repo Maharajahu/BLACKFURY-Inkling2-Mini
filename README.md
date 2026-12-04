@@ -1,17 +1,9 @@
 <h1 align="center">BLACKFURY Inkling2 Mini v1.0.1</h1>
 <p align="center"><strong>Inkling 2 Mini on one RTX 5090</strong><br>Powered by TensorFold CUDA · Windows x64 · DFlash2 · ByteHinge</p>
 
-## 128K release benchmarks
+<p align="center"><img src="figures/blackfury-exact-logo.png" width="360" alt="BLACKFURY Exact"></p>
 
-| Workload | Decode | Prefill | TTFT |
-| --- | ---: | ---: | ---: |
-| Code | **458.48 tok/s** | 11,913 tok/s | 10.832 s |
-| JSON Lines | **318.98 tok/s** | 11,971 tok/s | 10.779 s |
-| Prose | **204.62 tok/s** | 11,999 tok/s | 10.755 s |
-
-Median of three cold runs per workload on one RTX 5090. Each run processed 129,024 fresh input tokens and generated 2,048 on one stream with DFlash2, temperature 1.0 and seed 42. TTFT measures time from request acceptance to the first token.
-
-**Native 256K:** **193.64 tok/s** decode and **9,128 tok/s** prefill, with 260,096 fresh input tokens, 2,048 generated and 2.20 GiB minimum free VRAM. [256K results](#native-256k-qualification) · [128K ranges and run data](benchmarks/release-128k.json)
+<p align="center">Run Inkling 2 Mini locally through an OpenAI-compatible API.</p>
 
 <p align="center">
   <a href="https://github.com/Maharajahu/BLACKFURY-Inkling2-Mini/releases/download/v1.0.1-r4/BLACKFURY-Inkling2-Mini-v1.0.1-Windows-x64-RTX5090-r4.zip"><img src="figures/buttons/download.png" width="185" height="44" alt="Download Windows"></a>
@@ -25,9 +17,17 @@ Median of three cold runs per workload on one RTX 5090. Each run processed 129,0
   <a href="https://buymeacoffee.com/dumitrescup"><img src="figures/buttons/coffee.png" width="158" height="36" alt="Buy Me a Coffee"></a>
 </p>
 
-<p align="center"><a href="#native-256k-qualification">Native 256K</a> · <a href="benchmarks/README.md">Measurement data</a> · <a href="https://github.com/Maharajahu/BLACKFURY-Inkling2-Mini/releases/latest">Release notes</a></p>
+## 128K release benchmarks
 
-<p align="center"><img src="figures/blackfury-exact-logo.png" width="470" alt="BLACKFURY Exact"></p>
+| Workload | Decode | Prefill | TTFT |
+| --- | ---: | ---: | ---: |
+| Code | **458.48 tok/s** | 11,913 tok/s | 10.832 s |
+| JSON Lines | **318.98 tok/s** | 11,971 tok/s | 10.779 s |
+| Prose | **204.62 tok/s** | 11,999 tok/s | 10.755 s |
+
+Median of three cold runs per workload on one RTX 5090. Each run processed 129,024 fresh input tokens and generated 2,048 on one stream with DFlash2, temperature 1.0 and seed 42. TTFT measures time from request acceptance to the first token.
+
+**Native 256K:** **193.64 tok/s** decode and **9,128 tok/s** prefill, with 260,096 fresh input tokens, 2,048 generated and 2.20 GiB minimum free VRAM. [256K results](#native-256k-qualification) · [Raw benchmark data](benchmarks/README.md)
 
 [![Cold 128K decode and prefill by workload](figures/09-release-128k.gif)](figures/09-release-128k.png)
 
@@ -58,17 +58,13 @@ For the edited prompt, the engine reused **253,952 of 260,106 input tokens**. Co
 
 ByteHinge stored 201,024 embedding rows in **632.33 MiB**, down from **883.41 MiB**. The engine verified all 926,318,592 original bytes and used the packed lookup in both the target and the drafter. The **251.07 MiB** saving applies to the embedding table. DFlash2 accepted **174,892 of 326,032 proposals (53.64%)** across 55,261 rounds. A separate ON/OFF timing would be needed to attribute a throughput gain to ByteHinge. [Board telemetry and counters](benchmarks/switchyard-hardware.json)
 
-BLACKFURY serves Inkling 2 Mini locally through an OpenAI-compatible API.
-
 I built this port on **TensorFold CUDA** and developed **ByteHinge** to pack the token embeddings in GPU memory. The runtime uses Thinking Machines Lab's original mixed **NVFP4/MXFP8** checkpoint, Inco AI's **DFlash2** drafter and FP8 KV. [Model downloads and credits](CREDITS.md)
 
 ## Watch the recordings
 
-Both projects were built by Inkling in the Oh My Pi terminal. The recordings show the agent writing code and using tools, followed by a separate walkthrough of the application it produced. Play the recordings here or download the original 1080p60 MP4s while signed in to GitHub.
+Both projects were built by Inkling in the Oh My Pi terminal. The recordings show the agent writing code and using tools, followed by a separate walkthrough of the application it produced. Use the players below for playback. If GitHub shows “Not Found” after opening from another app, [sign in and return to the recordings](https://github.com/login?return_to=%2FMaharajahu%2FBLACKFURY-Inkling2-Mini%2Fblob%2Fmain%2FREADME.md%23watch-the-recordings) in the same browser.
 
 ### Switchyard
-
-[Download coding MP4 (23:15)](https://github.com/Maharajahu/BLACKFURY-Inkling2-Mini/releases/download/v1.0.1-r4/switchyard-omp-256k-1080p60.mp4) · [Download demo MP4 (0:30)](https://github.com/Maharajahu/BLACKFURY-Inkling2-Mini/releases/download/v1.0.1-r4/switchyard-result-1080p60.mp4)
 
 **Full coding session · 23:15**
 
@@ -80,8 +76,6 @@ https://github.com/user-attachments/assets/56708069-bac8-4cf5-9075-c8bf6e1f2e3e
 
 ### Benchmark Viewer
 
-[Download coding MP4 (10:29)](https://github.com/Maharajahu/BLACKFURY-Inkling2-Mini/releases/download/v1.0.1-r4/omp-coding-1080p60.mp4) · [Download demo MP4 (0:30)](https://github.com/Maharajahu/BLACKFURY-Inkling2-Mini/releases/download/v1.0.1-r4/viewer-demo-1080p60.mp4)
-
 **Full coding session · 10:29**
 
 https://github.com/user-attachments/assets/22d6ec07-d92c-441c-8279-8725bf1ca93f
@@ -90,7 +84,7 @@ https://github.com/user-attachments/assets/22d6ec07-d92c-441c-8279-8725bf1ca93f
 
 https://github.com/user-attachments/assets/9880ba06-8c0f-4508-b5c9-aee5ebd7f1a8
 
-[Original video checksums](https://github.com/Maharajahu/BLACKFURY-Inkling2-Mini/releases/download/v1.0.1-r4/Media-SHA256SUMS.txt) · [File sizes and codec details](benchmarks/recordings.json)
+[Download original 1080p60 MP4s from release Assets](https://github.com/Maharajahu/BLACKFURY-Inkling2-Mini/releases/tag/v1.0.1-r4) · [Original video checksums](https://github.com/Maharajahu/BLACKFURY-Inkling2-Mini/releases/download/v1.0.1-r4/Media-SHA256SUMS.txt) · [File sizes and codec details](benchmarks/recordings.json)
 
 ## Switchyard in OMP
 

@@ -1,6 +1,6 @@
 # Switchyard in Oh My Pi
 
-[Watch both recordings](../README.md#switchyard) · [Download coding MP4 · 23:15](https://github.com/Maharajahu/BLACKFURY-Inkling2-Mini/releases/download/v1.0.1-r4/switchyard-omp-256k-1080p60.mp4) · [Download demo MP4 · 0:30](https://github.com/Maharajahu/BLACKFURY-Inkling2-Mini/releases/download/v1.0.1-r4/switchyard-result-1080p60.mp4) · [Download the offline example](https://github.com/Maharajahu/BLACKFURY-Inkling2-Mini/releases/download/v1.0.1-r4/switchyard-offline-example.zip) · [Measurements as JSON](switchyard.json)
+[Watch both recordings](../README.md#switchyard) · [Original MP4s in release Assets](https://github.com/Maharajahu/BLACKFURY-Inkling2-Mini/releases/tag/v1.0.1-r4) · [Download the offline example](https://github.com/Maharajahu/BLACKFURY-Inkling2-Mini/releases/download/v1.0.1-r4/switchyard-offline-example.zip) · [Measurements as JSON](switchyard.json)
 
 Inkling built an offline CPython migration atlas in the native Oh My Pi (OMP) terminal. The input comprises 48 source files from 24 paired modules and their SHA-256 manifest. The atlas indexed 3,470 definitions and identified 462 changes. The session used one RTX 5090, the packaged v1.0.1 profile, DFlash2, FP8 KV, a 262,144-token window, xhigh reasoning and temperature 1.0. Prompt reuse was enabled.
 
