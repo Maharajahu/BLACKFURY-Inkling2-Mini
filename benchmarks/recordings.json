@@ -1,0 +1,55 @@
+[
+  {
+    "name": "switchyard-omp-256k-1080p60.mp4",
+    "bytes": 1041454057,
+    "sha256": "9c41b50f598669372a02201ce5f1396eb748f8a298d3ff1544d6a94f6e01b5a3",
+    "codec_name": "h264",
+    "width": 1920,
+    "height": 1080,
+    "avg_frame_rate": "60/1",
+    "duration_s": 1395.416667,
+    "release_url": "https://github.com/Maharajahu/BLACKFURY-Inkling2-Mini/releases/download/v1.0.1-r3/switchyard-omp-256k-1080p60.mp4"
+  },
+  {
+    "name": "switchyard-result-1080p60.mp4",
+    "bytes": 1132777,
+    "sha256": "910672c75019ff3c811c3af733e0dc402bda61881fd30fc33aac41fd15dd9c06",
+    "codec_name": "h264",
+    "width": 1920,
+    "height": 1080,
+    "avg_frame_rate": "60/1",
+    "side_data_list": [
+      {}
+    ],
+    "duration_s": 30.0,
+    "release_url": "https://github.com/Maharajahu/BLACKFURY-Inkling2-Mini/releases/download/v1.0.1-r3/switchyard-result-1080p60.mp4"
+  },
+  {
+    "name": "omp-coding-1080p60.mp4",
+    "bytes": 154903491,
+    "sha256": "49ad1ea6f050f6491a7f1f9b6348a37cf3282dd36d7a4c8c49083f8e8b2f405e",
+    "codec_name": "h264",
+    "width": 1920,
+    "height": 1080,
+    "avg_frame_rate": "60/1",
+    "side_data_list": [
+      {}
+    ],
+    "duration_s": 628.6,
+    "release_url": "https://github.com/Maharajahu/BLACKFURY-Inkling2-Mini/releases/download/v1.0.1-r3/omp-coding-1080p60.mp4"
+  },
+  {
+    "name": "viewer-demo-1080p60.mp4",
+    "bytes": 3054756,
+    "sha256": "b602c51689b2f860c1307f0299eecb70c67d5d29286881bf6ff56ecba12dad8d",
+    "codec_name": "h264",
+    "width": 1920,
+    "height": 1080,
+    "avg_frame_rate": "60/1",
+    "side_data_list": [
+      {}
+    ],
+    "duration_s": 30.0,
+    "release_url": "https://github.com/Maharajahu/BLACKFURY-Inkling2-Mini/releases/download/v1.0.1-r3/viewer-demo-1080p60.mp4"
+  }
+]

@@ -1,0 +1,95 @@
+{
+  "matched_contract": {
+    "suite_manifest_sha256": "0f31d49427e75533e147667079ac6e9c9f033256b35f3e0df57a705700ff9487",
+    "suite_runner_sha256": "da74224fa36bdb0899ca84f7a7e579d07374b309f5c7eae686135328fc3779a1",
+    "prompt_sha256": {
+      "four-problems": "5d558d866e18c09b6d6da51ce6625f1b1b42e523868339990b1e90addbafe6c8",
+      "async-ttl": "7b0de3deed5c90243cb47f6c55d0fbf52da11d1d4bd74975670f2f4ff99630b5"
+    },
+    "supplied_tests_sha256": "d26bc162030a0f6851df8941cc2d3554212b0c9ac2f98fe8bb0805080d27bd05",
+    "original_buggy_source_sha256": "63907d867c288a892962fc2bd90a0edac0b2d9c2a65c83ab65389907c79371a7"
+  },
+  "grades": [
+    {
+      "engine": "SGLang upstream",
+      "effort": "low",
+      "scores": [
+        4,
+        26,
+        10,
+        21,
+        1
+      ],
+      "starter_unchanged": false
+    },
+    {
+      "engine": "TensorFold 1.3.7",
+      "effort": "low",
+      "scores": [
+        3,
+        18,
+        10,
+        21,
+        1
+      ],
+      "starter_unchanged": false
+    },
+    {
+      "engine": "BLACKFURY Exact 1.0.6",
+      "effort": "low",
+      "scores": [
+        3,
+        18,
+        10,
+        21,
+        1
+      ],
+      "starter_unchanged": false
+    },
+    {
+      "engine": "SGLang upstream",
+      "effort": "high",
+      "scores": [
+        4,
+        26,
+        6,
+        15,
+        1
+      ],
+      "starter_unchanged": true
+    },
+    {
+      "engine": "TensorFold 1.3.7",
+      "effort": "high",
+      "scores": [
+        3,
+        19,
+        6,
+        15,
+        1
+      ],
+      "starter_unchanged": true
+    },
+    {
+      "engine": "BLACKFURY Exact 1.0.6",
+      "effort": "high",
+      "scores": [
+        4,
+        26,
+        6,
+        15,
+        1
+      ],
+      "starter_unchanged": true
+    }
+  ],
+  "scope": "Historical Inkling model coding runs on earlier engines. The December 1 SGLang high run used temperature zero. The release profile uses temperature one.",
+  "score_columns": [
+    "Python tasks (of 4)",
+    "Python checks (of 26)",
+    "AsyncTTLCache (of 10)",
+    "Async behavior (of 21)",
+    "Async structure (of 2)"
+  ],
+  "conditions": "SGLang low used DeepSeek Harness at 65536 context. The remaining rows used Claude Code at 131072 context with a 32768 response limit. The async assessments overlap."
+}
