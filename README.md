@@ -1,5 +1,5 @@
-<h1 align="center">BLACKFURY Inkling2 Mini v1.0.1</h1>
-<p align="center"><strong>Inkling 2 Mini on one RTX 5090</strong><br>Powered by TensorFold CUDA · Windows x64 · DFlash2 · ByteHinge</p>
+<h1 align="center">BLACKFURY Inkling2 Mini v1.0.1 · Powered by TensorFold</h1>
+<p align="center"><strong>Inkling 2 Mini on one RTX 5090</strong><br>Windows x64 · CUDA · DFlash2 · ByteHinge</p>
 
 <p align="center"><img src="figures/blackfury-exact-logo.png" width="360" alt="BLACKFURY Exact"></p>
 
