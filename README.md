@@ -53,8 +53,8 @@ For the edited prompt, the engine reused **253,952 of 260,106 input tokens**. Co
 
 Both projects were built by Inkling in the Oh My Pi terminal. The recordings show the agent writing code and using tools, followed by a separate walkthrough of the application it produced. The four original files are H.264, 1920 × 1080 at 60 fps.
 
-- **Switchyard** · [Coding in OMP (23:15)](https://github.com/Maharajahu/BLACKFURY-Inkling2-Mini/releases/download/v1.0.1-r3/switchyard-omp-256k-1080p60.mp4) · [App demo (0:30)](https://github.com/Maharajahu/BLACKFURY-Inkling2-Mini/releases/download/v1.0.1-r3/switchyard-result-1080p60.mp4)
-- **Benchmark Viewer** · [Coding in OMP (10:29)](https://github.com/Maharajahu/BLACKFURY-Inkling2-Mini/releases/download/v1.0.1-r3/omp-coding-1080p60.mp4) · [App demo (0:30)](https://github.com/Maharajahu/BLACKFURY-Inkling2-Mini/releases/download/v1.0.1-r3/viewer-demo-1080p60.mp4)
+- **Switchyard** · [Coding in OMP (23:15)](https://github.com/Maharajahu/BLACKFURY-Inkling2-Mini/releases/download/v1.0.1-r4/switchyard-omp-256k-1080p60.mp4) · [App demo (0:30)](https://github.com/Maharajahu/BLACKFURY-Inkling2-Mini/releases/download/v1.0.1-r4/switchyard-result-1080p60.mp4)
+- **Benchmark Viewer** · [Coding in OMP (10:29)](https://github.com/Maharajahu/BLACKFURY-Inkling2-Mini/releases/download/v1.0.1-r4/omp-coding-1080p60.mp4) · [App demo (0:30)](https://github.com/Maharajahu/BLACKFURY-Inkling2-Mini/releases/download/v1.0.1-r4/viewer-demo-1080p60.mp4)
 
 ### Switchyard
 
@@ -76,13 +76,13 @@ https://github.com/user-attachments/assets/22d6ec07-d92c-441c-8279-8725bf1ca93f
 
 https://github.com/user-attachments/assets/9880ba06-8c0f-4508-b5c9-aee5ebd7f1a8
 
-[Original video checksums](https://github.com/Maharajahu/BLACKFURY-Inkling2-Mini/releases/download/v1.0.1-r3/Media-SHA256SUMS.txt) · [File sizes and codec details](benchmarks/recordings.json)
+[Original video checksums](https://github.com/Maharajahu/BLACKFURY-Inkling2-Mini/releases/download/v1.0.1-r4/Media-SHA256SUMS.txt) · [File sizes and codec details](benchmarks/recordings.json)
 
 ## Switchyard in OMP
 
 In the filmed session, Inkling built **Switchyard**, an offline atlas for developers migrating from Python 3.11 to 3.12. It compared 24 pairs of actual CPython modules, indexed 3,470 definitions and identified 462 changes. You can follow the model writing JavaScript in the terminal at **10:47**, then watch it check the application in Chromium. The finished project passed **65/65 tests** on an independent rerun.
 
-[Download the runnable Switchyard project](https://github.com/Maharajahu/BLACKFURY-Inkling2-Mini/releases/download/v1.0.1-r3/switchyard-offline-example.zip) · [Test results and recording chapters](benchmarks/switchyard.md)
+[Download the runnable Switchyard project](https://github.com/Maharajahu/BLACKFURY-Inkling2-Mini/releases/download/v1.0.1-r4/switchyard-offline-example.zip) · [Test results and recording chapters](benchmarks/switchyard.md)
 
 | What was measured | Result |
 | --- | ---: |
@@ -99,7 +99,7 @@ Both the code and prose rates use the model tokenizer and the elapsed time betwe
 
 ## Benchmark viewer in OMP
 
-[Watch the original benchmark-viewer build](https://github.com/Maharajahu/BLACKFURY-Inkling2-Mini/releases/download/v1.0.1-r3/omp-coding-1080p60.mp4) · [Watch the viewer walkthrough](https://github.com/Maharajahu/BLACKFURY-Inkling2-Mini/releases/download/v1.0.1-r3/viewer-demo-1080p60.mp4)
+[Watch the original benchmark-viewer build](https://github.com/Maharajahu/BLACKFURY-Inkling2-Mini/releases/download/v1.0.1-r4/omp-coding-1080p60.mp4) · [Watch the viewer walkthrough](https://github.com/Maharajahu/BLACKFURY-Inkling2-Mini/releases/download/v1.0.1-r4/viewer-demo-1080p60.mp4)
 
 Starting with two folders of raw benchmark logs, Inkling wrote an offline Python and JavaScript viewer in the **Oh My Pi CLI**. It implemented interactive charts, a request explorer, cache statistics and side-by-side run comparison. It used the browser to investigate a rendering defect and corrected the SVG construction. The delivered app passed **all 12 model-authored tests on an independent rerun** in a single run. In Chromium we also checked a displayed **451 tok/s** against **451.1165 tok/s** in the source log.
 
@@ -161,7 +161,7 @@ With the server running, check its model ID in a second PowerShell window.
 (Invoke-RestMethod 'http://127.0.0.1:30953/v1/models').data.id
 ```
 
-The expected result is `blackfury-inkling2-mini-v1.0.1-d2`. [Windows r4 checksum](https://github.com/Maharajahu/BLACKFURY-Inkling2-Mini/releases/download/v1.0.1-r4/Windows-r4-SHA256SUMS.txt) · [Switchyard media and example checksums](https://github.com/Maharajahu/BLACKFURY-Inkling2-Mini/releases/download/v1.0.1-r3/Media-SHA256SUMS.txt)
+The expected result is `blackfury-inkling2-mini-v1.0.1-d2`. [Windows r4 checksum](https://github.com/Maharajahu/BLACKFURY-Inkling2-Mini/releases/download/v1.0.1-r4/Windows-r4-SHA256SUMS.txt) · [Switchyard media and example checksums](https://github.com/Maharajahu/BLACKFURY-Inkling2-Mini/releases/download/v1.0.1-r4/Media-SHA256SUMS.txt)
 
 ### Send a first coding request
 

@@ -8,7 +8,7 @@
     "height": 1080,
     "avg_frame_rate": "60/1",
     "duration_s": 1395.416667,
-    "release_url": "https://github.com/Maharajahu/BLACKFURY-Inkling2-Mini/releases/download/v1.0.1-r3/switchyard-omp-256k-1080p60.mp4"
+    "release_url": "https://github.com/Maharajahu/BLACKFURY-Inkling2-Mini/releases/download/v1.0.1-r4/switchyard-omp-256k-1080p60.mp4"
   },
   {
     "name": "switchyard-result-1080p60.mp4",
@@ -22,7 +22,7 @@
       {}
     ],
     "duration_s": 30.0,
-    "release_url": "https://github.com/Maharajahu/BLACKFURY-Inkling2-Mini/releases/download/v1.0.1-r3/switchyard-result-1080p60.mp4"
+    "release_url": "https://github.com/Maharajahu/BLACKFURY-Inkling2-Mini/releases/download/v1.0.1-r4/switchyard-result-1080p60.mp4"
   },
   {
     "name": "omp-coding-1080p60.mp4",
@@ -36,7 +36,7 @@
       {}
     ],
     "duration_s": 628.6,
-    "release_url": "https://github.com/Maharajahu/BLACKFURY-Inkling2-Mini/releases/download/v1.0.1-r3/omp-coding-1080p60.mp4"
+    "release_url": "https://github.com/Maharajahu/BLACKFURY-Inkling2-Mini/releases/download/v1.0.1-r4/omp-coding-1080p60.mp4"
   },
   {
     "name": "viewer-demo-1080p60.mp4",
@@ -50,6 +50,6 @@
       {}
     ],
     "duration_s": 30.0,
-    "release_url": "https://github.com/Maharajahu/BLACKFURY-Inkling2-Mini/releases/download/v1.0.1-r3/viewer-demo-1080p60.mp4"
+    "release_url": "https://github.com/Maharajahu/BLACKFURY-Inkling2-Mini/releases/download/v1.0.1-r4/viewer-demo-1080p60.mp4"
   }
 ]
