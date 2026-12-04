@@ -21,9 +21,9 @@ Both projects were built by Inkling in the Oh My Pi terminal. The recordings sho
 
 ### Switchyard
 
-**20-second coding excerpt**
+**Full coding session · 23:15**
 
-https://github.com/user-attachments/assets/6a1e6ee9-89e7-46b7-aae6-f8cb8a8d97cf
+https://github.com/user-attachments/assets/e41dc147-1590-4a70-b16f-39d5eaa3c508
 
 **Finished application · 0:30**
 
