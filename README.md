@@ -1,7 +1,14 @@
 <h1 align="center">BLACKFURY Inkling2 Mini v1.0.1</h1>
 <p align="center"><strong>Inkling 2 Mini on one RTX 5090</strong><br>Windows x64 · TensorFold CUDA · DFlash2 · ByteHinge</p>
 
-<p align="center"><a href="https://github.com/Maharajahu/BLACKFURY-Inkling2-Mini/releases/download/v1.0.1-r4/BLACKFURY-Inkling2-Mini-v1.0.1-Windows-x64-RTX5090-r4.zip"><strong>Download Windows runtime</strong></a> · <a href="#quick-start">Quickstart</a> · <a href="#128k-release-benchmarks">Benchmarks</a> · <a href="#native-256k-qualification">Native 256K</a> · <a href="#watch-the-recordings">Videos</a> · <a href="benchmarks/README.md">Measurement data</a> · <a href="https://github.com/Maharajahu/BLACKFURY-Inkling2-Mini/releases/tag/v1.0.1-r4">Release notes</a></p>
+<p align="center">
+  <a href="https://github.com/Maharajahu/BLACKFURY-Inkling2-Mini/releases/download/v1.0.1-r4/BLACKFURY-Inkling2-Mini-v1.0.1-Windows-x64-RTX5090-r4.zip"><img src="figures/buttons/download.png" width="185" height="44" alt="Download Windows"></a>
+  <a href="#quick-start"><img src="figures/buttons/quickstart.png" width="128" height="44" alt="Quickstart"></a>
+  <a href="#128k-release-benchmarks"><img src="figures/buttons/benchmarks.png" width="140" height="44" alt="Benchmarks"></a>
+  <a href="#watch-the-recordings"><img src="figures/buttons/videos.png" width="144" height="44" alt="Watch videos"></a>
+</p>
+
+<p align="center"><a href="#native-256k-qualification">Native 256K</a> · <a href="benchmarks/README.md">Measurement data</a> · <a href="https://github.com/Maharajahu/BLACKFURY-Inkling2-Mini/releases/latest">Release notes</a></p>
 
 <p align="center"><img src="figures/blackfury-exact-logo.png" width="470" alt="BLACKFURY Exact"></p>
 
