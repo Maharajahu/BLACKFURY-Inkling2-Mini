@@ -4,6 +4,13 @@
 
 I built BLACKFURY to run **Inkling 2 Mini by Thinking Machines Lab, Inc.** locally on one **32 GB RTX 5090**. This Windows x64 runtime uses the original mixed **NVFP4/MXFP8** checkpoint, an **Inco AI DFlash2** drafter, FP8 KV and a 256K context window. I developed **ByteHinge** for BLACKFURY and built the runtime on **TensorFold by Ash and its contributors**.
 
+**Video downloads · original 1080p60 MP4**
+
+- **Switchyard** · [Coding in OMP (23:15)](https://github.com/Maharajahu/BLACKFURY-Inkling2-Mini/releases/download/v1.0.1-r3/switchyard-omp-256k-1080p60.mp4) · [App demo (0:30)](https://github.com/Maharajahu/BLACKFURY-Inkling2-Mini/releases/download/v1.0.1-r3/switchyard-result-1080p60.mp4)
+- **Benchmark Viewer** · [Coding in OMP (10:29)](https://github.com/Maharajahu/BLACKFURY-Inkling2-Mini/releases/download/v1.0.1-r3/omp-coding-1080p60.mp4) · [App demo (0:30)](https://github.com/Maharajahu/BLACKFURY-Inkling2-Mini/releases/download/v1.0.1-r3/viewer-demo-1080p60.mp4)
+
+[Play the recordings below](#watch-the-recordings) · [Release recordings and checksums](https://github.com/Maharajahu/BLACKFURY-Inkling2-Mini/releases/tag/v1.0.1-r3#recordings)
+
 **Get the model weights:** [Thinking Machines Lab · Inkling-2-Mini files](https://huggingface.co/thinkingmachines/Inkling-2-Mini/tree/1fb4134b9a74f9681054f4ef82e4bf1f458a2337) · [Inco AI · Inkling-2-Mini-DFlash2 files](https://huggingface.co/incoai/Inkling-2-Mini-DFlash2/tree/4f9088ea66c21f2b99ed657d1941c306b03e84d2). Download the Windows runtime below, extract it and run `python fetch_models.py` to fetch both checkpoints. [Setup and required paths](#quick-start) · [Credits and licenses](CREDITS.md)
 
 [![Download for Windows](figures/buttons/windows.svg)](https://github.com/Maharajahu/BLACKFURY-Inkling2-Mini/releases/download/v1.0.1-r3/BLACKFURY-Inkling2-Mini-v1.0.1-Windows-x64-RTX5090-r3.zip) [![Watch Switchyard being built in OMP](figures/buttons/coding.svg)](https://github.com/Maharajahu/BLACKFURY-Inkling2-Mini/releases/download/v1.0.1-r3/switchyard-omp-256k-1080p60.mp4) [![Watch the Switchyard demo](figures/buttons/demo.svg)](https://github.com/Maharajahu/BLACKFURY-Inkling2-Mini/releases/download/v1.0.1-r3/switchyard-result-1080p60.mp4) [![Browse benchmark evidence](figures/buttons/evidence.svg)](benchmarks/README.md)
@@ -15,11 +22,6 @@ I built BLACKFURY to run **Inkling 2 Mini by Thinking Machines Lab, Inc.** local
 ## Watch the recordings
 
 Both projects were built by Inkling in the Oh My Pi terminal. The recordings show the agent writing code and using tools, followed by a separate walkthrough of the application it produced. The four original files are H.264, 1920 × 1080 at 60 fps.
-
-| Project | Full OMP coding session | Finished application |
-| --- | --- | --- |
-| Switchyard, a CPython migration atlas | [23:15 · original MP4](https://github.com/Maharajahu/BLACKFURY-Inkling2-Mini/releases/download/v1.0.1-r3/switchyard-omp-256k-1080p60.mp4) | [0:30 · original MP4](https://github.com/Maharajahu/BLACKFURY-Inkling2-Mini/releases/download/v1.0.1-r3/switchyard-result-1080p60.mp4) |
-| Benchmark Viewer, an offline log explorer | [10:29 · original MP4](https://github.com/Maharajahu/BLACKFURY-Inkling2-Mini/releases/download/v1.0.1-r3/omp-coding-1080p60.mp4) | [0:30 · original MP4](https://github.com/Maharajahu/BLACKFURY-Inkling2-Mini/releases/download/v1.0.1-r3/viewer-demo-1080p60.mp4) |
 
 ### Switchyard
 
