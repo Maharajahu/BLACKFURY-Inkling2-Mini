@@ -62,7 +62,7 @@ I built this port on **TensorFold CUDA** and developed **ByteHinge** to pack the
 
 ## Watch the recordings
 
-Both projects were built by Inkling in the Oh My Pi terminal. The recordings show the agent writing code and using tools, followed by a separate walkthrough of the application it produced. Use the players below for playback. If GitHub shows “Not Found” after opening from another app, [sign in and return to the recordings](https://github.com/login?return_to=%2FMaharajahu%2FBLACKFURY-Inkling2-Mini%2Fblob%2Fmain%2FREADME.md%23watch-the-recordings) in the same browser.
+Both projects were built by Inkling in the Oh My Pi terminal. The recordings show the agent writing code and using tools, followed by a separate walkthrough of the application it produced. Play the recordings below, or download the original 1080p60 MP4s from the release.
 
 ### Switchyard
 
